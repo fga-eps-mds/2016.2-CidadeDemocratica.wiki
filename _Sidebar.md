@@ -1,6 +1,6 @@
 #Release 01
 ##Artefatos de Gerência
-* [Atas de Reunião]()
+* [Atas de Reunião](https://github.com/fga-gpp-mds/2016.2-Time08/wiki/Reuniões)
 * [Project Charter]()
 * [EAP - Estrutura Analítica do Projeto]()
 * [Cronograma do Projeto]()
