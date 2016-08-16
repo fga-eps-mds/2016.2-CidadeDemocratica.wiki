@@ -1,6 +1,6 @@
 ###Release 01
 ##Artefatos de Gerência
-* [Atas de Reunião]()
+** [Atas de Reunião]()
 * [Planos de Iteração]()
 * [Project Charter]()
 * [Plano de Gerenciamento do Projeto]()
