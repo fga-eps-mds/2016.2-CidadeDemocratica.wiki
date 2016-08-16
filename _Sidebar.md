@@ -1,5 +1,5 @@
-##Release 01
-###Artefatos de Gerência
+#Release 01
+##Artefatos de Gerência
 * [Atas de Reunião]()
 * [Project Charter]()
 * [EAP - Estrutura Analítica do Projeto]()
@@ -8,7 +8,7 @@
 * [Análises Estáticas do Código]()
 * [Cobertura de Testes Unitários]()
 
-####Planos de Projeto
+###Planos de Projeto
 * [Planos de Iteração]()
 * [Plano de Gerenciamento do Projeto]()
 * [Plano de Gerenciamento das Aquisições]()
@@ -22,3 +22,5 @@
 * [Plano de Gerenciamento de Configuração e Mudanças]()
 * [Plano de Gerenciamento da Qualidade]()
 * [Plano de Gerenciamento dos Custos]()
+
+##Artefatos de Desenvolvimento
