@@ -24,3 +24,10 @@
 * [Plano de Gerenciamento dos Custos]()
 
 ##Artefatos de Desenvolvimento
+
+* [Documento de Visão]()
+* [Especificação Suplementar]()
+* [Documento de Arquitetura]()
+* [Especificação de Casos de Uso]()
+* [Especificação de Casos de Teste]()
+* [Relatório de Teste]()
