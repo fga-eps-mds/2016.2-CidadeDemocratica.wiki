@@ -7,6 +7,7 @@ Descrever dinâmica
 1. Slack
 2. Google Drive
 3. Telegram
+4. Hangouts
 
 ##Ensinar princípios do RUP
 1. Concepção
