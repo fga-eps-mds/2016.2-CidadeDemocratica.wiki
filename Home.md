@@ -4,7 +4,7 @@
 |-----------------------|------------|--------------------------|---------------------|
 | Luís Filipe           | GPP        |                          | @luisfrvilela       |
 | Marco William         | GPP        | marcowilliamdf@gmail.com | @marcowilliam       |
-| Matheus Godinho       | GPP        |                          | @matheusgodinho     |
+| Matheus Godinho       | GPP        | matheus.godinho@outlook.com| @matheusgodinho     |
 | Pedro Henrique        | GPP        |                          | @pedrohenriquesales |
 | Thiago Bernardes      | GPP        |                          | @thiagotmb          |
 | André Marques         | MDS        |                          | @andreanmasiro      |
