@@ -1,13 +1,13 @@
 #Equipe
 
-| Nome                  | Disciplina | E-mail                   | Github              |
-|-----------------------|------------|--------------------------|---------------------|
-| Luís Filipe           | GPP        |                          | @luisfrvilela       |
-| Marco William         | GPP        | marcowilliamdf@gmail.com | @marcowilliam       |
-| Matheus Godinho       | GPP        | matheus.godinho@outlook.com| @matheusgodinho   |
-| Pedro Henrique        | GPP        |                          | @pedrohenriquesales |
-| Thiago Bernardes      | GPP        |                          | @thiagotmb          |
-| André Marques         | MDS        |                          | @andreanmasiro      |
-| Guilherme Dos Santos  | MDS        |                          | @gdsrs              |
-| Weyler Almeida Gomes  | MDS        |                          | @weyleralmeida      |
-| João Paulo Ribeiro    | Coach      | johnnys.ribeiro@gmail.com| @johnnysribeiro     | 
+| Nome                  | Disciplina | E-mail                     | Github              |
+|-----------------------|------------|----------------------------|---------------------|
+| Luís Filipe           | GPP        |                            | [@luisfrvilela](https://github.com/luisfrvilela)     |
+| Marco William         | GPP        | marcowilliamdf@gmail.com   | [@marcowilliam](https://github.com/marcowilliam)     |
+| Matheus Godinho       | GPP        | matheus.godinho@outlook.com| [@matheusgodinho](https://github.com/matheusgodinho) |
+| Pedro Henrique        | GPP        |                            | [@pedrohenriquesales](https://github.com/pedrohenriquesales)  |
+| Thiago Bernardes      | GPP        |                            | [@thiagotmb](https://github.com/thiagotmb)           |
+| André Marques         | MDS        |                            | [@andreanmasiro](https://github.com/andreanmasiro)   |
+| Guilherme Dos Santos  | MDS        |                            | [@gdsrs](https://github.com/gdsrs)                   |
+| Weyler Almeida Gomes  | MDS        |                            | [@weyleralmeida](https://github.com/weyleralmeida)   |
+| João Paulo Ribeiro    | Coach      | johnnys.ribeiro@gmail.com  | [@johnnysribeiro](https://github.com/johnnysribeiro) | 
