@@ -1,7 +1,7 @@
 #Equipe
 
 | Nome                  | Disciplina | E-mail                     | Github              |
-|-----------------------|------------|----------------------------|---------------------|
+|-----------------------|:----------:|----------------------------|---------------------|
 | Luís Filipe           | GPP        |                            | [@luisfrvilela](https://github.com/luisfrvilela)     |
 | Marco William         | GPP        | marcowilliamdf@gmail.com   | [@marcowilliam](https://github.com/marcowilliam)     |
 | Matheus Godinho       | GPP        | matheus.godinho@outlook.com| [@matheusgodinho](https://github.com/matheusgodinho) |
