@@ -7,7 +7,7 @@ Descrever dinâmica
 ##Ensinar Git
 1. Básico sobre Git
 2. Dojo de git
-3. Ensinar estrutura de repositório utilizada no projeto
+3. Ensinar como acontecerá a política de pull request
 
 #Ata
 
