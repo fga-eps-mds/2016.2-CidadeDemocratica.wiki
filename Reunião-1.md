@@ -85,4 +85,5 @@ Casa do Thiago
 - A reunião foi conduzidas por slides.
 - GPP trouxe MDS para dentro do projeto familiarizando com conceitos básicos e experiências com MDS e outras disciplinas
 
-
+#Registro do dia da reunião
+![](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/RegistroReuniao1.jpg)
