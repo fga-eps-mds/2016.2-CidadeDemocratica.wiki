@@ -1,9 +1,9 @@
 #Release 01
 ##Artefatos de Gerência
 * [Reuniões](https://github.com/fga-gpp-mds/2016.2-Time08/wiki/Reuniões)
-* [Termo de Abertura]()
-* [EAP - Estrutura Analítica do Projeto]()
-* [Cronograma do Projeto]()
+* [Termo de Abertura](https://github.com/fga-gpp-mds/2016.2-Time08-CidadeDemocratica/wiki/Termo-de-Abertura)
+* [EAP - Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2016.2-Time08-CidadeDemocratica/wiki/EAP---Estrutura-Anal%C3%ADtica-do-Projeto)
+* [Cronograma do Projeto](https://github.com/fga-gpp-mds/2016.2-Time08-CidadeDemocratica/wiki/Cronograma)
 * [Registro do Controle dos Custos]()
 * [Análises Estáticas do Código]()
 * [Cobertura de Testes Unitários]()
