@@ -6,3 +6,5 @@
 #Quadro de Presença
 ![](https://raw.githubusercontent.com/GPP-MDS-2016/ImagensDaWiki/master/ControleFaltas1.png)
 
+#Disponibilidade do Time
+![](https://raw.githubusercontent.com/GPP-MDS-2016/ImagensDaWiki/master/DisponibilidadeDoTime1.png)
