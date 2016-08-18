@@ -1,19 +1,31 @@
 #Planejamento
 
 ##Dinâmica
-Descrever dinâmica
+Apresentação de cada membro dos times, respondendo perguntas como:
+* O que gosta de fazer?
+* Quais tecnologias tem afinidade?
+* Qual semestre está cursando?
+* O que costuma fazer no fim de semana?
+* etc.
 
 ##Ensinar ferramentas de comunicação
-1. Slack
 2. Google Drive
 3. Telegram
 4. Hangouts
+
+##Preencher formulários
+1. Contatos
+2. Disponibilidade do time
+3. Quadro de conhecimentos
+4. Definir agente de reuniões
 
 ##Ensinar princípios do RUP
 1. Concepção
 2. Elaboração
 3. Construção
 4. Transição
+5. Principais Papeis
+6. Principais Artefatos
 
 ##Ensinar Git
 1. Básico sobre Git
@@ -39,10 +51,14 @@ Descrever dinâmica
 #Ata
 
 ##Redator
-Marco William
+Luís
+
 ##Presentes
-* xx
-* xx
+* André
+* Guilherme
+* Matheus
+* Marco
+* Thiago 
 
 ##Local
 Casa do Thiago
@@ -52,9 +68,15 @@ Casa do Thiago
 
 ##Horário
 ###Previsto
-18:15 - 20:00
+18:15 - 21:00
+
 ###Real
+18:25 -
 
 ##Objetivos
+- Apresentação do time
+- Familiarização com as ferramentas de comunicação
+- Entendimentos dos princípios teóricos da disciplina
+- Políticas básicas do git
 
 ##Relato da reunião
