@@ -80,4 +80,5 @@ Casa do Thiago
 - Políticas básicas do git
 
 ##Relato da reunião
-
+- A reunião foi conduzidas por slides.
+- GPP trouxe MDS para dentro do projeto familiarizando com conceitos básicos e experiências com MDS e outras disciplinas
