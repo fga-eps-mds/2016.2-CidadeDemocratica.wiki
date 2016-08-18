@@ -1,4 +1,6 @@
 #Planejamento
+##Apresentação de Slides
+[APS_Reuniao_01.pdf](https://github.com/GPP-MDS-2016/ImagensDaWiki/raw/master/APS_Reuniao_01.pdf)
 
 ##Dinâmica
 Apresentação de cada membro dos times, respondendo perguntas como:
@@ -71,7 +73,7 @@ Casa do Thiago
 18:15 - 21:00
 
 ###Real
-18:25 -
+18:25 - 
 
 ##Objetivos
 - Apresentação do time
@@ -82,3 +84,5 @@ Casa do Thiago
 ##Relato da reunião
 - A reunião foi conduzidas por slides.
 - GPP trouxe MDS para dentro do projeto familiarizando com conceitos básicos e experiências com MDS e outras disciplinas
+
+
