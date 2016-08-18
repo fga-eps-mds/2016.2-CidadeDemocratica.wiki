@@ -6,7 +6,7 @@
 | Marco William         | GPP        | marcowilliamdf@gmail.com   | [@marcowilliam](https://github.com/marcowilliam)     |
 | Matheus Godinho       | GPP        | matheus.godinho@outlook.com| [@matheusgodinho](https://github.com/matheusgodinho) |
 | Pedro Henrique        | GPP        |                            | [@pedrohenriquesales](https://github.com/pedrohenriquesales)  |
-| Thiago Bernardes      | GPP        |                            | [@thiagotmb](https://github.com/thiagotmb)           |
+| Thiago Bernardes      | GPP        | tmb0710@gmail.com          | [@thiagotmb](https://github.com/thiagotmb)           |
 | André Marques         | MDS        |                            | [@andreanmasiro](https://github.com/andreanmasiro)   |
 | Guilherme Dos Santos  | MDS        |                            | [@gdsrs](https://github.com/gdsrs)                   |
 | Weyler Almeida Gomes  | MDS        |                            | [@weyleralmeida](https://github.com/weyleralmeida)   |
