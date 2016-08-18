@@ -80,3 +80,4 @@ Casa do Thiago
 - Políticas básicas do git
 
 ##Relato da reunião
+
