@@ -1,0 +1,35 @@
+# Treinamento Git
+
+* Introduzir os conceitos básicos sobre versionamento, além de iniciar com todos os comandos básicos para a utilização de ferramentas baseadas em git: pull/push, add,commit, checkout, merges,rebases. Introduzir a solução de conflitos.
+* Apresentar boas práticas sobre o versionamento que incluem melhor utilização de commits, políticas de branchs, pull requests, comentários e outras.
+* Realizar um Dojo com práticas que envolvem os novos conhecimentos apresentados, que envolve a criação de um calculadora, onde cada função será criada em uma branch e depois realizar um merge de todas as branchs e enviar um pull request para o repositório raíz.
+
+# Treinamento RUP
+
+* Apresentar o objetivo do RUP, os conceitos básicos das fases com uma explicação aprofundada sobre cada uma destas, transições entre fases, o que são papéis e artefatos.
+* Exemplificar artefatos, quais seus objetivos, estruturas, templates e envolvidos.
+* Exemplificar papeis, quais suas funções.
+
+## Documento de Visão e Arquitetura
+
+Apresentar o documento, explicando seu objetivo, o que é composto, conceituando cada elemento necessário e mostrando exemplos.
+
+# Treinamento de Linguagem
+
+Serão apresentados os conceitos básicos das linguagens e frameworks a serem utilizados no projeto. Ao apresentar todos os conceitos será realizado um Dojo para firmar o conhecimento através da prática.
+
+## Java
+* Avaliar o nível de conhecimento do time sobre a linguagem.
+* Reforçar os conceitos básicos da linguagem e sua sintaxe.
+* Definir um documento de estilo de código junto a equipe.
+
+## Android
+* Introduzir conceitos básicos do sistema.
+* Apresentar a arquitetura padrão.
+* Introduzir o ambiente de desenvolvimento.
+
+# Treinamento de testes
+* Introduzir o conceito de qualidade e teste de software.
+* Apresentar os tipos de testes.
+* Definir cobertura de código.
+* Definir integração contínua.
