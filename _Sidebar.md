@@ -9,7 +9,7 @@
 * [Cobertura de Testes Unitários]()
 
 ###Planos de Projeto
-* [Planos de Iteração]()
+* [Planos de Iteração](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Planejamento-de-Iterações)
 * [Plano de Treinamento](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Planejamento-de-Treinamentos)
 * [Plano de Gerenciamento do Projeto]()
 * [Plano de Gerenciamento das Aquisições]()
