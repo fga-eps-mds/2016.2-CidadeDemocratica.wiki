@@ -41,3 +41,5 @@ Apresentar a teoria, os métodos e as técnicas utilizadas para a medição de c
 * Orçamento de Custo: agregar os custos estimados de atividades ou de pacotes individuais de trabalho para estabelecer uma base de custo.
 * Controle de Custo: influenciar nos fatores que geram uma variação de custo e controlar as mudanças de orçamento do projeto.
 
+# Treinamento de Gerência de escopo
+Apresentar a teoria, métodos para definir o escopo do projeto, controlar mudanças de escopo e verificação do escopo.
