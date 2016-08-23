@@ -9,8 +9,12 @@
 ##6. Restrições e Riscos
 ###6.1 Restrições
 ###6.2 Riscos
-##7. Custo
-###7.1 Estimar custo
+
+##7. Custos
+
+Para realizar a estimativa de custos do projeto deve se realizar uma análise das necessidades com o olhar da relação de atividade X tempo. Os custos podem ser calculados em diversas áreas e níveis diferentes, como mão de obra, internet, maquinário e etc, entretanto, é necessário que os custos estejam alinhados à duração das atividades e do projeto.
+
+###7.1 Estimativas
 ####7.1.1 Recursos Humanos
 ####7.1.2 Integrantes
 ####7.1.3 Tempo total do projeto em horas
