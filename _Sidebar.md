@@ -10,6 +10,7 @@
 
 ###Planos de Projeto
 * [Planos de Iteração]()
+* [Plano de Treinamento]()
 * [Plano de Gerenciamento do Projeto]()
 * [Plano de Gerenciamento das Aquisições]()
 * [Plano de Gerenciamento do Cronograma]()
