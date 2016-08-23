@@ -33,3 +33,11 @@ Serão apresentados os conceitos básicos das linguagens e frameworks a serem ut
 * Apresentar os tipos de testes.
 * Definir cobertura de código.
 * Definir integração contínua.
+
+# Treinamento de controle de custos
+Apresentar a teoria, os métodos e as técnicas utilizadas para a medição de custos em um projeto.
+* Planejamento da gestão de custos: avaliar quais recursos e a quantidade aproximada de cada um dentro do projeto.
+* Estimativa de custo: desenvolver uma aproximação dos gastos com os recursos necessários para execução do projeto.
+* Orçamento de Custo: agregar os custos estimados de atividades ou de pacotes individuais de trabalho para estabelecer uma base de custo.
+* Controle de Custo: influenciar nos fatores que geram uma variação de custo e controlar as mudanças de orçamento do projeto.
+
