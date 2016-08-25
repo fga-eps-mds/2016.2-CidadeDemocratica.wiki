@@ -107,6 +107,14 @@ O **Cidade Democrática** possuirá, ao todo, dois entregáveis, com seus marcos
 
 ##9. Envolvidos
 ###9.1 Partes Interessadas
+
+| Nome                 | Descrição                                                                                                          | Responsabilidades                                                                 | Nível De Envolvimento |
+|----------------------|--------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|-----------------------|
+| Alunos de MDS        | Alunos da disciplina Métodos de Desenvolvimento de Software.                                                       | Desenvolver o Software.                                                           | Alto                  |
+| Alunos de GPP        | Alunos da disciplina Gestão de Portfólios e Projetos de Software                                                   |  Gerenciar e auxiliar o desenvolvimento                                           | Alto                  |
+| Professor            | Professora da disciplina de Metodos de Desenvolvimento de Software e Gestão de Portifólios e Projetos de Software. | Auxiliar, acompanhar e avaliar os alunos e o projeto das disciplinas de MDS e GPP | Médio                 |
+| Coaches de MDS e GPP | Monitores das disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portifólios e Projetos de Software | Acompanhar e auxiliar os alunos das disciplinas de MDS e GPP                      | Médio                 |
+
 ###9.2 Papeis e Responsabilidades
 ##10. Ferramentas Utilizadas
 ##11. Referências Bibliográficas
