@@ -31,9 +31,9 @@ Nosso time é constituído por **9 estudantes** de Engenharia de Software, sendo
 
 Para realizar o cálculo do tempo total do projeto, levou-se em conta que o projeto será dividido em duas releases. A primeira no período de 8 semanas e a segunda também no mesmo período, totalizando assim, 16 semanas de projeto. Sendo que cada um dos integrantes trabalhará em torno de 10 horas por semana, considerando apenas os 5 dias úteis. 
 
-*Release 01 = 8 (semanas) x 5 (dias) x 2 (horas) = 80 horas.
-*Release 02 = 8 (semanas) x 5 (dias) x 2 (horas) = 80 horas.
-*Tempo total do projeto (horas) = Release 01 + Release 02 = **160 horas**.
+* Release 01 = 8 (semanas) x 5 (dias) x 2 (horas) = 80 horas.
+* Release 02 = 8 (semanas) x 5 (dias) x 2 (horas) = 80 horas.
+* Tempo total do projeto (horas) = Release 01 + Release 02 = **160 horas**.
 
 #####7.1.1.3 Custo médio por aluno/hora [CMAH]
 
