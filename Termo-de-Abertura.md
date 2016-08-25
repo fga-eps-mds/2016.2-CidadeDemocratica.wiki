@@ -127,17 +127,19 @@ A equipe é composta por dois papéis distintos: Gerente do Projeto e Desenvolve
 
 ##10. Ferramentas e Estratégias de Comunicação 
 
+A comunicação da equipe se dá principalmente através de reuniões presenciais:
+
+* **Terça**: de 15:50 hrs às 16:00 hrs.
+* **Quinta**: de 15:50 hrs às 16:00 hrs e de 18h às 21h.
+
+Abaixo temos uma tabela em relação aos outros meios de comunicação e os meios de compartilhamento e versionamento de código.
+
 | Ferramenta                                                                                        	| Finalidade Principal                                             	| Finalidade Específica                                                                                                           	|
 |:--------------------------------------------------------------------------------------------------:	|-------------------------------------------------------	|----------------------------------------------------------------------------------------------------------------------	|
 | ![google drive](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/drive.png) Google Drive 	| Compartilhamento               	| Gerenciamento, controle e armazenamento de artefatos e informações do projeto, e suas respectivas mudanças.                        	|
 | ![hangouts](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/hangouts.png)  Hangouts     	| Comunicação                       	| Reuniões não presenciais, com a possibilidade de trabalho em conjunto, compartilhamento de tela, discussões, entre outros.                                                                                   	|
 | ![telegram](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/telegram.png) Telegram      	| Comunicação   	| Facilitar a comunicação entre os integrantes de forma rápida, para comunicados, tirar dúvidas e marcar reuniões. 	|
 | ![github](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/github.png) Github            	| Versionamento do código        	| Permitir o trabalho remoto a ser realizado pela equipe, evitando retrabalho no desenvolvimento do software.                                                                     	|
-
-A comunicação da equipe se dá principalmente através de reuniões presenciais:
-
-* **Terça**: de 15:50 hrs às 16:00 hrs.
-* **Quinta**: de 15:50 hrs às 16:00 hrs e de 18h às 21h.
 
 
 ##11. Referências Bibliográficas
