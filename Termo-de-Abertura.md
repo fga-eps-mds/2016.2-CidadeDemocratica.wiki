@@ -29,7 +29,7 @@ Nosso time é constituído por **9 estudantes** de Engenharia de Software, sendo
 
 #####7.1.1.2 Tempo total do projeto em horas
 
-Para realizar o cálculo do tempo total do projeto, levou-se em conta que o projeto será dividido em duas releases. A primeira no período de 8 semanas e a segunda também no mesmo período, totalizando assim, 16 semanas de projeto. Sendo que cada um dos integrantes trabalhará em torno de 10 horas por semana, considerando apenas os 5 dias úteis. 
+Para realizar o cálculo do tempo total do projeto, levou-se em conta que o projeto será dividido em duas releases. A primeira no período de 8 semanas e a segunda também no mesmo período, totalizando assim, 16 semanas de projeto (4 meses). Sendo que cada um dos integrantes trabalhará em torno de 10 horas por semana, considerando apenas os 5 dias úteis. 
 
 * Release 01 = 8 (semanas) x 5 (dias) x 2 (horas) = 80 horas.
 * Release 02 = 8 (semanas) x 5 (dias) x 2 (horas) = 80 horas.
@@ -37,7 +37,7 @@ Para realizar o cálculo do tempo total do projeto, levou-se em conta que o proj
 
 #####7.1.1.3 Custo médio por aluno/hora [CMAH]
 
-De acordo com o Relatório de Gestão [1] do ano de 2015 da Universidade de Brasília , o custo anual de um aluno de Engenharia da FGA no ano de 2015 foi de R$ 11.020,00. Considerando que o curso de graduação em Engenharia de Software possui 240 créditos previstos em um período de 5 anos, e que cada crédito corresponde à 15 horas/aula. Chegamos ao total de 3600 horas para a realização do curso em 5 anos, totalizando assim, **720 horas anuais**. Dessa forma, dividindo-se o custo anual de um aluno pelo número de horas anuais, chegamos ao custo por hora de um aluno de Engenharia de Software, que resulta em, aproximadamente, R$ 15,30 /h.
+De acordo com o Relatório de Gestão [1] do ano de 2015 da Universidade de Brasília , o custo anual de um aluno de Engenharia da FGA no ano de 2015 foi de R$ 11.020,00. Considerando que o curso de graduação em Engenharia de Software possui 240 créditos previstos em um período de 5 anos, e que cada crédito corresponde à 15 horas/aula. Chegamos ao total de 3600 horas para a realização do curso em 5 anos, totalizando assim, **720 horas anuais**. Dessa forma, dividindo-se o custo anual de um aluno pelo número de horas anuais, chegamos ao custo por hora de um aluno de Engenharia de Software, que resulta em, aproximadamente, **R$ 15,30 /h**.
 
 Portanto, podemos realizar o cálculo do custo de cada aluno durante o projeto:
 
@@ -60,14 +60,34 @@ Calculando-se para cada release temos:
 
 ####7.1.2 Equipamentos e Serviços
 
-#####7.1.2.1 Notebook
+#####7.1.2.1 Aparatos Tecnológicos
+
+Cada integrante do time possui um notebook próprio exclusivo para uso. Levantamos a média de preço de cada notebook da equipe, onde existem 5 MacBooks no valor médio de R$ 9.000,00 e 4 notebooks alternativos no valor médio de R$ 2.300,00. Assim, o custo com aparatos tecnológicos fica em torno de **R$ 54.200,00** para todo o projeto.
+
 #####7.1.2.3 Custo com Internet
+
+No local das reuniões - casa de um dos membros da equipe - existe uma internet de 10 MBPS, a qual o preço é de R$ 120,00 , dessa forma, o projeto se estenderá por 4 meses, chegando-se a um valor total do custo de internet de **R$ 480,00**.
+
 #####7.1.2.4 Custo com Energia Elétrica
-#####7.1.2.5 Custo com Hospedagem em Servidor
+
+Para realizar o cálculo do custo total com energia elétrica, foi utilizado uma média de R$ 0,57/kWh. A partir disto, prevê-se um gasto de 240kW/mês, o que resultaria num total de R$ 136,80 por mês. Multiplicando esse valor pela duração em meses do projeto, chegamos ao total de gastos com energia elétrica estimado em **R$ 547,20**.
+
+#####7.1.2.5 Custo com Hospedagem do Projeto
+
+O projeto do aplicativo será hospedado e disponibilizado no Google Play, sendo que o custo para cadastro como desenvolvedor Google para realizar a hospedagem do aplicativo é de US$ 25,OO , convertidos em reais, na cotação do dia 25/08/2016, é de **R$ 81,00**.  
 
 
 ###7.2 Custo Total
 
+Após realizar as estimativas de diversos custos do projeto, chegamos ao custo total do projeto:
+
+* Custo total de Recursos Humanos = **R$ 22.032,00**.
+* Custo de Aparatos Tecnológicos = **R$ 54.200,00**
+* Custo com Internet = **R$ 480,00**
+* Custo com Energia Elétrica = **R$ 547,20**
+* Custo com Hospedagem do Projeto = **R$ 81,00**
+
+* Custo Total do Projeto = **R$ 77.340,20**
 
 ##8. Entregáveis Do Projeto
 ###8.1 Release 01
