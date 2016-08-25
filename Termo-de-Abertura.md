@@ -18,7 +18,7 @@ Para realizar a estimativa de custos do projeto deve se realizar uma análise da
 
 As estimativas aqui realizadas servem apenas para fins didáticos, visto que o **Cidade Democrática** é um projeto de desenvolvimento acadêmico sem fins lucrativos.
 
-Durante a fase inicial do projeto, a estimativa de custo tem uma grande probabilidade de falhar como referência de custo para _sponsors_ e _stakeholders_ . Por conta disso, consideramos apenas a ordem de grandeza estimada para o Cidade Democrática.
+Durante a fase inicial do projeto, a estimativa de custo tem uma grande probabilidade de falhar como referência de custo para _sponsors_ e _stakeholders_ . Por conta disso, consideramos apenas a ordem de grandeza estimada para o **Cidade Democrática**.
 
 
 ####7.1.1 Recursos Humanos
@@ -90,8 +90,21 @@ Após realizar as estimativas de diversos custos do projeto, chegamos ao custo t
 * Custo Total do Projeto = **R$ 77.340,20**
 
 ##8. Entregáveis Do Projeto
+
+O **Cidade Democrática** possuirá, ao todo, dois entregáveis, com seus marcos definidos de acordo com a ementa da disciplina, são eles:
+
 ###8.1 Release 01
+
+* **Descrição do Produto**: Composto pela arquitetura de software do **Cidade Democrática** implementada e, ao menos, uma funcionalidade agregada.
+* **Período de Desenvolvimento**: De 09/08/2016 à 23/09/2016;
+* **Data da Entrega**: 24/09/2016.
+
 ###8.2 Release 02
+
+* **Descrição do Produto**: Composto pelo sistema final em funcionamento.
+* **Período de Desenvolvimento**: De 29/09/2016 à 24/11/2016;
+* **Data da Entrega**: 29/11/2016.
+
 ##9. Envolvidos
 ###9.1 Partes Interessadas
 ###9.2 Papeis e Responsabilidades
