@@ -41,9 +41,9 @@ De acordo com o Relatório de Gestão [1] do ano de 2015 da Universidade de Bras
 
 Portanto, podemos realizar o cálculo do custo de cada aluno durante o projeto:
 
-*Release 01 = 15,30 (reais/hora) x 80 (horas) = R$ 1.224,00 /h.
-*Release 02 = 15,30 (reais/hora) x 80 (horas) = R$ 1.224,00 /h.
-*Total = Release 01 + Release 02 = **R$ 2.448,00 /h**.
+* Release 01 = 15,30 (reais/hora) x 80 (horas) = R$ 1.224,00 /h.
+* Release 02 = 15,30 (reais/hora) x 80 (horas) = R$ 1.224,00 /h.
+* Total = Release 01 + Release 02 = **R$ 2.448,00 /h**.
 
 #####7.1.1.4 Custo total de Recursos Humanos [CTRH]
 
@@ -53,9 +53,9 @@ CTRH = CMAH x Número de integrantes
 
 Calculando-se para cada release temos:
 
-*Release 01 = 1.224,00 (reais/hora) x 9 = R$ 11.016,00 /h.
-*Release 01 = 1.224,00 (reais/hora) x 9 = R$ 11.016,00 /h.
-*Total = Release 01 + Release 02 = **R$ 22.032,00**.
+* Release 01 = 1.224,00 (reais/hora) x 9 = R$ 11.016,00 /h.
+* Release 01 = 1.224,00 (reais/hora) x 9 = R$ 11.016,00 /h.
+* Total = Release 01 + Release 02 = **R$ 22.032,00**.
 
 
 ####7.1.2 Equipamentos e Serviços
