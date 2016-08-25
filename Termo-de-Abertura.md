@@ -116,7 +116,30 @@ O **Cidade Democrática** possuirá, ao todo, dois entregáveis, com seus marcos
 | Coaches de MDS e GPP | Monitores das disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portifólios e Projetos de Software | Acompanhar e auxiliar os alunos das disciplinas de MDS e GPP                      | Médio                 |
 
 ###9.2 Papeis e Responsabilidades
-##10. Ferramentas Utilizadas
+
+A equipe é composta por dois papéis distintos: Gerente do Projeto e Desenvolvedor. E um papel comum a todos da equipe: Equipe de Projeto.
+
+| Papel              | Responsabilidade                                                                                                                                                                                                                                              | Envolvidos                                                                     |
+|--------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------|
+| Gerente do Projeto |  Realizar o monitoramento, planejamento e controle do projeto. Organizar atividades e recursos para atingir os objetivos do projeto e gerar equilíbrio entre as restrições conflitantes do projeto: qualidade, recursos humanos, escopo, riscos e cronograma. | Luís Filipe, Marco William, Matheus Godinho, Pedro Henrique, Thiago Bernardes. |
+| Desenvolvedor      | Desenvolver em termos de código a solução de software bem como manter a documentação relacionada.                                                                                                                                                             | André Marques, Gabriel Ávila,  Guilherme dos Santos, Weyler Almeida Gomes      |
+| Equipe de Projeto  | Manter o alinhamento estratégico e a comunicação.                                                                                                                                                                                                             | Todos os membros da equipe.                                                    |
+
+##10. Ferramentas e Estratégias de Comunicação 
+
+| Ferramenta                                                                                        	| Finalidade Principal                                             	| Finalidade Específica                                                                                                           	|
+|:--------------------------------------------------------------------------------------------------:	|-------------------------------------------------------	|----------------------------------------------------------------------------------------------------------------------	|
+| ![google drive](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/drive.png) Google Drive 	| Compartilhamento               	| Gerenciamento, controle e armazenamento de artefatos e informações do projeto, e suas respectivas mudanças.                        	|
+| ![hangouts](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/hangouts.png)  Hangouts     	| Comunicação                       	| Reuniões não presenciais, com a possibilidade de trabalho em conjunto, compartilhamento de tela, discussões, entre outros.                                                                                   	|
+| ![telegram](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/telegram.png) Telegram      	| Comunicação   	| Facilitar a comunicação entre os integrantes de forma rápida, para comunicados, tirar dúvidas e marcar reuniões. 	|
+| ![github](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/github.png) Github            	| Versionamento do código        	| Permitir o trabalho remoto a ser realizado pela equipe, evitando retrabalho no desenvolvimento do software.                                                                     	|
+
+A comunicação da equipe se dá principalmente através de reuniões presenciais:
+
+* **Terça**: de 15:50 hrs às 16:00 hrs.
+* **Quinta**: de 15:50 hrs às 16:00 hrs e de 18h às 21h.
+
+
 ##11. Referências Bibliográficas
 
 [1] DPO-UnB (Decanato de Planejamento e Orçamento da Universidade de Brasília). Relatório de Gestão do Exercício de 2015. Brasília, 2016. Página 125. Disponível em:[Relatório de Gestão 2015](http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf) (Acessado em 25/08/2016)
