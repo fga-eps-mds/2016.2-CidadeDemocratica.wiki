@@ -106,7 +106,7 @@
 <table class="tg">
   <tr>
     <th class="tg-baqh" rowspan="3">Luís Filipe</th>
-    <th class="tg-031e" rowspan="3"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/marco.png" widht="50px" /></th>
+    <th class="tg-031e" rowspan="3"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/luis.png" widht="50px" /></th>
     <th class="tg-031e">Descrição</th>
     <th class="tg-031e">Artefatos</th>
   </tr>
@@ -133,7 +133,7 @@
   </tr>
   <tr>
     <td class="tg-yw4l">Thiago Bernardes</td>
-    <td class="tg-yw4l"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/marco.png",widht="50px"/></td>
+    <td class="tg-yw4l"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/thiago.png",widht="50px"/></td>
   </tr>
 </td>
   </tr>
