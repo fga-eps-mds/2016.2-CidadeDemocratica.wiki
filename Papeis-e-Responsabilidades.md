@@ -2,11 +2,16 @@ Histórico de Revisão
 
 | Data       | Versão | Modificação | Autor         |
 |------------|--------|-------------|---------------|
-| 25/03/2016 | 0.1    | Criação     | Marco William |
-| 25/03/2016 | 0.2    | Adição da descrições dos papéis    | Marco William |
+| 25/08/2016 | 0.1    | Criação     | Marco William |
+| 25/08/2016 | 0.2    | Adição da descrições dos papéis    | Marco William |
+| 26/08/2016 | 0.2    | Adição da introdução    | Marco William |
 
 
 ***
+
+##Introdução
+
+Este documento tem como objetivo definir os papéis de todos os integrantes da equipe segundo os papéis definidos pelo RUP. Estes papéis foram definidos através de um estudo de personalidade com a junção de um questionário retirado do site [https://www.16personalities.com/br/teste-de-personalidade](https://www.16personalities.com/br/teste-de-personalidade), da [planilha](https://docs.google.com/spreadsheets/d/10FJ8V9xbZRyb0NkpkjBibKLyhvoW9VUbVBgAS2tG52o/edit?usp=sharing) resultante dos testes, e do próprio conhecimento de perfil dos integrantes.
 
 ##Analista
 
