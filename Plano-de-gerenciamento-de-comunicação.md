@@ -6,6 +6,8 @@ Histórico de Revisão
 | 24/03/2016 | 0.2    | Adição das Ferramentas Utilizadas     | Marco William |
 | 24/03/2016 | 0.3    | Adição do objetivo     | Thiago Bernardes |
 | 24/03/2016 | 0.4    | Adição da introdução     | Thiago Bernardes |
+| 24/03/2016 | 0.5    | Adição do processo de gerencia de comunicação | Thiago Bernardes |
+| 24/03/2016 | 0.6    | Atualização das ferramentas utilizadas | Thiago Bernardes |
 
 ***
 
