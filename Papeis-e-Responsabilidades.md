@@ -118,21 +118,21 @@
     <td class="tg-031e">Plano de projeto(todos os planos de gerenciamento)</td>
   </tr>
   <tr>
-    <td class="tg-yw4l"><strong>Marco William </td>
+    <td class="tg-yw4l"><strong><center>Marco William </td>
     <td class="tg-yw4l"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/marco.png" widht="50px"/></td>
     <td class="tg-yw4l">Estrutura Analitica de Riscos (EAR)</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Matheus Godinho</td>
+    <td class="tg-yw4l"><strong><center>Matheus Godinho</td>
     <td class="tg-yw4l"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/matheus.png" widht="50px" /></td>
     <td class="tg-yw4l" rowspan="3">Estrutura Analítica do Projeto (EAP)</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Pedro Henrique</td>
+    <td class="tg-yw4l"><strong><center>Pedro Henrique</td>
     <td class="tg-yw4l"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/pedro.png",widht="50px"/></td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Thiago Bernardes</td>
+    <td class="tg-yw4l"><strong><center>Thiago Bernardes</td>
     <td class="tg-yw4l"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/thiago.png",widht="50px"/></td>
   </tr>
 </td>
