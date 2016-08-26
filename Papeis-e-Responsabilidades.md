@@ -10,7 +10,7 @@
 <table class="tg">
   <tr>
     <th class="tg-baqh" rowspan="3">André Marques</th>
-    <th class="tg-s6z2" rowspan="3"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/marco.png" width="100px" height="90px"/></th>
+    <th class="tg-s6z2" rowspan="3">Foto</th>
     <th class="tg-031e">Descrição</th>
     <th class="tg-031e">Artefatos</th>
   </tr>
@@ -33,7 +33,7 @@
 <table class="tg">
   <tr>
     <th class="tg-031e" rowspan="3">Guilherme Dos Santos</th>
-    <th class="tg-031e" rowspan="3"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/marco.png" width="200px" height="90px"/></th>
+    <th class="tg-031e" rowspan="3">Foto</th>
     <th class="tg-yw4l">Descrição</th>
     <th class="tg-yw4l">Artefatos</th>
   </tr>
@@ -55,7 +55,7 @@
 <table class="tg">
   <tr>
     <th class="tg-031e" rowspan="3">Weyler Almeida Gomes</th>
-    <th class="tg-031e" rowspan="3"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/marco.png" widht="50px"/></th>
+    <th class="tg-031e" rowspan="3">Foto</th>
     <th class="tg-yw4l">Descrição</th>
     <th class="tg-yw4l">Artefatos</th>
   </tr>
@@ -78,7 +78,7 @@
 <table class="tg">
   <tr>
     <th class="tg-031e" rowspan="4">Gabriel Avila</th>
-    <th class="tg-031e" rowspan="4"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/marco.png" widht="50px"/></th>
+    <th class="tg-031e" rowspan="4">Foto</th>
     <th class="tg-yw4l">Descrição</th>
     <th class="tg-yw4l">Artefatos</th>
   </tr>
