@@ -15,7 +15,7 @@
     <th class="tg-031e">Artefatos</th>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="2">Representa o cliente e os usuários finais, recolhendo informações dos <br>stakeholders para entender o problema e o resolver definindo prioridades para requisitos</td>
+    <td class="tg-031e" rowspan="2"><center>Representa o cliente e os usuários finais, recolhendo <br>informações dos stakeholders para entender o problema e o resolver definindo prioridades para requisitos</td>
     <td class="tg-031e">Caso de uso</td>
   </tr>
   <tr>
@@ -73,22 +73,23 @@
 .tg  {border-collapse:collapse;border-spacing:0;}
 .tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
 .tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
-.tg .tg-s6z2{text-align:center}
-.tg .tg-baqh{text-align:center;vertical-align:top}
+.tg .tg-yw4l{vertical-align:top}
 </style>
 <table class="tg">
   <tr>
-    <th class="tg-baqh" rowspan="3">André Marques</th>
-    <th class="tg-s6z2" rowspan="3"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/marco.png" height="100px" widht="100px"/></th>
-    <th class="tg-031e">Descrição</th>
-    <th class="tg-031e">Artefatos</th>
+    <th class="tg-031e" rowspan="4">Gabriel Avila</th>
+    <th class="tg-031e" rowspan="4"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/marco.png" widht="50px"/></th>
+    <th class="tg-yw4l">Descrição</th>
+    <th class="tg-yw4l">Artefatos</th>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="2">Representa o cliente e os usuários finais, recolhendo informações dos <br>stakeholders para entender o problema e o resolver definindo prioridades para requisitos</td>
-    <td class="tg-031e">Caso de uso</td>
+    <td class="tg-yw4l" rowspan="3">Responsável pelas principais atividades de teste. Estas atividades incluem a identificação, definição, implementação e condução dos tests necessários, assim como registrar os resultados e analisar os testes.</td>
+    <td class="tg-yw4l">Especificação de Casos de Teste</td>
   </tr>
   <tr>
-    <td class="tg-031e">Visão</td>
+    <td class="tg-yw4l" rowspan="2">Relatório de Teste</td>
+  </tr>
+  <tr>
   </tr>
 </table>
 
@@ -136,6 +137,6 @@
   </tr>
   <tr>
     <td class="tg-yw4l">Thiago Bernardes</td>
-    <td class="tg-yw4l"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/marco.png",widht="50px"/></td>
+    <td class="tg-yw4l"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/thiago.png",widht="50px"/></td>
   </tr>
 </table>
