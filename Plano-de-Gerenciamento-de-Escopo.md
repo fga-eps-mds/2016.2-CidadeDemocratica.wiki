@@ -1,3 +1,12 @@
+Histórico de Revisão
+
+| Data       | Versão | Modificação | Autor         |
+|------------|--------|-------------|---------------|
+| 25/03/2016 | 0.1    | Criação     | Matheus Godinho |
+
+
+***
+
 #Definição do escopo
 
 O Gerenciamento do escopo deste projeto terá como base especificamente os moldes de entregas estabelecidos pelas disciplinas envolvidas no processo de desenvolvimento quanto ao tempo de entrega e também em relação as necessidades levantadas pela equipe de gerência que balizará os quesitos funcionais do projeto.
