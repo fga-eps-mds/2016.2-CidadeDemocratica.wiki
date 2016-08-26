@@ -14,7 +14,7 @@
 * [Plano de Treinamento](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Planejamento-de-Treinamentos)
 * [Plano de Gerenciamento do Projeto]()
 * [Plano de Gerenciamento das Aquisições]()
-* [Plano de Gerenciamento do Cronograma]()
+* [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Gerenciamento-do-Cronograma)
 * [Plano de Gerenciamento do Escopo]()
 * [Plano de Gerenciamento de Comunicação]()
 * [Plano de Gerenciamento dos Riscos]()
