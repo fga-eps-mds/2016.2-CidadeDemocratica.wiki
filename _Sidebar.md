@@ -1,5 +1,6 @@
 #Release 01
 ##Artefatos de Gerência
+* [Papeis e Responsabilidades](https://github.com/fga-gpp-mds/2016.2-Time08/wiki/Papeis-e-Responsabilidades)
 * [Reuniões](https://github.com/fga-gpp-mds/2016.2-Time08/wiki/Reuniões)
 * [Termo de Abertura](https://github.com/fga-gpp-mds/2016.2-Time08-CidadeDemocratica/wiki/Termo-de-Abertura)
 * [EAP - Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2016.2-Time08-CidadeDemocratica/wiki/EAP---Estrutura-Anal%C3%ADtica-do-Projeto)
