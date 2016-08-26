@@ -1,3 +1,13 @@
+Histórico de Revisão
+
+| Data       | Versão | Modificação | Autor         |
+|------------|--------|-------------|---------------|
+| 23/03/2016 | 0.1    | Criação     | Matheus Godinho |
+| 23/03/2016 | 0.2    | Adição dos treinamentos iniciais de mds e com o coach    | Matheus Godinho |
+
+
+***
+
 # Treinamento Git
 
 * Introduzir os conceitos básicos sobre versionamento, além de iniciar com todos os comandos básicos para a utilização de ferramentas baseadas em git: pull/push, add,commit, checkout, merges,rebases. Introduzir a solução de conflitos.
