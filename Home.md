@@ -10,4 +10,5 @@
 | André Marques         | MDS        |   andreanmasiro@gmail.com  | [@andreanmasiro](https://github.com/andreanmasiro)   |
 | Guilherme Dos Santos  | MDS        | guilhermefuturo@hotmail.com| [@gdsrs](https://github.com/gdsrs)                   |
 | Weyler Almeida Gomes  | MDS        | weyler180@hotmail.com      | [@weyleralmeida](https://github.com/weyleralmeida)   |
+| Gabriel Avila         | MDS        | gabriel.avila.rangel@gmail.com| [@](https://github.com/) | 
 | João Paulo Ribeiro    | Coach      | johnnys.ribeiro@gmail.com  | [@johnnysribeiro](https://github.com/johnnysribeiro) | 
