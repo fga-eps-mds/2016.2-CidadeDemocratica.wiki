@@ -8,13 +8,19 @@ Histórico de Revisão
 
 ***
 
-#Definição do escopo
+#Processo de Gerenciamento do Escopo
+
+O Processo de Gerenciamento do Escopo descrito na figura abaixo foi feito com base nos processos de Gerenciamento do Escopo do Projeto descritos no Capítulo 5 da 5º Edição do PMBoK. O processo é composto por 6 atividades, o detalhamento de cada atividade do processo é descrito nas seções a seguir.
+
+![Processo de Gerenciamento do Escopo](https://drive.google.com/open?id=0Bxp6KPjMCdUrUHRUanZUTklWQ2c)
+
+##Definição do escopo
 
 O Gerenciamento do escopo do projeto terá como base especificamente os moldes de entregas estabelecidos pelas disciplinas envolvidas no processo de desenvolvimento quanto ao tempo de entrega e também em relação as necessidades levantadas pela equipe de gerência que balizará os quesitos funcionais do projeto.
 
 O escopo será definido e priorizado de acordo com a necessidade base levantada junto com a equipe principal do **Cidade Democrática**, segundo a _milestone_ já definida para o projeto e as necessidades expostas incialmente. 	
 
-#Processos para criação, aprovação e manutenção da EAP
+##Criação e Manutenção da EAP
 
 A EAP será criada com base em macro atividades definidas através do escopo do projeto e suas respectivas atividades e será organizada de acordo com o cronograma definido pelo time.
 
@@ -22,13 +28,13 @@ Para a aprovação da EAP será consultado o _coach_ responsável pelo acompanha
 
 Através de reuniões de entregas serão validadas as macro tarefas e também a própria EAP para verificar a sua consistência com a situação atual do projeto.
 
-#Processos de aceitação das entregas
+##Aceitação das Entregas
 
 As entregas terão datas de realizações definidas e deverão ser formalizadas pelos meios de comunicação da equipe e deverá ocorrer no ambiente estabelecido, porém a sua validação será realizada pela equipe de gerência do projeto e ocorrerá nas 24 horas posteriores a entrega. 
 
 Caso uma entrega não seja validada, uma reunião emergencial será programada e o time irá avaliar as mudanças necessárias, sendo evidenciados os problemas encontrados e mapeando as possíveis soluções, para então estabelecer no cronograma uma nova data para a entrega.
 
-#Plano de gerenciamento de mudanças de escopo
+##Avaliação do Escopo e Solicitação de Mudanças
 
 Todas as mudanças no escopo do projeto deverão ser submetidas a avaliação da equipe de gerentes de projeto e também serão levantados, junto ao _coach_, sugestões para o envolvido como representante externo do projeto.
 
