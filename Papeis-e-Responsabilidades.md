@@ -11,7 +11,7 @@ Histórico de Revisão
 
 ##Introdução
 
-Este documento tem como objetivo definir os papéis de todos os integrantes da equipe segundo os papéis definidos pelo RUP. Estes papéis foram definidos através de um estudo de personalidade com a junção de um questionário retirado do site [16personalities](https://www.16personalities.com/br/teste-de-personalidade), da [planilha](https://docs.google.com/spreadsheets/d/10FJ8V9xbZRyb0NkpkjBibKLyhvoW9VUbVBgAS2tG52o/edit?usp=sharing) resultante dos testes, e do próprio conhecimento de perfil dos integrantes.
+Este documento tem como objetivo definir os papéis de todos os integrantes da equipe segundo os papéis definidos pelo RUP. Estes papéis foram definidos através de um estudo de personalidade com a junção de um questionário retirado do site [16personalities](https://www.16personalities.com/br/teste-de-personalidade), da [planilha](https://docs.google.com/spreadsheets/d/10FJ8V9xbZRyb0NkpkjBibKLyhvoW9VUbVBgAS2tG52o/edit?usp=sharing) com os dados resultantes dos testes, e do próprio conhecimento de perfil dos integrantes entre si.
 
 ##Analista
 
