@@ -135,8 +135,6 @@
     <td class="tg-yw4l">Thiago Bernardes</td>
     <td class="tg-yw4l"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/marco.png",widht="50px"/></td>
   </tr>
-  <tr>
-    <td class="tg-yw4l">Thiago Bernardes</td>
-    <td class="tg-yw4l"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/thiago.png",widht="50px"/></td>
+</td>
   </tr>
 </table>
