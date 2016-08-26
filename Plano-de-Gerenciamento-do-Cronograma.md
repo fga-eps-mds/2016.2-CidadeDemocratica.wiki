@@ -1,3 +1,12 @@
+Histórico de Revisão
+
+| Data       | Versão | Modificação | Autor         |
+|------------|--------|-------------|---------------|
+| 25/03/2016 | 0.1    | Criação     | Pedro         |
+
+
+***
+
 #Plano de Gerenciamento do Cronograma 
 
 ##1. Introdução
@@ -23,5 +32,4 @@ Tal medida visa manter o controle do cronograma e a previsibilidade dos processo
 
 Baseando-se no procedimento de validação e controle descrito nos Procedimentos Organizacionais Relacionados, a equipe de gestão segue o critério de tempo limite de atraso nas atividades previstas no cronograma, sendo este prazo de 48 horas. Após tal atraso, faz-se necessária a tomada de medidas corretivas e/ou adaptativas para a atividade, sendo analisada pela equipe de gestão a melhor forma de proceder para a situação.
 As medidas corretivas e adaptativas serão baseadas nas planilhas de horas, estas preenchidas de acordo com o tempo demandado de cada integrante nas atividades propostas no cronograma, de forma a adequar as margens do cálculo do PERT, aproximando cada vez mais as estimativas do tempo real despendido para a conclusão destas.   
-
 
