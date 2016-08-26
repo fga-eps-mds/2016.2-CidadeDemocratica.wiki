@@ -12,7 +12,7 @@ Histórico de Revisão
 
 O Processo de Gerenciamento do Escopo descrito na figura abaixo foi feito com base nos processos de Gerenciamento do Escopo do Projeto descritos no Capítulo 5 da 5º Edição do PMBoK. O processo é composto por 6 atividades, o detalhamento de cada atividade do processo é descrito nas seções a seguir.
 
-![Processo de Gerenciamento do Escopo](https://drive.google.com/open?id=0Bxp6KPjMCdUrUHRUanZUTklWQ2c)
+![Processo de Gerenciamento do Escopo](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/Processo_de_Gerenciamento_de_Escopo.png)
 
 ##Definição do escopo
 
