@@ -1,0 +1,141 @@
+##Analista
+
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg .tg-s6z2{text-align:center}
+.tg .tg-baqh{text-align:center;vertical-align:top}
+</style>
+<table class="tg">
+  <tr>
+    <th class="tg-baqh" rowspan="3">André Marques</th>
+    <th class="tg-s6z2" rowspan="3"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/marco.png" width="100px" height="90px"/></th>
+    <th class="tg-031e">Descrição</th>
+    <th class="tg-031e">Artefatos</th>
+  </tr>
+  <tr>
+    <td class="tg-031e" rowspan="2">Representa o cliente e os usuários finais, recolhendo informações dos <br>stakeholders para entender o problema e o resolver definindo prioridades para requisitos</td>
+    <td class="tg-031e">Caso de uso</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">Visão</td>
+  </tr>
+</table>
+##Arquiteto
+
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg .tg-yw4l{vertical-align:top}
+</style>
+<table class="tg">
+  <tr>
+    <th class="tg-031e" rowspan="3">Guilherme Dos Santos</th>
+    <th class="tg-031e" rowspan="3"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/marco.png" width="200px" height="90px"/></th>
+    <th class="tg-yw4l">Descrição</th>
+    <th class="tg-yw4l">Artefatos</th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l" rowspan="2">Responsável por definir a arquitetura do software que inclui em decidir as principais decisões técnicas que contemplará o projeto e implementação do sistema.</td>
+    <td class="tg-yw4l" rowspan="2">Arquitetura</td>
+  </tr>
+  <tr>
+  </tr>
+</table>
+##Desenvolvedor
+
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg .tg-yw4l{vertical-align:top}
+</style>
+<table class="tg">
+  <tr>
+    <th class="tg-031e" rowspan="3">Weyler Almeida Gomes</th>
+    <th class="tg-031e" rowspan="3"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/marco.png" widht="50px"/></th>
+    <th class="tg-yw4l">Descrição</th>
+    <th class="tg-yw4l">Artefatos</th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l" rowspan="2">Responsável por desenvolver uma parte do sistema, incluindo projetar o mesmo para seguir a arquitetura, fazendo protótipos da interface do usuário e implementando, realizando testes de unidade e integrando componentes que são partes da solução. </td>
+    <td class="tg-yw4l" rowspan="2">Implementação</td>
+  </tr>
+  <tr>
+  </tr>
+</table>
+
+##Testador
+
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg .tg-s6z2{text-align:center}
+.tg .tg-baqh{text-align:center;vertical-align:top}
+</style>
+<table class="tg">
+  <tr>
+    <th class="tg-baqh" rowspan="3">André Marques</th>
+    <th class="tg-s6z2" rowspan="3"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/marco.png" height="100px" widht="100px"/></th>
+    <th class="tg-031e">Descrição</th>
+    <th class="tg-031e">Artefatos</th>
+  </tr>
+  <tr>
+    <td class="tg-031e" rowspan="2">Representa o cliente e os usuários finais, recolhendo informações dos <br>stakeholders para entender o problema e o resolver definindo prioridades para requisitos</td>
+    <td class="tg-031e">Caso de uso</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">Visão</td>
+  </tr>
+</table>
+
+##Gerentes de Projeto
+
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg .tg-s6z2{text-align:center}
+.tg .tg-baqh{text-align:center;vertical-align:top}
+.tg .tg-yw4l{vertical-align:top}
+</style>
+<table class="tg">
+  <tr>
+    <th class="tg-baqh" rowspan="3">Luís Filipe</th>
+    <th class="tg-031e" rowspan="3"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/marco.png" widht="50px" /></th>
+    <th class="tg-031e">Descrição</th>
+    <th class="tg-031e">Artefatos</th>
+  </tr>
+  <tr>
+    <td class="tg-s6z2" rowspan="6">O gerente de projeto lidera o planejamento do projeto, coordena interações com stakeholders e mantém o time do projeto focado em almejar os objetivos do projeto.</td>
+    <td class="tg-031e">Plano de iteração</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">Plano de projeto</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l"><strong>Marco William </td>
+    <td class="tg-yw4l"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/marco.png" widht="50px"/></td>
+    <td class="tg-yw4l">Estrutura Analitica de Riscos (EAR)</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Matheus Godinho</td>
+    <td class="tg-yw4l"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/matheus.png" widht="50px" /></td>
+    <td class="tg-yw4l" rowspan="3">Estrutura Analítica do Projeto (EAP)</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Pedro Henrique</td>
+    <td class="tg-yw4l"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/pedro.png",widht="50px"/></td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Thiago Bernardes</td>
+    <td class="tg-yw4l"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/marco.png",widht="50px"/></td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Thiago Bernardes</td>
+    <td class="tg-yw4l"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/marco.png",widht="50px"/></td>
+  </tr>
+</table>
