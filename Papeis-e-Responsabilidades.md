@@ -115,7 +115,7 @@
     <td class="tg-031e">Plano de iteração</td>
   </tr>
   <tr>
-    <td class="tg-031e">Plano de projeto</td>
+    <td class="tg-031e">Plano de projeto(todos os planos de gerenciamento)</td>
   </tr>
   <tr>
     <td class="tg-yw4l"><strong>Marco William </td>
