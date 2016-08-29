@@ -21,7 +21,7 @@ Histórico de Revisão
 <p>25/08/2016</p>
 </td>
 <td>
-<p>1.0</p>
+<p>0.1</p>
 </td>
 <td>
 <p>Inicio da cria&ccedil;&atilde;o do documento de vis&atilde;o</p>
@@ -35,7 +35,7 @@ Histórico de Revisão
 <p>26/08/2016</p>
 </td>
 <td>
-<p>1.1</p>
+<p>0.2</p>
 </td>
 <td>
 <p>Quadros do t&oacute;pico posicionamento</p>
@@ -49,7 +49,7 @@ Histórico de Revisão
 <p>26/08/2016</p>
 </td>
 <td>
-<p>1.2</p>
+<p>0.3</p>
 </td>
 <td>
 <p>Quadros: usu&aacute;rios e envolvidos</p>
@@ -63,7 +63,7 @@ Histórico de Revisão
 <p>26/08/2016</p>
 </td>
 <td>
-<p>1.3</p>
+<p>0.4</p>
 </td>
 <td>
 <p>Necessidade do usu&aacute;rio e Perspectiva do Produto</p>
@@ -77,7 +77,7 @@ Histórico de Revisão
 <p>27/08/2016</p>
 </td>
 <td>
-<p>1.4</p>
+<p>0.5</p>
 </td>
 <td>
 <p>Complementa&ccedil;&atilde;o dos quadros de usu&aacute;rios e envolvidos, padroniza&ccedil;&atilde;o da fonte do documento</p>
@@ -91,7 +91,7 @@ Histórico de Revisão
 <p>27/08/2016</p>
 </td>
 <td>
-<p>1.5</p>
+<p>0.6</p>
 </td>
 <td>
 <p>Descri&ccedil;&atilde;o do problema</p>
@@ -105,7 +105,7 @@ Histórico de Revisão
 <p>28/08/2016</p>
 </td>
 <td>
-<p>1.6</p>
+<p>0.7</p>
 </td>
 <td>
 <p>Restri&ccedil;&otilde;es do projeto, Intervalos de Qualidade, Alternativas e Concorr&ecirc;ncia, Quadro de Senten&ccedil;a de Posi&ccedil;&atilde;o do Produto, Vis&atilde;o Geral do Documento</p>
@@ -119,7 +119,7 @@ Histórico de Revisão
 <p>28/08/2016</p>
 </td>
 <td>
-<p>1.6</p>
+<p>0.8</p>
 </td>
 <td>
 <p>Revisar o documento</p>
@@ -133,7 +133,7 @@ Histórico de Revisão
 <p>28/08/2016</p>
 </td>
 <td>
-<p>1.7</p>
+<p>1.0</p>
 </td>
 <td>
 <p>Resolu&ccedil;&atilde;o de coment&aacute;rios apresentados pelo gerente</p>
