@@ -486,3 +486,94 @@ A ausência de uma forma de consultar os dados gerados pelo site Cidade Democrá
 
 A solução apresentada para o problema do desperdício de dados é a elaboração de um aplicativo na plataforma Android que, de uma forma eficiente, consiga transformar esses dados em informações úteis e disponibilizá-las em um formato intuitivo e de fácil entendimento para qualquer usuário, podendo ele ter um maior conhecimento da dinâmica do site ou não.
 O aplicativo disponibilizará o acesso a tais dados para qualquer cidadão, não sendo necessário o registro ou login de usuários.
+
+##4.2 Resumo dos Recursos
+
+<table>
+<tbody>
+<tr>
+<td>
+<p><strong>Benef&iacute;cio para o Usu&aacute;rio</strong></p>
+</td>
+<td>
+<p><strong>Recursos do Sistema</strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p>Relat&oacute;rios intuitivos com gr&aacute;ficos</p>
+</td>
+<td>
+<p>Manipula os dados do fornecidos pelo site e os disponibiliza em formatos gr&aacute;ficos para os usu&aacute;rios</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>Acesso imediato aos dados</p>
+</td>
+<td>
+<p>N&atilde;o ser&aacute; necess&aacute;rio um sistema de <em>login</em> para que os dados possam ser acessados </p>
+</td>
+</tr>
+</tbody>
+</table>
+
+#5 Capacidades
+##5.1 Descrição das Capacidades
+
+
+<table>
+<tbody>
+<tr>
+<td>
+<p><strong>Capacidade</strong></p>
+</td>
+<td>
+<p><strong>Descri&ccedil;&atilde;o</strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p>Dispor dados relevantes aos usu&aacute;rios</p>
+</td>
+<td>
+<p>O aplicativo ser&aacute; capaz de disponibilizar informa&ccedil;&otilde;es relevantes com base nos dados coletados pelo site Cidade Democr&aacute;tica</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>Mostrar os dados de uma regi&atilde;o escolhida pelo usu&aacute;rio</p>
+</td>
+<td>
+<p>No aplicativo o usu&aacute;rio poder&aacute; restringir os dados mostrados por dados de uma regi&atilde;o espec&iacute;fica </p>
+</td>
+</tr>
+<tr>
+<td>
+<p>Mostrar um tipo de dado exclusivo escolhido pelo usu&aacute;rio</p>
+</td>
+<td>
+<p>O usu&aacute;rio poder&aacute; restringir sua busca de propostas por temas utilizando as <em>tags</em> atreladas aos temas e poder&aacute; pesquisar por propostas feitas por um usu&aacute;rio especifico </p>
+</td>
+</tr>
+<tr>
+<td>
+<p>Apresentar dados do per&iacute;odo escolhido pelo usu&aacute;rio</p>
+</td>
+<td>
+<p>O usu&aacute;rio ter&aacute; a liberdade de escolher propostas de um determinado intervalo de tempo </p>
+</td>
+</tr>
+</tbody>
+</table>
+
+#6 Restrições do Projeto
+
+O aplicativo será desenvolvido para dispositivos móveis na plataforma Android. Logo, usuários de outras plataformas, como iOS e Windows Phone não terão acesso ao mesmo.
+Além disso, devido ao público alvo, o aplicativo será disponibilizado em apenas uma linguagem, o português.
+Toda e qualquer informação contida no aplicativo será proveniente do site Cidade Democrática.
+
+#7 Intervalos de Qualidade
+
+Para garantir a qualidade do aplicativo, testes serão realizados em todas as suas funcionalidades. A cobertura do teste deve ser de no mínimo 90% do código, assegurando assim a mínima existência de erros.
+Além disso, para garantir maior controle e qualidade do aplicativo, a arquitetura MVC será utilizada.
