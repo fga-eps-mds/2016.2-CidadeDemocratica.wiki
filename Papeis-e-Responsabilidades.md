@@ -31,10 +31,10 @@ Este documento tem como objetivo definir os papéis de todos os integrantes da e
   </tr>
   <tr>
     <td class="tg-031e" rowspan="2"><center>Representa o cliente e os usuários finais, recolhendo <br>informações dos stakeholders para entender o problema e o resolver definindo prioridades para requisitos</td>
-    <td class="tg-031e">Caso de uso</td>
+    <td class="tg-031e"><a href="https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Especificação-de-Caso-de-Uso">Casos de uso</a></td>
   </tr>
   <tr>
-    <td class="tg-031e">Visão</td>
+    <td class="tg-031e"><a href="https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Documento-de-Visão">Visão</a></td>
   </tr>
 </table>
 ##Arquiteto
@@ -54,7 +54,7 @@ Este documento tem como objetivo definir os papéis de todos os integrantes da e
   </tr>
   <tr>
     <td class="tg-yw4l" rowspan="2">Responsável por definir a arquitetura do software que inclui em decidir as principais decisões técnicas que contemplará o projeto e implementação do sistema.</td>
-    <td class="tg-yw4l" rowspan="2">Arquitetura</td>
+    <td class="tg-yw4l" rowspan="2"><a href="https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Documento-de-Arquitetura">Arquitetura</a></td>
   </tr>
   <tr>
   </tr>
@@ -76,7 +76,7 @@ Este documento tem como objetivo definir os papéis de todos os integrantes da e
   </tr>
   <tr>
     <td class="tg-yw4l" rowspan="2">Responsável por desenvolver uma parte do sistema, incluindo projetar o mesmo para seguir a arquitetura, fazendo protótipos da interface do usuário e implementando, realizando testes de unidade e integrando componentes que são partes da solução. </td>
-    <td class="tg-yw4l" rowspan="2">Implementação</td>
+    <td class="tg-yw4l" rowspan="2"><a href="https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica">Implementação</a></td>
   </tr>
   <tr>
   </tr>
@@ -99,10 +99,10 @@ Este documento tem como objetivo definir os papéis de todos os integrantes da e
   </tr>
   <tr>
     <td class="tg-yw4l" rowspan="3">Responsável pelas principais atividades de teste. Estas atividades incluem a identificação, definição, implementação e condução dos tests necessários, assim como registrar os resultados e analisar os testes.</td>
-    <td class="tg-yw4l">Especificação de Casos de Teste</td>
+    <td class="tg-yw4l"><a href="https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Especificação-de-casos-de-teste">Especificação de Casos de Teste</a></td>
   </tr>
   <tr>
-    <td class="tg-yw4l" rowspan="2">Relatório de Teste</td>
+    <td class="tg-yw4l" rowspan="2"><a href="https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Relatório-de-teste">Relatório de Teste</a></td>
   </tr>
   <tr>
   </tr>
@@ -127,10 +127,10 @@ Este documento tem como objetivo definir os papéis de todos os integrantes da e
   </tr>
   <tr>
     <td class="tg-s6z2" rowspan="6">O gerente de projeto lidera o planejamento do projeto, coordena interações com stakeholders e mantém o time do projeto focado em almejar os objetivos do projeto.</td>
-    <td class="tg-031e">Plano de iteração</td>
+    <td class="tg-031e"><a href="https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Planejamento-de-Iterações">Plano de iteração</a></td>
   </tr>
   <tr>
-    <td class="tg-031e">Plano de projeto(todos os planos de gerenciamento)</td>
+    <td class="tg-031e"><a href="https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Projeto">Plano de projeto(todos os planos de gerenciamento)</a></td>
   </tr>
   <tr>
     <td class="tg-yw4l"><strong><center>Marco William </td>
@@ -140,7 +140,7 @@ Este documento tem como objetivo definir os papéis de todos os integrantes da e
   <tr>
     <td class="tg-yw4l"><strong><center>Matheus Godinho</td>
     <td class="tg-yw4l"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/matheus.png" widht="50px" /></td>
-    <td class="tg-yw4l" rowspan="3">Estrutura Analítica do Projeto (EAP)</td>
+    <td class="tg-yw4l" rowspan="3"><a href="https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/EAP---Estrutura-Anal%C3%ADtica-do-Projeto">Estrutura Analítica do Projeto (EAP)</a></td>
   </tr>
   <tr>
     <td class="tg-yw4l"><strong><center>Pedro Henrique</td>
