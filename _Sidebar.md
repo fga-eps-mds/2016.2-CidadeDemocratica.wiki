@@ -19,7 +19,7 @@
 * [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-gerenciamento-de-comunicação)
 * [Plano de Gerenciamento dos Riscos]()
     * [Registro dos Riscos]()
-    * [EAR - Estrutura Analítica dos Riscos]()
+    * [EAR - Estrutura Analítica dos Riscos](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Estrutura-Anal%C3%ADtica-de-Riscos-(EAR))
 * [Plano de Gerenciamento dos Recursos Humanos]()
 * [Plano de Gerenciamento de Configuração e Mudanças]()
 * [Plano de Gerenciamento da Qualidade]()
@@ -28,8 +28,7 @@
 ##Artefatos de Desenvolvimento
 
 * [Documento de Visão](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Documento-de-Visão)
-* [Especificação Suplementar]()
-* [Documento de Arquitetura]()
-* [Especificação de Casos de Uso]()
-* [Especificação de Casos de Teste]()
-* [Relatório de Teste]()
+* [Documento de Arquitetura](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Documento-de-Arquitetura)
+* [Especificação de Casos de Uso](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Especificação-de-Caso-de-Uso)
+* [Especificação de Casos de Teste](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Especificação-de-casos-de-teste)
+* [Relatório de Teste](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Relatório-de-teste)
