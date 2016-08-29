@@ -14,5 +14,4 @@ Histórico de Revisão
 
 <br>
 ##Outras versões:
-<br>
 * [Versão 1](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/eap_versao1.png)
