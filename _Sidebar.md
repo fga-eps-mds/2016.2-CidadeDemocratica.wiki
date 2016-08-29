@@ -27,7 +27,7 @@
 
 ##Artefatos de Desenvolvimento
 
-* [Documento de Visão]()
+* [Documento de Visão](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Documento-de-Visão)
 * [Especificação Suplementar]()
 * [Documento de Arquitetura]()
 * [Especificação de Casos de Uso]()
