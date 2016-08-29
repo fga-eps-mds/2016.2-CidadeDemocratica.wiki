@@ -10,7 +10,7 @@ Histórico de Revisão
 <p><strong>Vers&atilde;o </strong></p>
 </td>
 <td>
-<p><strong>Descri&ccedil;&atilde;o</strong></p>
+<p><strong>Modificação</strong></p>
 </td>
 <td>
 <p><strong>Autor</strong></p>
