@@ -1,3 +1,7 @@
+![Cidade Democratica](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/cidade_democratica.jpg)
+
+O projeto [Cidade Democrática](http://www.cidadedemocratica.org.br) é um projeto livre em andamento desde 2008, criado pelo Instituto Seva, que tem como principal função ser uma ferramenta inovadora que gere comunicação e mobilização para a construção uma cidade melhor. Devido ao projeto ser livre, seu código fonte pode ser acessado em seu [github](https://github.com/cidadedemocratica/cidadedemocratica).
+
 #Equipe
 
 | Nome                 | Disciplina | E-mail                         | Github                                                       |
