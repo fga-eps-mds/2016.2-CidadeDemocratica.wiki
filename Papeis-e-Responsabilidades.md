@@ -135,7 +135,7 @@ Este documento tem como objetivo definir os papéis de todos os integrantes da e
   <tr>
     <td class="tg-yw4l"><strong><center>Marco William </td>
     <td class="tg-yw4l"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/marco.png" widht="50px"/></td>
-    <td class="tg-yw4l">Estrutura Analitica de Riscos (EAR)</td>
+    <td class="tg-yw4l"><a href="https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Estrutura-Anal%C3%ADtica-de-Riscos-(EAR)">Estrutura Analitica de Riscos (EAR)</a></td>
   </tr>
   <tr>
     <td class="tg-yw4l"><strong><center>Matheus Godinho</td>
