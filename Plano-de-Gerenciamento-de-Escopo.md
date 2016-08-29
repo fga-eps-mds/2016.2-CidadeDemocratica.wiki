@@ -2,8 +2,9 @@ Histórico de Revisão
 
 | Data       | Versão | Modificação | Autor         |
 |------------|--------|-------------|---------------|
-| 25/08/2016 | 0.1    | Criação     | Matheus Godinho |
 | 26/08/2016 | 0.2    | Revisão     | Luís Resende |
+| 25/08/2016 | 0.1    | Criação     | Matheus Godinho |
+
 
 ***
 
