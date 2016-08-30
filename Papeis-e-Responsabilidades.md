@@ -25,7 +25,7 @@ Este documento tem como objetivo definir os papéis de todos os integrantes da e
 <table class="tg">
   <tr>
     <th class="tg-baqh" rowspan="3">André Marques</th>
-    <th class="tg-s6z2" rowspan="3">Foto</th>
+    <th class="tg-s6z2" rowspan="3"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/andre.png" width="250px"/></th>
     <th class="tg-031e">Descrição</th>
     <th class="tg-031e">Artefatos</th>
   </tr>
@@ -48,7 +48,7 @@ Este documento tem como objetivo definir os papéis de todos os integrantes da e
 <table class="tg">
   <tr>
     <th class="tg-031e" rowspan="3">Guilherme Dos Santos</th>
-    <th class="tg-031e" rowspan="3"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/guilherme.png" width="300px"/></th>
+    <th class="tg-031e" rowspan="3"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/guilherme.png" width="400px"/></th>
     <th class="tg-yw4l">Descrição</th>
     <th class="tg-yw4l">Artefatos</th>
   </tr>
@@ -93,7 +93,7 @@ Este documento tem como objetivo definir os papéis de todos os integrantes da e
 <table class="tg">
   <tr>
     <th class="tg-031e" rowspan="4">Gabriel Avila</th>
-    <th class="tg-031e" rowspan="4"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/gabriel.png" width="400px"/></th>
+    <th class="tg-031e" rowspan="4"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/gabriel.png" width="470px"/></th>
     <th class="tg-yw4l">Descrição</th>
     <th class="tg-yw4l">Artefatos</th>
   </tr>
