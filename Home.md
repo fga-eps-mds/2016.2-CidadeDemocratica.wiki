@@ -6,15 +6,64 @@ O software gera relatórios com uma quantidade de dados que não estão sendo ut
 
 #Equipe
 
-| Nome                 | Disciplina | E-mail                         | Github                                                       |
-|----------------------|:----------:|--------------------------------|--------------------------------------------------------------|
-| Luís Filipe          |     GPP    | luisfrvilela@gmail.com         | [@luisfrvilela](https://github.com/luisfrvilela)             |
-| Marco William        |     GPP    | marcowilliamdf@gmail.com       | [@marcowilliam](https://github.com/marcowilliam)             |
-| Matheus Godinho      |     GPP    | matheus.godinho@outlook.com    | [@matheusgodinho](https://github.com/matheusgodinho)         |
-| Pedro Henrique       |     GPP    | pedrohsalesf@gmail.com         | [@pedrohenriquesales](https://github.com/pedrohenriquesales) |
-| Thiago Bernardes     |     GPP    | tmb0710@gmail.com              | [@thiagotmb](https://github.com/thiagotmb)                   |
-| André Marques        |     MDS    | andreanmasiro@gmail.com        | [@andreanmasiro](https://github.com/andreanmasiro)           |
-| Guilherme Dos Santos |     MDS    | guilhermefuturo@hotmail.com    | [@gdsrs](https://github.com/gdsrs)                           |
-| Weyler Almeida Gomes |     MDS    | weyler180@hotmail.com          | [@weyleralmeida](https://github.com/weyleralmeida)           |
-| Gabriel Avila        |     MDS    | gabriel.avila.rangel@gmail.com | [@gabrielrangel95](https://github.com/gabrielrangel95)                                     |
-| João Paulo Ribeiro   |    Coach   | johnnys.ribeiro@gmail.com      | [@johnnysribeiro](https://github.com/johnnysribeiro)         |
+<table>
+  <tr>
+    <th>Nome</th>
+    <th>Disciplina</th>
+    <th>E-mail</th>
+    <th>Github</th>
+  </tr>
+  <tr>
+    <td>Luís Filipe</td>
+    <td rowspan="5">GPP</td>
+    <td>luisfrvilela@gmail.com</td>
+    <td><a href"https://github.com/luisfrvilela">@luisfrvilela</a></td>
+  </tr>
+  <tr>
+    <td>Marco William</td>
+    <td>marcowilliamdf@gmail.com</td>
+    <td><a href"https://github.com/marcowilliam">@marcowilliam</a></td>
+  </tr>
+  <tr>
+    <td>Matheus Godinho</td>
+    <td>matheus.godinho@outlook.com</td>
+    <td><a href="https://github.com/matheusgodinho">@matheusgodinho</a></td>
+  </tr>
+  <tr>
+    <td>Pedro Henrique</td>
+    <td>pedrohsalesf@gmail.com</td>
+    <td><a href="https://github.com/pedrohenriquesales">@pedrohenriquesales</a></td>
+  </tr>
+  <tr>
+    <td>Thiago Bernardes</td>
+    <td>tmb0710@gmail.com</td>
+    <td><a href="https://github.com/thiagotmb">@thiagotmb</a></td>
+  </tr>
+  <tr>
+    <td>André Marques</td>
+    <td rowspan="4">MDS</td>
+    <td>andreanmasiro@gmail.com</td>
+    <td><a href="https://github.com/andreanmasiro">@andreanmasiro</a></td>
+  </tr>
+  <tr>
+    <td>Guilherme Dos Santos</td>
+    <td>guilhermefuturo@hotmail.com</td>
+    <td><a href="https://github.com/gdsrs">@gdsrs</a></td>
+  </tr>
+  <tr>
+    <td>Weyler Almeida Gomes</td>
+    <td>weyler180@hotmail.com</td>
+    <td><a href="https://github.com/weyleralmeida">@weyleralmeida</a></td>
+  </tr>
+  <tr>
+    <td>Gabriel Avila</td>
+    <td>gabriel.avila.rangel@gmail.com</td>
+    <td><a href="https://github.com/gabrielrangel95">@gabrielrangel95</a></td>
+  </tr>
+  <tr>
+    <td>João Paulo Ribeiro</td>
+    <td>Coach</td>
+    <td>johnnys.ribeiro@gmail.com</td>
+    <td><a href="https://github.com/johnnysribeiro">@johnnysribeiro</a></td>
+  </tr>
+</table>
