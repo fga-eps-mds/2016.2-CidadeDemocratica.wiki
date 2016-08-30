@@ -17,12 +17,12 @@ O software gera relatórios com uma quantidade de dados que não estão sendo ut
     <td>Luís Filipe</td>
     <td rowspan="5">GPP</td>
     <td>luisfrvilela@gmail.com</td>
-    <td><a href"=https://github.com/luisfrvilela">@luisfrvilela</a></td>
+    <td><a href="https://github.com/luisfrvilela">@luisfrvilela</a></td>
   </tr>
   <tr>
     <td>Marco William</td>
     <td>marcowilliamdf@gmail.com</td>
-    <td><a href"=https://github.com/marcowilliam">@marcowilliam</a></td>
+    <td><a href="https://github.com/marcowilliam">@marcowilliam</a></td>
   </tr>
   <tr>
     <td>Matheus Godinho</td>
