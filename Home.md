@@ -16,5 +16,5 @@ O software gera relatórios com uma quantidade de dados que não estão sendo ut
 | André Marques        |     MDS    | andreanmasiro@gmail.com        | [@andreanmasiro](https://github.com/andreanmasiro)           |
 | Guilherme Dos Santos |     MDS    | guilhermefuturo@hotmail.com    | [@gdsrs](https://github.com/gdsrs)                           |
 | Weyler Almeida Gomes |     MDS    | weyler180@hotmail.com          | [@weyleralmeida](https://github.com/weyleralmeida)           |
-| Gabriel Avila        |     MDS    | gabriel.avila.rangel@gmail.com | [@](https://github.com/)                                     |
+| Gabriel Avila        |     MDS    | gabriel.avila.rangel@gmail.com | [@gabrielrangel95](https://github.com/gabrielrangel95)                                     |
 | João Paulo Ribeiro   |    Coach   | johnnys.ribeiro@gmail.com      | [@johnnysribeiro](https://github.com/johnnysribeiro)         |
