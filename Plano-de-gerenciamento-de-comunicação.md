@@ -13,13 +13,16 @@ Histórico de Revisão
 
 #Sumário
 1. Introdução
-2. Processo de gerencia de comunicação
-3. Matriz de comunicação
-4. Ferramentas utilizadas
+2. Processo de gerencia de comunicação<br>
+  2.1 Informações oficiais <br>
+  2.2 Reuniões<br>
+  2.3 Assuntos Urgentes e Discussões<br>
+  2.4 Treinamentos<br>
+3. Ferramentas utilizadas
 
 ***
 
-#Introdução
+#1. Introdução
 
   O objetivo deste documento se consiste especificamente em oficializar como ocorrerá o planejamento, monitoramento e o controle da comunicação do projeto Cidade Democrática entre os stakeholders, contendo quaisquer ferramentas, reuniões, processos e qualquer outro meio que será utilizado para transmitir informações relevantes do projeto. 
   
@@ -27,7 +30,7 @@ Histórico de Revisão
 
 ***
 
-# Processo de gerencia de comunicação
+#2. Processo de gerencia de comunicação
 
   A documentação oficial das informações será realizada inteiramente via [wiki oficial do projeto](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki). 
   
@@ -35,14 +38,14 @@ Histórico de Revisão
 
 ***
 
-## Informações oficiais 
+##2.1 Informações oficiais 
   
 **Monitoramento**: A revisão e atualização da [wiki oficial do projeto](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki) será realizada de dois em dois dias. O intuito dessa atualização será de rastrear as informações que foram registradas em outras ferramentas extra oficiais e documentar no meio de documentação oficial.
 
 **Controle**: Para o controle das informações transmitidas nas reuniões serão criadas atas no qual o conteúdo deverá seguir o seguinte template [LINK DO TEMPLATE] detalhando cada assunto que foi discutido na reunião e disponibilizando o acesso as informações para os membros não presentes. 
 
 
-## Reuniões
+##2.2 Reuniões
 
 **Monitoramento**: As reuniões oficiais do projeto serão o principal meio de comunicação e propagação de informação entre todo o time de MDS e GPP. 
 
@@ -50,13 +53,13 @@ Histórico de Revisão
 
 _**CRONOGRAMA DE REUNIÕES**_
 
-## Assuntos Urgentes e Discussões
+##2.3 Assuntos Urgentes e Discussões
 
 **Monitoramento**: Assuntos urgentes como dúvidas dos stakeholders, marcação de eventos e reuniões, entrega de artefatos será utilizada a ferramenta de mensageiro instantâneo telegram, todos os membro deverão ter instalado o mensageiro em seus respectivos smartphones e deixar ativada as push notifications. 
 
 **Controle**: Todos os assuntos discutidos que em concordância dos gerentes se tornarem relevantes serão extraídos e repassados para a [wiki oficial do projeto](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki). Em caso da não resposta de algum assunto urgente por algum membro o contato será repetido através de uma ligação telefônica no celular do membro solicitado. 
 
-## Treinamentos
+##2.4 Treinamentos
 
 **Monitoramento**: Os treinamentos serão realizados de forma presencial onde serão transmitidas informações sobre as tecnologias que serão utilizadas durante o projeto, os treinamentos presenciais serão documentados em forma de apostilas que serão disponibilizadas no [LINK das apostilas]. Os treinamentos virtuais serão distribuídos através de video aulas de terceiros que estarão disponíveis no [LINK DAs aulas].
 
@@ -66,7 +69,7 @@ _**CRONOGRAMA DE REUNIÕES**_
 
 ***
 
-#Ferramentas utilizadas
+#3. Ferramentas utilizadas
 
 | Ferramenta                                                                                        	| Descrição                                             	| Finalidade                                                                                                           	|
 |:--------------------------------------------------------------------------------------------------:	|-------------------------------------------------------	|----------------------------------------------------------------------------------------------------------------------	|
