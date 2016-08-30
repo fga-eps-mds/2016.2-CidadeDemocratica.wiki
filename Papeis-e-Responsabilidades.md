@@ -93,7 +93,7 @@ Este documento tem como objetivo definir os papéis de todos os integrantes da e
 <table class="tg">
   <tr>
     <th class="tg-031e" rowspan="4">Gabriel Avila</th>
-    <th class="tg-031e" rowspan="4">Foto</th>
+    <th class="tg-031e" rowspan="4"><img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/gabriel.png" width="400px"/></th>
     <th class="tg-yw4l">Descrição</th>
     <th class="tg-yw4l">Artefatos</th>
   </tr>
