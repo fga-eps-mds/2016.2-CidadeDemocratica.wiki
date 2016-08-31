@@ -194,4 +194,4 @@ A fim de otimização de desempenho da equipe, em conformidade com os processos 
 * Treinamento de controle de custos
 * Treinamento de gerência de escopo
 
-É possível encontrar o detalhamento dos treinamentos citado no [Plano de Treinamento](Plano de Treinamento).
+É possível encontrar o detalhamento dos treinamentos citado no [Plano de Treinamentos](Plano de Treinamentos).
