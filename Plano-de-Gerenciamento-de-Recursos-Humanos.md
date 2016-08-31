@@ -6,6 +6,7 @@ Histórico de Revisão
 | 25/08/2016 | 0.2    | Adição da descrições dos papéis    | Marco William |
 | 26/08/2016 | 0.3    | Adição da introdução    | Marco William |
 | 31/08/2016 | 0.4    | Incorporação e adaptação ao Plano de Gerenciamento de Recursos Humanos | Pedro Sales
+| 31/08/2016 | 0.5    | Elaboração de Funções e Competências e Plano de Gerenciamento de Pessoal | Pedro Sales
 
 
 ***
