@@ -2,7 +2,7 @@ Histórico de Revisão
 
 | Data       | Versão | Modificação | Autor         |
 |------------|--------|-------------|---------------|
-| 25/03/2016 | 1.0    | Criação     | Pedro         |
+| 25/03/2016 | 1.0    | Elaboração     | Pedro         |
 | 29/08/2016 | 1.1    | Sumário e revisão    | Marco William |
 
 
