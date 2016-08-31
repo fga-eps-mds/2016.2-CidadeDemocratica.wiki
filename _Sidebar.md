@@ -20,7 +20,7 @@
 * [Plano de Gerenciamento dos Riscos]()
     * [Registro dos Riscos]()
     * [EAR - Estrutura Analítica dos Riscos](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Estrutura-Anal%C3%ADtica-de-Riscos-(EAR))
-* [Plano de Gerenciamento dos Recursos Humanos]()
+* [Plano de Gerenciamento dos Recursos Humanos](Plano de Gerenciamento dos Recursos Humanos)
 * [Plano de Gerenciamento de Configuração e Mudanças]()
 * [Plano de Gerenciamento da Qualidade]()
 * [Plano de Gerenciamento dos Custos]()
