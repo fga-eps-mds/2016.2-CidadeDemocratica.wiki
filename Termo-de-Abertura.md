@@ -32,7 +32,19 @@ Atualmente, a manipulação da informação é um dos pontos mais fortes que a h
 A disposição dos dados presentes no site inviabiliza uma visão abrangente e estruturada das propostas mais relevantes para o cidadão, ONGs e Órgãos públicos em um período maior que o de um concurso. Com isso, o aplicativo **Cidade Democrática** vem como uma ferramenta que solucione o problema por meio da utilização geral desses dados em formato intuitivo e esquematizado, com o propósito de evitar o desperdício citado.
 
 ##5. Escopo
+
+O escopo do aplicativo **Cidade Democrática** se baseia nas funcionalidades principais de acesso imediato aos dados e relatórios intuitivos com gráficos, com a finalidade de sanar o problema do desperdício de dados, e de quebra, transformar esses dados em informações úteis para o cidadão, contribuindo assim, com o acesso livre à informação.
+
 ###5.1 Premissas do Projeto
+
+A seguir são apresentadas as premissas do projeto **Cidade Democrática**:
+
+1. O aplicativo **Cidade Democrática** tornará mais legíveis os dados disponibilizados pelos administradores do portal **Cidade Democrática**;
+1. O aplicativo **Cidade Democrática** trará informações que promovem a visualização de propostas de melhoria em diversos locais no Brasil.
+1. Todos os artefatos produzidos serão disponibilizados abertamente à comunidade para fins de otimização e transparência no desenvolvimento;
+1. Todo esforço gasto no aplicativo **Cidade Democrática** é visto como uma forma de retorno a população, uma vez que, alunos de faculdades públicas são mantidos com recursos públicos;
+1. A execução do projeto acadêmico, é considerado como algo importante para a sociedade. Portanto, preza-se pela excelência em sua execução.
+
 ##6. Restrições e Riscos
 ###6.1 Restrições
 ###6.2 Riscos
