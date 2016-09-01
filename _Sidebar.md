@@ -19,7 +19,7 @@
 * [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-gerenciamento-de-comunicação)
 * [Plano de Gerenciamento dos Riscos]()
 * [Plano de Gerenciamento de Recursos Humanos](Plano de Gerenciamento de Recursos Humanos)
-* [Plano de Gerenciamento de Configuração e Mudanças]()
+* [Plano de Gerenciamento de Configuração e Mudanças](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-e-Mudan%C3%A7as)
 * [Plano de Gerenciamento da Qualidade]()
 * [Plano de Gerenciamento dos Custos]()
 
