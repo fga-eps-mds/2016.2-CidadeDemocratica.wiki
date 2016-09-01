@@ -18,8 +18,6 @@
 * [Plano de Gerenciamento do Escopo](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Gerenciamento-de-Escopo)
 * [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-gerenciamento-de-comunicação)
 * [Plano de Gerenciamento dos Riscos]()
-    * [Registro dos Riscos]()
-    * [EAR - Estrutura Analítica dos Riscos](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Estrutura-Anal%C3%ADtica-de-Riscos-(EAR))
 * [Plano de Gerenciamento de Recursos Humanos](Plano de Gerenciamento de Recursos Humanos)
 * [Plano de Gerenciamento de Configuração e Mudanças]()
 * [Plano de Gerenciamento da Qualidade]()
