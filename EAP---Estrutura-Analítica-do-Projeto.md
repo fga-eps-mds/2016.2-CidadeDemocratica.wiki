@@ -10,8 +10,9 @@ Histórico de Revisão
 ***
 ##Versão atual:<br><br>
 
-![EAP v02](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/eap_v02.png)
+![EAP v03](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/EAP_v03.png)
 
 <br>
 ##Outras versões:
 * [Versão 1](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/eap_versao1.png)
+* [Versão 2](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/eap_v02.png)
