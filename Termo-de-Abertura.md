@@ -86,6 +86,13 @@ A seguir são apresentadas as premissas do projeto **Cidade Democrática**:
 
 ##6. Restrições e Riscos
 ###6.1 Restrições
+
+A seguir são apresentadas as restrições do projeto **Cidade Democrática**
+
+1. O aplicativo **Cidade Democrática** está voltado exclusivamente para a plataforma móvel, especificamente para o sistema operacional Android versão 5.0;
+1. O desenvolvimento do projeto está limitado ao custo máximo definido, visto que o projeto conta com recursos oriundos, exclusivamente, dos próprios alunos.
+1. O prazo disponível para desenvolvimento do projeto é de aproximadamente 16 semanas.
+
 ###6.2 Riscos
 
 1. Integrantes do grupo abandonarem a disciplina.
