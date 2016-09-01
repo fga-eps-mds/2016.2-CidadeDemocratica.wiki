@@ -11,7 +11,7 @@ Histórico de Revisão
 #Sumário 
 
 1. Introdução
-2. Ferramentas utilizadas
+2. Ferramentas utilizadas<br>
  2.1. Chefe<br>
  2.2. Git<br>
   + Rotinas e padrões
