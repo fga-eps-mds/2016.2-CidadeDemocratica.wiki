@@ -88,6 +88,14 @@ A seguir são apresentadas as premissas do projeto **Cidade Democrática**:
 ###6.1 Restrições
 ###6.2 Riscos
 
+1. Integrantes do grupo abandonarem a disciplina.
+
+> _**Plano de Acao** : Replanejamento do cronograma, realocação de responsabilidades de atividades, e, caso necessário, reduzir o escopo do projeto_
+
+1. O aplicativo **Cidade Democrática** não tornará mais legíveis os dados disponibilizados pelos administradores do portal **Cidade Democrática**
+
+> _**Plano de Acao** : Realizar novos estudos dos dados disponibilizados a fim de desenvolver funcionalidades que garantam a utilidade das informações e os dados mais legíveis_
+
 ##7. Custos
 
 Para realizar a estimativa de custos do projeto deve se realizar uma análise das necessidades com o olhar da relação de atividade X tempo. Os custos podem ser calculados em diversas áreas e níveis diferentes, como mão de obra, internet, maquinário e etc, entretanto, é necessário que os custos estejam alinhados à duração das atividades e do projeto.
