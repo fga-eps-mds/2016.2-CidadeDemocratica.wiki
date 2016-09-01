@@ -3,6 +3,45 @@ Histórico de Revisão
 | Data       | Versão | Modificação | Autor         |
 |------------|--------|-------------|---------------|
 | 23/03/2016 | 0.1    | Criação     | Luís Filipe   |
+| 01/09/2016 | 0.2    | Sumário     | Marco William   |
+
+
+***
+
+***
+
+#Sumário 
+
+1. Introdução
+2. Descrição do Projeto
+3. Propósito do projeto
+4. Oportunidade de Negócio
+5. Escopo<br>
+ 5.1 Premissas do Projeto
+6. Restrições e Riscos<br>
+ 6.1 Restrições<br>
+ 6.2 Riscos
+7. Custos<br>
+ 7.1 Estimativas<br>
+  7.1.1 Recursos Humanos<br>
+   7.1.1.1 Integrantes<br>
+   7.1.1.2 Tempo total do projeto em horas<br>
+   7.1.1.3 Custo médio por aluno/hora [CMAH]<br>
+   7.1.1.4 Custo total de Recursos Humanos [CTRH]<br>
+  7.1.2 Equipamentos e Serviços<br>
+   7.1.2.1 Aparatos Tecnológicos<br>
+   7.1.2.2 Custo com Internet<br> 
+   7.1.2.3 Custo com energia elétrica<br>
+   7.1.2.4 Custo com hospedagem do projeto<br>
+ 7.2 Custo Total<br>
+8. Entregáveis Do Projeto<br>
+ 8.1 Release 1<br>
+ 8.2 Release 2<br>
+9. Envolvidos<br>
+ 9.1 Partes interessadas<br>
+ 9.2 Papeis e responsabilidades<br>
+10. Ferramentas e Estratégias de Comunicação
+11. Referências bibliográficas
 
 
 ***
