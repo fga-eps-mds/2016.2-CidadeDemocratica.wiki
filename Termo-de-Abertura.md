@@ -10,8 +10,21 @@ Histórico de Revisão
 #Termo de Abertura
 
 ##1. Introdução
+
+O documento tem como objetivo exemplificar quais os rumos e segmentos que o projeto **Cidade Democrática** deve guiar-se, de modo que os dados apresentados e relatórios gerados pelo portal do **Cidade Democrática** sejam apresentados de maneira mais dinâmica, clara e objetiva aos interessados.
+
+Este documento explana como o projeto está organizado e suas respectivas restrições e objetivos.
+
 ##2. Descrição do Projeto
+
+O aplicativo **Cidade Democrática** trata-se de uma solução de software para sistemas móveis portadores do sistema operacional Android®. Tem como objetivo disponibilizar os dados do portal **Cidade Democrática** de forma relevante para os cidadãos brasileiros. Para atingir o objetivo, o aplicativo irá apresentar ao cidadão diversas informações relevantes referentes aos dados coletados pelo site, como, por exemplo, o posicionamento de usuários mais ativos, categorias de projetos mais comentados, entre outras possibilidades.
+
 ##3. Propósito do projeto
+
+Os dados são oriundos do portal **Cidade Democrática**, que é um aplicativo web que viabiliza projetos sociais sugeridos por cidadãos e, por meio de concursos, permite que ganhem visibilidade no meio político, ganhando maior visibilidade. Porém, os dados são apresentados de forma pouco intuitiva e sem preocupação com a usabilidade. Para isso, alguns alunos da Universidade de Brasília do curso de Engenharia de Software, no intuito de promover a cidadania e melhor aproveitamento dos dados, decidiram por iniciar este projeto para tornar esse problema uma solução para qualquer cidadão brasileiro.
+
+Assim sendo, o aplicativo **Cidade Democrática** prevê uma série de sínteses dos dados gerados pelos relatórios dos administradores do portal web a fim de melhorar o aproveitamento desses dados e ser melhor aproveitado pelo cidadão no conhecimento de propostas e concursos da sua cidade e do Brasil.
+
 ##4. Oportunidade de Negócio
 ##5. Escopo
 ###5.1 Premissas do Projeto
