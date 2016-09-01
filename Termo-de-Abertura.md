@@ -99,9 +99,21 @@ A seguir são apresentadas as restrições do projeto **Cidade Democrática**
 
 > _**Plano de Acao** : Replanejamento do cronograma, realocação de responsabilidades de atividades, e, caso necessário, reduzir o escopo do projeto_
 
-1. O aplicativo **Cidade Democrática** não tornará mais legíveis os dados disponibilizados pelos administradores do portal **Cidade Democrática**
+2. O aplicativo **Cidade Democrática** não tornará mais legíveis os dados disponibilizados pelos administradores do portal **Cidade Democrática**
 
 > _**Plano de Acao** : Realizar novos estudos dos dados disponibilizados a fim de desenvolver funcionalidades que garantam a utilidade das informações e os dados mais legíveis_
+
+3. Todo esforço gasto no aplicativo **Cidade Democrática** não está sendo visto como uma forma de retorno a sociedade;
+
+> _**Plano de Acao** : Redefinir o escopo do projeto para abranger funcionalidades que tragam benefícios tangíveis para a população brasileira_
+
+4. Todos os artefatos produzidos não estão sendo disponibilizados abertamente a comunidade;
+
+> _**Plano de Acao** : Definir uma nova ferramenta de armazenamento dos artefatos que permita a visualização desses pela comunidade._
+
+5. Não preza-se pela excelência na execução do desenvolvimento do sistema.
+
+> _**Plano de Acao** : Capacitar e conscientizar a equipe pela precariedade do sistema que está sendo desenvolvido para aumentar a excelência e a qualidade do projeto e do sistema._
 
 ##7. Custos
 
