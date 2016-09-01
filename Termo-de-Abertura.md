@@ -26,6 +26,11 @@ Os dados são oriundos do portal **Cidade Democrática**, que é um aplicativo w
 Assim sendo, o aplicativo **Cidade Democrática** prevê uma série de sínteses dos dados gerados pelos relatórios dos administradores do portal web a fim de melhorar o aproveitamento desses dados e ser melhor aproveitado pelo cidadão no conhecimento de propostas e concursos da sua cidade e do Brasil.
 
 ##4. Oportunidade de Negócio
+
+Atualmente, a manipulação da informação é um dos pontos mais fortes que a humanidade possui. Com informações sendo compartilhadas por todos os meios de comunicação, o aproveitamento de todo o potencial desses dados se torna algo quase impossível, o que causa um dos grandes problemas vigentes, o desperdício de dados, que pode ser visto no contexto do site **Cidade Democrática**.
+
+A disposição dos dados presentes no site inviabiliza uma visão abrangente e estruturada das propostas mais relevantes para o cidadão, ONGs e Órgãos públicos em um período maior que o de um concurso. Com isso, o aplicativo **Cidade Democrática** vem como uma ferramenta que solucione o problema por meio da utilização geral desses dados em formato intuitivo e esquematizado, com o propósito de evitar o desperdício citado.
+
 ##5. Escopo
 ###5.1 Premissas do Projeto
 ##6. Restrições e Riscos
