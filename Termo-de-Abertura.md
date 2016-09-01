@@ -141,6 +141,9 @@ O **Cidade Democrática** possuirá, ao todo, dois entregáveis, com seus marcos
 | Alunos de GPP        | Alunos da disciplina Gestão de Portfólios e Projetos de Software                                                   |  Gerenciar e auxiliar o desenvolvimento                                           | Alto                  |
 | Professor            | Professora da disciplina de Metodos de Desenvolvimento de Software e Gestão de Portifólios e Projetos de Software. | Auxiliar, acompanhar e avaliar os alunos e o projeto das disciplinas de MDS e GPP | Médio                 |
 | Coaches de MDS e GPP | Monitores das disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portifólios e Projetos de Software | Acompanhar e auxiliar os alunos das disciplinas de MDS e GPP                      | Médio                 |
+| Administradores de Concursos do Cidade Democrática | Os administradores são fundamentais, uma vez que são eles os que criam os concursos do Cidade Democrática. Eles podem, também, gerar relatórios a partir do site Cidade Democrática. | Interagir com o Cidade Democrática para produzir os dados a serem analisados.                      | Alto                 |
+| Cidadãos | Os cidadãos são os principais agentes neste projeto, são eles os responsáveis de criar todo o conteúdo e qualquer tipo de dado referente ao site Cidade Democrática. | Interagir com o Cidade Democrática para produzir os dados a serem analisados.                      | Médio                 |
+| Governo Federal | Órgao responsável pela realização das propostas dos cidadãos | Tomar providências sobre os problemas apresentados pelos cidadãos.                     | Médio                 |
 
 ###9.2 Papeis e Responsabilidades
 
@@ -167,6 +170,7 @@ Abaixo temos uma tabela em relação aos outros meios de comunicação e os meio
 | ![hangouts](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/hangouts.png)  Hangouts     	| Comunicação                       	| Reuniões não presenciais, com a possibilidade de trabalho em conjunto, compartilhamento de tela, discussões, entre outros.                                                                                   	|
 | ![telegram](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/telegram.png) Telegram      	| Comunicação   	| Facilitar a comunicação entre os integrantes de forma rápida, para comunicados, tirar dúvidas e marcar reuniões. 	|
 | ![github](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/github.png) Github            	| Versionamento do código        	| Permitir o trabalho remoto a ser realizado pela equipe, evitando retrabalho no desenvolvimento do software.                                                                     	|
+| ![gantter](https://s2.graphiq.com/sites/default/files/688/media/images/t2/Gantter_4213686.jpg) Gantter            	| Gerenciamento | Manter a equipe informada sobre: planejamento geral, responsabilidades, novas tarefas, tarefas finalizadas e datas das respectivas tarefas. |       
 
 
 ##11. Referências Bibliográficas
