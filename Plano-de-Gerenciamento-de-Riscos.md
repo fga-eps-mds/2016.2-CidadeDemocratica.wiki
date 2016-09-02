@@ -1,24 +1,21 @@
-# 1. Objetivo
+# 1. Introdução
 Este documento tem como objetivo principal determinar as diretrizes de ações do plano de gerenciamento dos riscos do projeto, buscando rastrear e entender os impactos que os riscos, tanto positivos quanto negativos, podem influenciar no projeto.
 
-# 2. Introdução
-
-
-# 3. Processo
-## 3.1. Identificar os riscos 
+# 2. Processo
+## 2.1. Identificar os riscos 
 Esta primeira etapa é aquela na qual todos os possíveis riscos no projeto serão mapeados e listados. Nesta etapa irá ser repetida por todo o período do projeto, onde a cada iteração uma nova busca por riscos será realizada, porque a cada momento um novo risco pode surgir.
 
-##3.2. Categorizar riscos
+## 2.2. Categorizar riscos
 Os riscos que foram identificados serão separados de acordo com as suas características. A escolha da categorias são de acordo com as possíveis áreas em que os riscos podem ser gerados em um projeto. Para demonstrar visualmente as categorias, será utilizada a Estrutura Analítica dos Riscos (EAR).
 
-## 3.3. Análise Qualitativa dos Riscos: 
+## 2.3. Análise Qualitativa dos Riscos 
 Para planejar as ações necessárias para tratar um risco é necessário o entendimento da sua natureza, para isso os riscos serão analisados através de dois parâmetros: 
 * **Probabilidade de acontecimento:** será classificada de muito baixa até muito alta.
 * **Impacto no projeto:** será classificado de muito baixo até muito alto.
 
 Cada uma das categorias serão  com valores representativos de 1 a 5, do menor para o maior. E o peso de um determinado é a multiplicação de seus dois parâmetros.
 
-## 3.4. Priorização dos riscos
+## 2.4. Priorização dos riscos
 Todos os riscos serão priorizados através do seu peso gerado na análise quantitativa, onde quanto maior o seu peso, maior será a sua prioridade no projeto. A lista de pesos está organizada segundo a seguinte tabela:
 
 | Probabilidade / Impacto | Muito baixo | Baixo | Médio | Alto | Muito Alto |
@@ -37,5 +34,5 @@ As prioridades serão classificadas através do seguinte modelo:
 | Média      | < 10  |
 | Alta       | <= 25 |
 
-## 3.4. Ações estratégicas
+## 2.5. Ações estratégicas
 Para cada risco que foi listado inicialmente será identificada primeiramente a capacidade de existir uma ação estratégica, caso exista, será descrita qual a ação planejada pela equipe. 
