@@ -40,8 +40,9 @@ Sempre que algum desenvolvedor for começar a trabalhar em um caso de uso deve-s
 
 ```git
 1. $ git checkout master
-2. $ git merge upstream/master
-3. $ git checkout -b "nome_do_caso_de_uso"
+2. $ git fetch upstream
+3. $ git merge upstream/master
+4. $ git checkout -b "nome_do_caso_de_uso"
 ```
 
 Os commits devem englobar modificações pequenas porém significativas e devem seguir o seguinte padrão de mensagem:
