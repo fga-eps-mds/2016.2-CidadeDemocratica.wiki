@@ -5,7 +5,7 @@
 * [Termo de Abertura](https://github.com/fga-gpp-mds/2016.2-Time08-CidadeDemocratica/wiki/Termo-de-Abertura)
 * [EAP - Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2016.2-Time08-CidadeDemocratica/wiki/EAP---Estrutura-Anal%C3%ADtica-do-Projeto)
 * [Cronograma do Projeto](https://github.com/fga-gpp-mds/2016.2-Time08-CidadeDemocratica/wiki/Cronograma)
-* [[Registro do Controle dos Custos]]
+* [Registro do Controle dos Custos](https://docs.google.com/spreadsheets/d/1IfRAED8Q2pKiv-sdwpJVb8LOLkaFb9qv0jmijPYi0LU/edit?usp=sharing)
 * [[Análises Estáticas do Código]]
 * [[Cobertura de Testes Unitários]]
 
