@@ -12,10 +12,10 @@ Histórico de Revisão
 
 1. Introdução
 2. Ferramentas utilizadas<br>
- 2.1. Chefe<br>
- 2.2. Git<br>
+ 2.1. Git<br>
   + Rotinas e padrões
   + Política de merge request
+  + Finalização da branch
 
 ***
 
@@ -24,9 +24,7 @@ Histórico de Revisão
 Este documento descreve o plano de gerenciamento de configuração de mudanças e tem como objetivo deixar todos os integrantes do projeto por dentro de como ocorrerão as configurações de ambiente, as rotinas e padrões de nomenclatura realizadas durante as mudanças do mesmo.
 
 #2Ferramentas utilizadas
-##2.1 Chefe
-
-##2.2 Git
+##2.1 Git
 
 ### Rotinas e padrões
 
@@ -56,3 +54,21 @@ Os commits devem englobar modificações pequenas porém significativas e devem 
 Após realizar todas as modificações necessárias e o caso de uso estiver com no mínimo 30% de cobertura, o desenvolvedor deve ir na interface do Github e solicitar o merge request. A integração contínua será responsável por verificar se o merge request possui 30% de cobertura validando ou invalidando a solicitação.
 
 A equipe de GPP é reponsável por baixar o código do request testar localmente, refatorar e realizar o merge com o repositório principal.
+
+## Finalização da branch
+
+Após o merge request ser aceito a branch pode ser apagada do fork, para isso basta seguir os seguintes comandos:
+
+Para deletar localmente:
+
+```git
+1. $ git branch -d nome_da_branch
+```
+
+Para deletar remoto:
+
+```git
+1. $ git push origin --delete <nome_da_branch>
+```
+
+Após realizar esses dois passos a branch será deletada tanto do repositório local quanto do remoto.
