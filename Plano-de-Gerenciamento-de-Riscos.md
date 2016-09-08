@@ -16,7 +16,7 @@ Histórico de Revisão
 
 >[3.1 Identificar os riscos] (#31-identificar-os-riscos) 
 
->[3.2 Categorizar riscos] (#32-Categorizar riscos)
+>[3.2 Categorizar riscos] (#32-categorizar-riscos)
 
 >[3.3 Análise Qualitativa dos Riscos] (#33-análise-qualitativa-dos-riscos)
 
