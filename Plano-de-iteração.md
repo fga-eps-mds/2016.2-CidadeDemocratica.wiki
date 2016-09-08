@@ -36,9 +36,9 @@ Histórico de Revisão
 
 >[3.2 Plano](#32-plano)
 
->[3.3. Casos de uso](#33-casos de uso)
+>[3.3 Casos de uso](#33-casos de uso)
 
->[3.4. Critérios de Avaliação](#34-critérios-de-avaliação)
+>[3.4 Critérios de Avaliação](#34-critérios-de-avaliação)
 
 ***
 
