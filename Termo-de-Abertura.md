@@ -34,10 +34,14 @@ Histórico de Revisão
 
 >[7.1 Estimativas](#71-estimativas)
 
-  7.1.1 Recursos Humanos<br>
-   7.1.1.1 Integrantes<br>
-   7.1.1.2 Tempo total do projeto em horas<br>
-   7.1.1.3 Custo médio por aluno/hora [CMAH]<br>
+>>[7.1.1 Recursos Humanos](#711-recursos-humanos)
+
+>>>[7.1.1.1 Integrantes](#7111-integrantes)
+
+>>>[7.1.1.2 Tempo total do projeto em horas](#7112-tempo-total-do-projeto-em-horas)
+
+>>>[7.1.1.3 Custo médio por aluno/hora [CMAH]](#7113-custo-médio-por-aluno/hora-[CMAH])
+
    7.1.1.4 Custo total de Recursos Humanos [CTRH]<br>
   7.1.2 Equipamentos e Serviços<br>
    7.1.2.1 Aparatos Tecnológicos<br>
