@@ -1,1 +1,120 @@
-.
+Histórico de revisões
+
+<h1></h1>
+<table>
+<tbody>
+<tr>
+<td>
+<p>Data</p>
+</td>
+<td>
+<p>Vers&atilde;o </p>
+</td>
+<td>
+<p>Descri&ccedil;&atilde;o</p>
+</td>
+<td>
+<p>Autor</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>01/09/16</p>
+</td>
+<td>
+<p>1.0</p>
+</td>
+<td>
+<p>Adicionando introdu&ccedil;&atilde;o, representa&ccedil;&atilde;o da arquitetura e metas e descri&ccedil;&atilde;o da arquitetura</p>
+</td>
+<td>
+<p>Andr&eacute;</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>03/09/16</p>
+</td>
+<td>
+<p>1.1</p>
+</td>
+<td>
+<p> Criando Vis&atilde;o de casos de uso e vis&atilde;o l&oacute;gica</p>
+</td>
+<td>
+<p>Gabriel,</p>
+<p>Andr&eacute;,</p>
+<p>Guilherme</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>03/09/16</p>
+</td>
+<td>
+<p>1.2</p>
+</td>
+<td>
+<p>Revisando vis&atilde;o l&oacute;gica</p>
+</td>
+<td>
+<p>Andr&eacute;</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>04/09/16</p>
+</td>
+<td>
+<p>1.3</p>
+</td>
+<td>
+<p>Atualizando casos de uso e vis&atilde;o l&oacute;gica</p>
+</td>
+<td>
+<p>Andr&eacute;, Weyler</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+***
+
+#Sumário
+
+1 Introdução
+1.1 Finalidade
+1.2 Escopo
+2.Representação da Arquitetura
+
+***
+
+#1 Introdução
+##1.1 Finalidade 
+
+Este documento apresentará uma visão geral da Arquitetura que será implementada no aplicativo por meio de diagramas e textos. A construção da arquitetura do software será guiada por este documento.
+
+##1.2 Escopo
+
+O aplicativo Android Cidade Democrática terá sua arquitetura totalmente baseada neste documento. O padrão arquitetural apresentado neste documento deve ser seguido em código, prevenindo, assim, inconsistências durante o desenvolvimento.
+
+#2 Representação da Arquitetura
+
+O modelo de arquitetura adotado será o MVC (Model-View-Controller). Este modelo propõe a modularização do projeto em três componentes: _Model_, _View_ e _Controller_, o que melhora a manutenibilidade, qualidade e entendimento do código. Será contida também uma camada Requester.
+
+##2.1 Model
+
+A _model_ define a estrutura dos dados que serão usados no sistema. Serve de modelo para os dados que serão instanciados, manipulados e persistidos.
+
+##2.2 View
+
+A _view_ é a camada de visão, e é a camada com a qual o usuário interage. Os inputs passados à _view_ pelo usuário são transmitidos à _controller_, que cuida das regras de negócio.
+
+##2.3 Controller
+
+A _controller_ é a ponte entre a _view_ e a _model_. Essa camada é responsável por preencher a _view_ com as informações da _model_, como também tratar os inputs que vêm da _view_ e executar as devidas ações.
+
+##2.4 Requester
+
+A _requester_ é a camada responsável por obter os dados da fonte, não importando a sua origem (Bando de Dados, API, etc.).
+
