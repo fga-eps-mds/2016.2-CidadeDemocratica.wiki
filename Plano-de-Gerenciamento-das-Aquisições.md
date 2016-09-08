@@ -4,6 +4,22 @@ Histórico de Revisão
 |------------|--------|-------------|---------------|
 | 05/09/2016 | 0.1    | Criação     | Pedro Sales |
 
+# Sumário
+
+[1 Introdução](#1-introdução)
+
+[2 Gerenciamento de Aquisições no Projeto] (#2-gerenciamento-de-aquisições-no-projeto)
+
+>[2.1 Descrição dos processos de gerenciamento] (#21-descrição-dos-processos-de-gerenciamento)
+
+>[2.1.1 Planejar o Gerenciamento das Aquisições] (#211-planejar-o-gerenciamento-das-aquisições)
+
+>[2.1.2 Realizar as Aquisições] (#212-realizar-as-aquisições)
+
+>[2.1.3 Administrar as Aquisições] (#213-administrar-as-aquisições)
+
+>[2.1.4 Encerrar as Aquisições] (#214-encerrar-as-aquisições)
+
 # 1.Introdução
 
 De acordo com o guia PMBOK, o gerenciamento de aquisições inclui atividades de processos para aquisição de produtos e serviços necessários para o sucesso do projeto em questão, de forma que estes atendam adequadamente as necessidades do projeto, aumentando a eficiência em aquisições e fazendo um melhor uso dos recursos internos e externos. Tais planos visam ainda acelerar o cronograma e reduzir os riscos relacionados.
@@ -14,18 +30,18 @@ De acordo com o guia PMBOK, o gerenciamento de aquisições inclui atividades de
 
 ## 2.1 Descrição dos processos de gerenciamento
 
-## Planejar o Gerenciamento das Aquisições:
+### 2.1.1 Planejar o Gerenciamento das Aquisições:
 
 Na fase de planejamento é feita a documentação das decisões de aquisição tomadas pela gerência, levando em conta pesquisas de mercado e riscos relacionados, identificando a abordagem e os fornecedores em potencial para cada produto e/ou serviço.
 
-## Realizar as Aquisições:
+### 2.1.2 Realizar as Aquisições:
  
 Tomando por base a documentação levantada na fase de de planejamento, referente às pesquisas de mercado e riscos, são selecionados os fornecedores para as devidas aquisições e então, após alinhamento com os membros da equipes, é efetivada a aquisição dos produtos e bens necessários. 
 
-## Administrar as Aquisições:
+### 2.1.3 Administrar as Aquisições:
 
 É realizado um controle das aquisições, de forma a avaliar o desempenho e viabilidade de manutenção. Em casos de resultados insatisfatórios, são planejadas intervenções e reavaliações de mercado.
 
-## Encerrar as Aquisições:
+### 2.1.4 Encerrar as Aquisições:
 
 Finalmente, após o planejamento, realização e administração das aquisições, é feito o encerramento do plano de aquisições, de forma a garantir a eficácia do mesmo. 
