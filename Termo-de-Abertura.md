@@ -66,7 +66,7 @@ Histórico de Revisão
 
 >[9.1 Partes interessadas](#91-partes-interessadas)
 
->[9.2 Papeis e responsabilidades](#92-papeis-e-responsabilidades]
+>[9.2 Papeis e responsabilidades](#92-papeis-e-responsabilidades)
 
 [10 Ferramentas e Estratégias de Comunicação](#10-ferramentas-e-estratégias]
 
