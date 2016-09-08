@@ -5,20 +5,29 @@ Histórico de Revisão
 | 23/08/2016 | 0.1    | Criação     | Matheus Godinho |
 | 23/08/2016 | 0.2    | Adição dos treinamentos iniciais de mds e com o coach    | Matheus Godinho |
 | 29/08/2016 | 0.3    | Sumário e revisão    | Marco William |
+| 08/09/2016 | 0.4    | Navegabilidadae | Pedro Sales |
 
 
 ***
 
 #Sumário
-1. Treinamento Git
-2. Treinamento RUP
-3. Documento de Visão e Arquitetura
-4. Treinamento de Linguagem<br>
-  4.1 Java<br>
-  4.2 Android<br>
-5. Treinamento de testes
-6. Treinamento de controle de custos
-7. Treinamento de Gerência de escopo
+[1 Treinamento Git](#1-treinamento-git)
+
+[2 Treinamento RUP](#2-treinamento-rup)
+
+[3 Documento de Visão e Arquitetura](#3-documento-de-visão-e-arquitetura)
+
+[4 Treinamento de Linguagem](#4-treinamento-de-linguagem)
+
+>[4.1 Java](#41-Java)
+
+>[4.2 Android](#42-android)
+
+>[5 Treinamento de testes](#5-treinamento-de-testes)
+
+>[6 Treinamento de controle de custos](#6-treinamento-de-controle-de-custos)
+
+>[7 Treinamento de Gerência de escopo](#7-treinamento-de-gerência-de-escopo)
 
 ***
 #1. Treinamento Git
