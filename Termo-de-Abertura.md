@@ -2,7 +2,7 @@ Histórico de Revisão
 
 | Data       | Versão | Modificação | Autor         |
 |------------|--------|-------------|---------------|
-| 23/03/2016 | 0.1    | Criação     | Luís Filipe   |
+| 23/08/2016 | 0.1    | Criação     | Luís Filipe   |
 | 01/09/2016 | 0.2    | Sumário     | Marco William   |
 
 
@@ -12,7 +12,7 @@ Histórico de Revisão
 
 #Sumário 
 
-1. [Introdução](#1.-introdução)
+1. [Introdução](#1-introdução)
 2. Descrição do Projeto
 3. Propósito do projeto
 4. Oportunidade de Negócio
