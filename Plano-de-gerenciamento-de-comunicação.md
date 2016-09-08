@@ -42,16 +42,14 @@ Histórico de Revisão
   
 **Monitoramento**: A revisão e atualização da [wiki oficial do projeto](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki) será realizada de dois em dois dias. O intuito dessa atualização será de rastrear as informações que foram registradas em outras ferramentas extra oficiais e documentar no meio de documentação oficial.
 
-**Controle**: Para o controle das informações transmitidas nas reuniões serão criadas atas no qual o conteúdo deverá seguir o seguinte template [LINK DO TEMPLATE] detalhando cada assunto que foi discutido na reunião e disponibilizando o acesso as informações para os membros não presentes. 
+**Controle**: Para o controle das informações transmitidas nas reuniões serão criadas atas no qual o conteúdo deverá seguir o seguinte [template](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Reunião-1) detalhando cada assunto que foi discutido na reunião e disponibilizando o acesso as informações para os membros não presentes. 
 
 
 ##2.2 Reuniões
 
 **Monitoramento**: As reuniões oficiais do projeto serão o principal meio de comunicação e propagação de informação entre todo o time de MDS e GPP. 
 
-**Controle**: Para o rastreio dos membros presentes em reuniões sejam locais ou remotas será utilizado o quadro de faltas disponível em [LINK das falta] .
-
-_**CRONOGRAMA DE REUNIÕES**_
+**Controle**: Para o rastreio dos membros presentes em reuniões sejam locais ou remotas será utilizado o quadro de faltas disponível em [reuniões](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Reuniões) .
 
 ##2.3 Assuntos Urgentes e Discussões
 
@@ -61,11 +59,9 @@ _**CRONOGRAMA DE REUNIÕES**_
 
 ##2.4 Treinamentos
 
-**Monitoramento**: Os treinamentos serão realizados de forma presencial onde serão transmitidas informações sobre as tecnologias que serão utilizadas durante o projeto, os treinamentos presenciais serão documentados em forma de apostilas que serão disponibilizadas no [LINK das apostilas]. Os treinamentos virtuais serão distribuídos através de video aulas de terceiros que estarão disponíveis no [LINK DAs aulas].
+**Monitoramento**: Os treinamentos serão realizados de forma presencial onde serão transmitidas informações sobre as tecnologias que serão utilizadas durante o projeto, os treinamentos presenciais serão documentados em forma de slides que serão disponibilizados no drive. Os treinamentos virtuais serão distribuídos através de video aulas de terceiros.
 
 **Controle**: Será realizado uma controle de faltas nos treinamentos, afim de garantir que essa informação foi perpassada corretamente ao final de cada treinamento será deixado um desafio onde quem recebeu o treinamento deverá treinar o conteúdo adquirido e quem faltou deverá estudar o conteúdo abordado para garantir a entrega do desafio. 
-   
-   _**CRONOGRAMA DE TREINAMENTOS**_
 
 ***
 
