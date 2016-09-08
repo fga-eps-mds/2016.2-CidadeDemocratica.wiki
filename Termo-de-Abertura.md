@@ -12,25 +12,25 @@ Histórico de Revisão
 
 #Sumário 
 
-[1.Introdução](#1-introdução)
+[1 Introdução](#1-introdução)
 
-[2.Descrição do Projeto](#2-descrição-do-projeto)
+[2 Descrição do Projeto](#2-descrição-do-projeto)
 
-[3.Propósito do projeto](#3-propósito-do-projeto)
+[3 Propósito do projeto](#3-propósito-do-projeto)
 
-[4.Oportunidade de Negócio](#4-oportunidade-de-negócio)
+[4 Oportunidade de Negócio](#4-oportunidade-de-negócio)
 
-[5.Escopo](#5-escopo)
+[5 Escopo](#5-escopo)
 
  > [5.1 Premissas do Projeto](#51-premissas-do-projeto)
 
-[6.Restrições e Riscos](#6-restrições-e-riscos)
+[6 Restrições e Riscos](#6-restrições-e-riscos)
 
 >[6.1 Restrições](#61-restrições)
 
 >[6.2 Riscos](#62-riscos)
 
-[7.Custos](#7-custos)
+[7 Custos](#7-custos)
 
 >[7.1 Estimativas](#71-estimativas)
 
@@ -40,23 +40,37 @@ Histórico de Revisão
 
 >>>[7.1.1.2 Tempo total do projeto em horas](#7112-tempo-total-do-projeto-em-horas)
 
->>>[7.1.1.3 Custo médio por aluno/hora [CMAH]](#7113-custo-médio-por-aluno/hora-[CMAH])
+>>>[7.1.1.3 Custo médio por aluno/hora [CMAH]](#7113-custo-médio-por-aluno/hora)
 
-   7.1.1.4 Custo total de Recursos Humanos [CTRH]<br>
-  7.1.2 Equipamentos e Serviços<br>
-   7.1.2.1 Aparatos Tecnológicos<br>
-   7.1.2.2 Custo com Internet<br> 
-   7.1.2.3 Custo com energia elétrica<br>
-   7.1.2.4 Custo com hospedagem do projeto<br>
- 7.2 Custo Total<br>
-8. Entregáveis Do Projeto<br>
- 8.1 Release 1<br>
- 8.2 Release 2<br>
-9. Envolvidos<br>
- 9.1 Partes interessadas<br>
- 9.2 Papeis e responsabilidades<br>
-10. Ferramentas e Estratégias de Comunicação
-11. Referências bibliográficas
+>>>[7.1.1.4 Custo total de Recursos Humanos [CTRH]](#7114-custo-total-de-recursos-humanos)
+
+>>[7.1.2 Equipamentos e Serviços](#712-equipamentos-e-serviços)
+
+>>>[7.1.2.1 Aparatos Tecnológicos](#7121-aparatos-tecnológicos)
+
+>>>[7.1.2.2 Custo com Internet](#7122-custo-com-internet)
+ 
+>>>[7.1.2.3 Custo com energia elétrica](#7123-custo-com-energia-elétrica)
+
+>>>[7.1.2.4 Custo com hospedagem do projeto](#7124-custo-com-hospedagem-do-projeto)
+
+>[7.2 Custo Total](#72-custo-total)
+
+[8 Entregáveis Do Projeto](#8-entregáveis-do-projeto)
+
+>[8.1 Release 1](#81-release-1)
+
+>[8.2 Release 2](#82-release-2)
+
+[9 Envolvidos](#9-envolvidos)
+
+>[9.1 Partes interessadas](#91-partes-interessadas)
+
+>[9.2 Papeis e responsabilidades](#92-papeis-e-responsabilidades]
+
+[10 Ferramentas e Estratégias de Comunicação](#10-ferramentas-e-estratégias]
+
+[11 Referências bibliográficas](#11-referências-bibliográficas)
 
 
 ***
@@ -155,7 +169,7 @@ Para realizar o cálculo do tempo total do projeto, levou-se em conta que o proj
 * Release 02 = 8 (semanas) x 5 (dias) x 2 (horas) = 80 horas.
 * Tempo total do projeto (horas) = Release 01 + Release 02 = **141.4 horas**.
 
-#####7.1.1.3 Custo médio por aluno/hora [CMAH]
+#####7.1.1.3 Custo médio por aluno/hora
 
 De acordo com o Relatório de Gestão [1] do ano de 2015 da Universidade de Brasília , o custo anual de um aluno de Engenharia da FGA no ano de 2015 foi de R$ 11.020,00. Considerando que o curso de graduação em Engenharia de Software possui 240 créditos previstos em um período de 5 anos, e que cada crédito corresponde à 15 horas/aula. Chegamos ao total de 3600 horas para a realização do curso em 5 anos, totalizando assim, **720 horas anuais**. Dessa forma, dividindo-se o custo anual de um aluno pelo número de horas anuais, chegamos ao custo por hora de um aluno de Engenharia de Software, que resulta em, aproximadamente, **R$ 15,30 /h**.
 
@@ -165,7 +179,7 @@ Portanto, podemos realizar o cálculo do custo de cada aluno durante o projeto:
 * Release 02 = 15,30 (reais/hora) x 80 (horas) = R$ 1.224,00.
 * Total = Release 01 + Release 02 = **R$ 2.163,42**.
 
-#####7.1.1.4 Custo total de Recursos Humanos [CTRH]
+#####7.1.1.4 Custo total de Recursos Humanos
 
 Assim, o Custo Total de Recursos Humanos do Projeto é:
 
