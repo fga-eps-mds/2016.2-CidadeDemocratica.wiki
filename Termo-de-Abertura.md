@@ -58,9 +58,9 @@ Histórico de Revisão
 
 [8 Entregáveis Do Projeto](#8-entregáveis-do-projeto)
 
->[8.1 Release 1](#81-release-1)
+>[8.1 Release 1](#81-release-01)
 
->[8.2 Release 2](#82-release-2)
+>[8.2 Release 2](#82-release-02)
 
 [9 Envolvidos](#9-envolvidos)
 
