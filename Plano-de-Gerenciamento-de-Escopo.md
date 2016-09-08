@@ -16,9 +16,9 @@ Histórico de Revisão
 
 [3 Criação e Manutenção da EAP](#3-criação-e-manutenção-da-eap)
 
-[4. Aceitação das Entregas](#4-aceitação-das-entregas)
+[4 Aceitação das Entregas](#4-aceitação-das-entregas)
 
-[5. Avaliação do Escopo e Solicitação de Mudanças](#5-avaliação-do-escopo-e-solicitação-de-mudanças)
+[5 Avaliação do Escopo e Solicitação de Mudanças](#5-avaliação-do-escopo-e-solicitação-de-mudanças)
 
 ***
 
