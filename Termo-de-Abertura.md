@@ -134,11 +134,11 @@ Nosso time é constituído por **9 estudantes** de Engenharia de Software, sendo
 
 #####7.1.1.2 Tempo total do projeto em horas
 
-Para realizar o cálculo do tempo total do projeto, levou-se em conta que o projeto será dividido em duas releases. A primeira no período de 8 semanas e a segunda também no mesmo período, totalizando assim, 16 semanas de projeto (4 meses). Sendo que cada um dos integrantes trabalhará em torno de 10 horas por semana, considerando apenas os 5 dias úteis. 
+Para realizar o cálculo do tempo total do projeto, levou-se em conta que o projeto será dividido em duas releases. A primeira no período de 6 semanas e um dia e a segunda 8 semanas, totalizando assim, 14 semanas de projeto (3 meses, 2 semanas e um dia). Sendo que cada um dos integrantes trabalhará em torno de 10 horas por semana, considerando os 7 dias por semana. 
 
-* Release 01 = 8 (semanas) x 5 (dias) x 2 (horas) = 80 horas.
+* Release 01 = 6 (semanas) x 10 (horas/semana) + 10/7 (horas) = 61.4 horas.
 * Release 02 = 8 (semanas) x 5 (dias) x 2 (horas) = 80 horas.
-* Tempo total do projeto (horas) = Release 01 + Release 02 = **160 horas**.
+* Tempo total do projeto (horas) = Release 01 + Release 02 = **141.4 horas**.
 
 #####7.1.1.3 Custo médio por aluno/hora [CMAH]
 
@@ -146,9 +146,9 @@ De acordo com o Relatório de Gestão [1] do ano de 2015 da Universidade de Bras
 
 Portanto, podemos realizar o cálculo do custo de cada aluno durante o projeto:
 
-* Release 01 = 15,30 (reais/hora) x 80 (horas) = R$ 1.224,00 /h.
-* Release 02 = 15,30 (reais/hora) x 80 (horas) = R$ 1.224,00 /h.
-* Total = Release 01 + Release 02 = **R$ 2.448,00 /h**.
+* Release 01 = 15,30 (reais/hora) x 61.4 (horas) = R$ 939,42.
+* Release 02 = 15,30 (reais/hora) x 80 (horas) = R$ 1.224,00.
+* Total = Release 01 + Release 02 = **R$ 2.163,42**.
 
 #####7.1.1.4 Custo total de Recursos Humanos [CTRH]
 
@@ -158,9 +158,9 @@ CTRH = CMAH x Número de integrantes
 
 Calculando-se para cada release temos:
 
-* Release 01 = 1.224,00 (reais/hora) x 9 = R$ 11.016,00 /h.
-* Release 01 = 1.224,00 (reais/hora) x 9 = R$ 11.016,00 /h.
-* Total = Release 01 + Release 02 = **R$ 22.032,00**.
+* Release 01 = 939,42 (reais) x 9 = R$ 8,454.78.
+* Release 01 = 1.224,00 (reais) x 9 = R$ 11.016,00.
+* Total = Release 01 + Release 02 = **R$ 19,470.78**.
 
 
 ####7.1.2 Equipamentos e Serviços
@@ -171,11 +171,11 @@ Cada integrante do time possui um notebook próprio exclusivo para uso. Levantam
 
 #####7.1.2.3 Custo com Internet
 
-No local das reuniões - casa de um dos membros da equipe - existe uma internet de 10 MBPS, a qual o preço é de R$ 120,00 , dessa forma, o projeto se estenderá por 4 meses, chegando-se a um valor total do custo de internet de **R$ 480,00**.
+No local das reuniões - casa de um dos membros da equipe - existe uma internet de 10 MBPS, a qual o preço é de R$ 120,00 , dessa forma, o projeto se estenderá por aproximadamente 3 meses e meio, chegando-se a um valor total do custo de internet de **R$ 420,00**.
 
 #####7.1.2.4 Custo com Energia Elétrica
 
-Para realizar o cálculo do custo total com energia elétrica, foi utilizado uma média de R$ 0,57/kWh. A partir disto, prevê-se um gasto de 240kW/mês, o que resultaria num total de R$ 136,80 por mês. Multiplicando esse valor pela duração em meses do projeto, chegamos ao total de gastos com energia elétrica estimado em **R$ 547,20**.
+Para realizar o cálculo do custo total com energia elétrica, foi utilizado uma média de R$ 0,57/kWh. A partir disto, prevê-se um gasto de 240kW/mês, o que resultaria num total de R$ 136,80 por mês. Multiplicando esse valor pela duração em meses do projeto, chegamos ao total de gastos com energia elétrica estimado em **R$ 478,80**.
 
 #####7.1.2.5 Custo com Hospedagem do Projeto
 
@@ -186,13 +186,13 @@ O projeto do aplicativo será hospedado e disponibilizado no Google Play, sendo 
 
 Após realizar as estimativas de diversos custos do projeto, chegamos ao custo total do projeto:
 
-* Custo total de Recursos Humanos = **R$ 22.032,00**.
+* Custo total de Recursos Humanos = **R$ 19,470.78**.
 * Custo de Aparatos Tecnológicos = **R$ 54.200,00**
-* Custo com Internet = **R$ 480,00**
-* Custo com Energia Elétrica = **R$ 547,20**
+* Custo com Internet = **R$ 420,00**
+* Custo com Energia Elétrica = **R$ 478,80**
 * Custo com Hospedagem do Projeto = **R$ 81,00**
 
-* Custo Total do Projeto = **R$ 77.340,20**
+* Custo Total do Projeto = **R$ 74.650,58**
 
 ##8. Entregáveis Do Projeto
 
@@ -201,13 +201,13 @@ O **Cidade Democrática** possuirá, ao todo, dois entregáveis, com seus marcos
 ###8.1 Release 01
 
 * **Descrição do Produto**: Composto pela arquitetura de software do **Cidade Democrática** implementada e, ao menos, uma funcionalidade agregada.
-* **Período de Desenvolvimento**: De 09/08/2016 à 23/09/2016;
+* **Período de Desenvolvimento**: De 11/08/2016 à 22/09/2016;
 * **Data da Entrega**: 24/09/2016.
 
 ###8.2 Release 02
 
 * **Descrição do Produto**: Composto pelo sistema final em funcionamento.
-* **Período de Desenvolvimento**: De 29/09/2016 à 24/11/2016;
+* **Período de Desenvolvimento**: De 29/09/2016 à 29/11/2016;
 * **Data da Entrega**: 29/11/2016.
 
 ##9. Envolvidos
