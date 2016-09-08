@@ -3,6 +3,7 @@ Histórico de Revisão
 | Data       | Versão | Modificação | Autor         |
 |------------|--------|-------------|---------------|
 | 08/09/2016 | 0.1    | Criação     | Matheus Godinho |
+| 08/09/2016 | 0.2    | Navegabilidade     | Pedro Sales |
 
 # Sumário
 
