@@ -118,3 +118,52 @@ A _controller_ é a ponte entre a _view_ e a _model_. Essa camada é responsáve
 
 A _requester_ é a camada responsável por obter os dados da fonte, não importando a sua origem (Bando de Dados, API, etc.).
 
+![arquitetura](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/arquitetura.png)
+
+#3 Metas e restrições de arquitetura
+
+As restrições de arquitetura do produto são:
+
+* Será um aplicativo Android, utilizando a API 16.
+* A linguagem de programação utilizada será Java, JDK 7.
+* Será necessária conexão com Internet.
+
+#4 Visão de Casos de Uso
+##4.1 Atores
+###4.1.1 Cidadão Brasileiro:
+
+Este ator representa o usuário base do aplicativo que poderá utilizar todas as funcionalidades disponibilizadas pela aplicação.
+
+##4.2 Casos de Uso
+
+Foram priorizados três casos de uso para serem implementados e entregues na primeira Release. Estes foram selecionados com a intenção de disponibilizar ao usuário um pacote de funcionalidades significativas e coerentes na primeira entrega.
+
+Segue uma breve descrição para os casos de uso priorizados.
+
+###4.2.1 Visualizar propostas
+
+Este Caso de Uso é definido como a funcionalidade na qual o usuário do aplicativo poderá ver todas as propostas presentes no Cidade Democrática.
+
+###4.2.2 Visualizar tags
+
+Este Caso de Uso é definido como a funcionalidade na qual o usuário poderá procurar e visualizar as tags presentes no Cidade Democrática
+
+###4.2.3 Visualizar usuários
+
+Este Caso de Uso é definido como a funcionalidade na qual o usuário do aplicativo poderá ver todos os cidadãos cadastrados no Cidade Democrática.
+
+###4.2.4 Acompanhar uma proposta
+
+Este Caso de Uso é definido como a funcionalidade na qual o usuário do aplicativo poderá acompanhar o processo de andamento de uma proposta específica do Cidade Democrática.
+
+###4.2.5 Compartilhar proposta
+
+Este Caso de Uso é definido como a funcionalidade na qual o usuário do aplicativo poderá compartilhar uma proposta específica em redes sociais como _Facebook_ e _Twitter_.
+
+###4.2.6 Gerar relatório
+
+Este Caso de Uso é definido como a funcionalidade na qual o usuário do aplicativo poderá gerar um relatório a respeito de alguma das informações disponíveis para visualização (tags, usuários e propostas) em forma de gráfico.
+
+##4.2  Diagrama de Caso de Uso
+
+
