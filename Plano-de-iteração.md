@@ -12,20 +12,33 @@ Histórico de Revisão
 
 [1 Iteração 1](#1-iteração-1)
 
- 1.1 Introdução<br>
- 1.2 Plano<br>
- 1.3. Casos de uso<br>
- 1.4. Critérios de Avaliação<br>
-2. Iteração 2<br>
- 2.1 Introdução<br>
- 2.2 Plano<br>
- 2.3. Casos de uso<br>
- 2.4. Critérios de Avaliação<br>
-3. Iteração 3<br>
- 3.1 Introdução<br>
- 3.2 Plano<br>
- 3.3. Casos de uso<br>
- 3.4. Critérios de Avaliação<br>
+>[1.1 Introdução](#11-introdução)
+
+>[1.2 Plano](#12-plano)
+
+>[1.3. Casos de uso](#13-casos-de-uso)
+
+>[1.4. Critérios de Avaliação](#14-critérios-de-avaliação)
+
+>[2 Iteração 2](#2-iteração-2)
+
+>[2.1 Introdução](#21-introdução)
+
+>[2.2 Plano](#22-plano)
+
+>[2.3 Casos de uso](#23-casos-de-uso)
+
+>[2.4 Critérios de Avaliação](#24-critérios-de-avaliação)
+
+>[3 Iteração 3](#3-iteração-3)
+
+>[3.1 Introdução](#31-introdução)
+
+>[3.2 Plano](#32-plano)
+
+>[3.3. Casos de uso](#33-casos de uso)
+
+>[3.4. Critérios de Avaliação](#34-critérios-de-avaliação)
 
 ***
 
