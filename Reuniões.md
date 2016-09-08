@@ -2,10 +2,12 @@
 
 ### [Reunião 1 - 18/08/2016](https://github.com/fga-gpp-mds/2016.2-Time08/wiki/Reunião-1)
 ### [Reunião 2 - 25/08/2016](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Reunião-2)
+### [Reunião 3 - 01/09/2016](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Reunião-3)
+### [Reunião 4 - 06/09/2016](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Reunião-4)
 
 
 #Quadro de Presença
-![](https://raw.githubusercontent.com/GPP-MDS-2016/ImagensDaWiki/master/ControleFaltas2.png)
+![](https://raw.githubusercontent.com/GPP-MDS-2016/ImagensDaWiki/master/ControleFaltas3.png)
 
 #Disponibilidade do Time
 ![](https://raw.githubusercontent.com/GPP-MDS-2016/ImagensDaWiki/master/DisponibilidadeDoTime2.png)
