@@ -20,7 +20,7 @@ Histórico de Revisão
 
 >[2.2 Reuniões](#22-reuniões)
 
->[2.3 Assuntos Urgentes e Discussões](#23-assuntos-urgentes-e-discussões]
+>[2.3 Assuntos Urgentes e Discussões](#23-assuntos-urgentes-e-discussões)
 
 >[2.4 Treinamentos](#24-treinamentos)
 
