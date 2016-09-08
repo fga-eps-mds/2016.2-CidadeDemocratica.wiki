@@ -13,7 +13,7 @@ Histórico de Revisão
 
 >[2.1 Descrição das Categorias](#21-descrição-das-categorias)
 
-[3 Processo](#3-Processo)
+[3 Processo](#3-processo)
 
 >[3.1 Identificar os riscos] (#31-identificar-os-riscos) 
 
@@ -23,7 +23,7 @@ Histórico de Revisão
 
 >[3.4 Priorização dos riscos] (#34-priorização-dos-riscos)
 
->[3.5 Ações estratégicas] (#35-Ações-estratégicas)
+>[3.5 Ações estratégicas] (#35-ações-estratégicas)
 
 # 1. Introdução
 Este documento tem como objetivo principal determinar as diretrizes de ações do plano de gerenciamento dos riscos do projeto, buscando rastrear e entender os impactos que os riscos, tanto positivos quanto negativos, podem influenciar no projeto.
