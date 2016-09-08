@@ -1,3 +1,29 @@
+Histórico de Revisão
+
+| Data       | Versão | Modificação | Autor         |
+|------------|--------|-------------|---------------|
+| 08/09/2016 | 0.1    | Criação     | Pedro Sales |
+
+# Sumário
+
+[1 Introdução](#1-introdução)
+
+[2 Estrutura Analítica de Riscos - EAR](#2-estrutura-analítica-de-riscos-ear)
+
+>[2.1 Descrição das Categorias](#21-descrição-das-categorias)
+
+[3 Processo](#3-Processo)
+
+>[3.1 Identificar os riscos] (#31-identificar-os-riscos) 
+
+>[3.2 Categorizar riscos] (#32-Categorizar riscos)
+
+>[3.3 Análise Qualitativa dos Riscos] (#33-análise-qualitativa-dos-riscos)
+
+>[3.4 Priorização dos riscos] (#34-priorização-dos-riscos)
+
+>[3.5 Ações estratégicas] (#35-Ações-estratégicas)
+
 # 1. Introdução
 Este documento tem como objetivo principal determinar as diretrizes de ações do plano de gerenciamento dos riscos do projeto, buscando rastrear e entender os impactos que os riscos, tanto positivos quanto negativos, podem influenciar no projeto.
 
