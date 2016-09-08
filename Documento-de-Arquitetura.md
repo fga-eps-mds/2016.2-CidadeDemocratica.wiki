@@ -166,4 +166,25 @@ Este Caso de Uso é definido como a funcionalidade na qual o usuário do aplicat
 
 ##4.2  Diagrama de Caso de Uso
 
+![caso de uso](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/caso_de_uso.png)
+
+#5 Visão Lógica
+
+![visa logica](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/visao_logica.png)
+
+O modelo MVC utilizado no projeto é evidente dentro do pacote com.mdsgpp.cidadedemocratica, onde se encontram os pacotes de model, view, controller e requester.
+
+O pacote model conterá as classes que possuem os modelos das entidades que serão representadas na aplicação. 
+
+O pacote view conterá as classes fragment, que são a representação em código de um conjunto de elementos visuais do Android.
+
+No pacote controller, encontram-se as classes Activity, que definem as regras de negócio do aplicativo, fazem a ligação dos dados com a tela e tratam os inputs do usuário. 
+
+No pacote requester estão as classes responsáveis pela sincronização dos dados que serão utilizados na aplicação, seja a sua origem uma API, um banco de dados, ou qualquer outro tipo de fonte de dados.
+
+No pacote res encontram-se os elementos de visualização, textos de interface e outros recursos utilizados pela aplicação.
+
+No pacote test encontram-se as classes cujo objetivo é realizar os testes unitários, o que garante a o funcionamento de cada módulo e facilita a manutenabilidade do código.
+
+No pacote androidTest encontram-se os teste automatizados de interação de usuário da aplicação.
 
