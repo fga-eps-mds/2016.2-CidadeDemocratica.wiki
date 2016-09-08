@@ -10,11 +10,11 @@ Histórico de Revisão
 ***
 
 #Sumário
-[1. Processo de Gerenciamento do Escopo](#1-processo-de-gerenciamento-do-escopo)
+[1 Processo de Gerenciamento do Escopo](#1-processo-de-gerenciamento-do-escopo)
 
-[2. Definição do escopo](#2-definição-do-escopo)
+[2 Definição do escopo](#2-definição-do-escopo)
 
-[3. Criação e Manutenção da EAP](#3-criação-e-manutenção-da-eap)
+[3 Criação e Manutenção da EAP](#3-criação-e-manutenção-da-eap)
 
 [4. Aceitação das Entregas](#4-aceitação-das-entregas)
 
