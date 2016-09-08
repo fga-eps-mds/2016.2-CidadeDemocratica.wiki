@@ -5,6 +5,7 @@ Histórico de Revisão
 | 25/08/2016 | 0.1    | Criação     | Matheus Godinho |
 | 26/08/2016 | 0.2    | Revisão     | Luís Resende |
 | 29/08/2016 | 0.3    | Sumário e revisão    | Marco William |
+| 08/09/2016 | 0.4    | Navegabilidade    | Pedro Sales |
 
 
 ***
