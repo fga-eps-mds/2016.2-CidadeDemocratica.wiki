@@ -2,9 +2,9 @@ Histórico de Revisão
 
 | Data       | Versão | Modificação | Autor         |
 |------------|--------|-------------|---------------|
-| 25/03/2016 | 0.1    | Elaboração     | Pedro         |
+| 25/03/2016 | 0.1    | Iniciação e Elaboração     | Pedro Sales         |
 | 29/08/2016 | 0.2    | Sumário e revisão    | Marco William |
-
+| 09/09/2016 | 0.3    | Navegabilidade | Pedro Sales |
 
 ***
 
