@@ -1,21 +1,43 @@
 # 1. Introdução
 Este documento tem como objetivo principal determinar as diretrizes de ações do plano de gerenciamento dos riscos do projeto, buscando rastrear e entender os impactos que os riscos, tanto positivos quanto negativos, podem influenciar no projeto.
 
-# 2. Processo
-## 2.1. Identificar os riscos 
+#2. Estrutura Analítica de Riscos - EAR
+
+![](https://lh5.googleusercontent.com/NV7uVkXYVfkQgYYe0MbNObMGy8s6Vts08dFY4YnrLOe79PsL_t3J03Btcd0EI3WK2S6c6G0nuIJJuTU=w2552-h1432)
+
+# 2.1. Descrição das Categorias
+
+**Gerência de Projetos**
+* _Comunicação:_ responsáveis por definir os meios de comunicação do time e com o cliente.
+* _Planejamento:_ que definem os planos de gerenciamento do projeto.
+
+**Organizacional**
+* _Recursos:_ representam todos os recursos do projeto, físicos e humanos.
+* _Dependências:_ que possuem representação sobre as fontes de dados para o projeto.
+
+**Técnico**
+* _Técnicos:_ com relação a ferramentas, tecnologias e linguagens. 
+* _Qualidade:_ as dimensões de qualidades externas e internas do projeto.
+
+**Externo**
+* _Universidade:_ fatores sobre o ambiente da disciplina e em que os alunos estão inseridos.
+* _Cliente:_ são aqueles fatores com relação ao cliente envolvido no projeto.
+
+# 3. Processo
+## 3.1. Identificar os riscos 
 Esta primeira etapa é aquela na qual todos os possíveis riscos no projeto serão mapeados e listados. Nesta etapa irá ser repetida por todo o período do projeto, onde a cada iteração uma nova busca por riscos será realizada, porque a cada momento um novo risco pode surgir.
 
-## 2.2. Categorizar riscos
+## 3.2. Categorizar riscos
 Os riscos que foram identificados serão separados de acordo com as suas características. A escolha da categorias são de acordo com as possíveis áreas em que os riscos podem ser gerados em um projeto. Para demonstrar visualmente as categorias, será utilizada a Estrutura Analítica dos Riscos (EAR).
 
-## 2.3. Análise Qualitativa dos Riscos 
+## 3.3. Análise Qualitativa dos Riscos 
 Para planejar as ações necessárias para tratar um risco é necessário o entendimento da sua natureza, para isso os riscos serão analisados através de dois parâmetros: 
 * **Probabilidade de acontecimento:** será classificada de muito baixa até muito alta.
 * **Impacto no projeto:** será classificado de muito baixo até muito alto.
 
 Cada uma das categorias serão  com valores representativos de 1 a 5, do menor para o maior. E o peso de um determinado é a multiplicação de seus dois parâmetros.
 
-## 2.4. Priorização dos riscos
+## 3.4. Priorização dos riscos
 Todos os riscos serão priorizados através do seu peso gerado na análise quantitativa, onde quanto maior o seu peso, maior será a sua prioridade no projeto. A lista de pesos está organizada segundo a seguinte tabela:
 
 | Probabilidade / Impacto | Muito baixo | Baixo | Médio | Alto | Muito Alto |
@@ -34,5 +56,5 @@ As prioridades serão classificadas através do seguinte modelo:
 | Média      | < 10  |
 | Alta       | <= 25 |
 
-## 2.5. Ações estratégicas
+## 3.5. Ações estratégicas
 Para cada risco que foi listado inicialmente será identificada primeiramente a capacidade de existir uma ação estratégica, caso exista, será descrita qual a ação planejada pela equipe. 
