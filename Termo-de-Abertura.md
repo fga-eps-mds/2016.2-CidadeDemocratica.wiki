@@ -3,7 +3,8 @@ Histórico de Revisão
 | Data       | Versão | Modificação | Autor         |
 |------------|--------|-------------|---------------|
 | 23/08/2016 | 0.1    | Criação     | Luís Filipe   |
-| 01/09/2016 | 0.2    | Sumário     | Marco William   |
+| 01/09/2016 | 0.2    | Sumário     | Marco William |
+| 08/09/2016 | 0.3    | Revisão e navegabilidade | Pedro Sales |
 
 
 ***
@@ -79,7 +80,7 @@ Histórico de Revisão
 
 ##1. Introdução
 
-O documento tem como objetivo exemplificar quais os rumos e segmentos que o projeto **Cidade Democrática** deve guiar-se, de modo que os dados apresentados e relatórios gerados pelo portal do **Cidade Democrática** sejam apresentados de maneira mais dinâmica, clara e objetiva aos interessados.
+O termo de abertura tem como objetivo exemplificar quais os rumos e segmentos o projeto **Cidade Democrática** deve guiar-se, de modo que os dados apresentados e relatórios gerados pelo portal do **Cidade Democrática** sejam apresentados de maneira mais dinâmica, clara e objetiva aos interessados.
 
 Este documento explana como o projeto está organizado e suas respectivas restrições e objetivos.
 
@@ -89,19 +90,19 @@ O aplicativo **Cidade Democrática** trata-se de uma solução de software para 
 
 ##3. Propósito do projeto
 
-Os dados são oriundos do portal **Cidade Democrática**, que é um aplicativo web que viabiliza projetos sociais sugeridos por cidadãos e, por meio de concursos, permite que ganhem visibilidade no meio político, ganhando maior visibilidade. Porém, os dados são apresentados de forma pouco intuitiva e sem preocupação com a usabilidade. Para isso, alguns alunos da Universidade de Brasília do curso de Engenharia de Software, no intuito de promover a cidadania e melhor aproveitamento dos dados, decidiram por iniciar este projeto para tornar esse problema uma solução para qualquer cidadão brasileiro.
+Os dados são oriundos do portal **Cidade Democrática**, que é um aplicativo web que viabiliza projetos sociais sugeridos por cidadãos e, por meio de concursos, permite que ganhem visibilidade no meio político e popular. Porém, os dados são apresentados de forma pouco intuitiva e sem preocupação com a usabilidade. Para isso, alguns alunos da Universidade de Brasília do curso de Engenharia de Software, no intuito de promover a cidadania e melhor aproveitamento dos dados, decidiram por iniciar este projeto para tornar esse problema uma solução para todo e qualquer cidadão brasileiro.
 
-Assim sendo, o aplicativo **Cidade Democrática** prevê uma série de sínteses dos dados gerados pelos relatórios dos administradores do portal web a fim de melhorar o aproveitamento desses dados e ser melhor aproveitado pelo cidadão no conhecimento de propostas e concursos da sua cidade e do Brasil.
+Assim sendo, o aplicativo **Cidade Democrática** prevê uma série de sínteses dos dados gerados pelos relatórios dos administradores do portal web, a fim de melhorar a utilização desses dados e ser melhor aproveitado pelo cidadão no que diz respeito ao conhecimento de propostas e concursos da sua cidade e do Brasil.
 
 ##4. Oportunidade de Negócio
 
-Atualmente, a manipulação da informação é um dos pontos mais fortes que a humanidade possui. Com informações sendo compartilhadas por todos os meios de comunicação, o aproveitamento de todo o potencial desses dados se torna algo quase impossível, o que causa um dos grandes problemas vigentes, o desperdício de dados, que pode ser visto no contexto do site **Cidade Democrática**.
+Atualmente, o acesso e manipulação da informação são uns dos pontos mais fortes que a humanidade possui. Com informações sendo compartilhadas por todos os meios de comunicação, o aproveitamento de todo o potencial desses dados se torna algo quase impossível, o que causa um dos grandes problemas vigentes, o desperdício de dados, que pode ser visto no contexto do site **Cidade Democrática**.
 
 A disposição dos dados presentes no site inviabiliza uma visão abrangente e estruturada das propostas mais relevantes para o cidadão, ONGs e Órgãos públicos em um período maior que o de um concurso. Com isso, o aplicativo **Cidade Democrática** vem como uma ferramenta que solucione o problema por meio da utilização geral desses dados em formato intuitivo e esquematizado, com o propósito de evitar o desperdício citado.
 
 ##5. Escopo
 
-O escopo do aplicativo **Cidade Democrática** se baseia nas funcionalidades principais de acesso imediato aos dados e relatórios intuitivos com gráficos, com a finalidade de sanar o problema do desperdício de dados, e de quebra, transformar esses dados em informações úteis para o cidadão, contribuindo assim, com o acesso livre à informação.
+O escopo do aplicativo **Cidade Democrática** se baseia nas funcionalidades principais de acesso imediato aos dados e relatórios intuitivos com gráficos, com a finalidade de sanar o problema do desperdício de dados e ainda transformar tais dados em informações úteis para o cidadão, contribuindo assim, com o acesso livre à informação.
 
 ###5.1 Premissas do Projeto
 
@@ -146,20 +147,20 @@ A seguir são apresentadas as restrições do projeto **Cidade Democrática**
 
 ##7. Custos
 
-Para realizar a estimativa de custos do projeto deve se realizar uma análise das necessidades com o olhar da relação de atividade X tempo. Os custos podem ser calculados em diversas áreas e níveis diferentes, como mão de obra, internet, maquinário e etc, entretanto, é necessário que os custos estejam alinhados à duração das atividades e do projeto.
+Para realizar a estimativa de custos do projeto deve ser feita uma análise das necessidades com o olhar da relação de atividade x tempo. Os custos podem ser calculados em diversas áreas e níveis diferentes, como mão de obra, internet, maquinário e etc, entretanto, é necessário que os custos estejam alinhados à duração das atividades e do projeto.
 
 ###7.1 Estimativas
 
-As estimativas aqui realizadas servem apenas para fins didáticos, visto que o **Cidade Democrática** é um projeto de desenvolvimento acadêmico sem fins lucrativos.
+As estimativas aqui realizadas servem apenas para fins didáticos, visto que o aplicativo **Cidade Democrática** é um projeto de desenvolvimento acadêmico sem fins lucrativos.
 
-Durante a fase inicial do projeto, a estimativa de custo tem uma grande probabilidade de falhar como referência de custo para _sponsors_ e _stakeholders_ . Por conta disso, consideramos apenas a ordem de grandeza estimada para o **Cidade Democrática**.
+Durante a fase inicial do projeto, a estimativa de custo tem probabilidade de falha como referência de custo para _sponsors_ e _stakeholders_ . Por conta disso, consideramos apenas a ordem de grandeza estimada para o **Cidade Democrática**.
 
 
 ####7.1.1 Recursos Humanos
 
 #####7.1.1.1 Integrantes
 
-Nosso time é constituído por **9 estudantes** de Engenharia de Software, sendo 4 estudantes da disciplina de MDS e 5 estudantes da disciplina de GPP, os quais serão considerados para este projeto como simples alunos de graduação. Não haverá, também, diferenças de salário entre os integrantes, mesmo que seus papéis divirjam entre gestão e desenvolvimento. Todos os membros do time serão considerados como iguais profissionais/alunos, Engenheiros de Software.
+O time é constituído por **9 estudantes** de Engenharia de Software, sendo 4 estudantes da disciplina de MDS e 5 estudantes da disciplina de GPP. Não haverá, também, diferenças de salário entre os integrantes, mesmo que seus papéis divirjam entre gestão e desenvolvimento. Todos os membros do time serão considerados como iguais profissionais/alunos, Engenheiros de Software.
 
 #####7.1.1.2 Tempo total do projeto em horas
 
