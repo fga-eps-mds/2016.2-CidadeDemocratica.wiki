@@ -10,7 +10,7 @@ De acordo com o guia PMBOK, o gerenciamento de aquisições inclui atividades de
 
 # 2.Gerenciamento de Aquisições no Projeto
 
-![](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Gerenciamento-das-Aquisições/img/gerenciamento-de-aquisies-em-projetos.jpg)
+![](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/img/gerenciamento-de-aquisies-em-projetos.jpg)
 
 ## 2.1 Descrição dos processos de gerenciamento
 
