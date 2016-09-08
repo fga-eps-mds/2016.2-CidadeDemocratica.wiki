@@ -14,7 +14,7 @@ De acordo com o guia PMBOK, o gerenciamento de aquisições inclui atividades de
 
 ## 2.1 Descrição dos processos de gerenciamento
 
-### Planejar o Gerenciamento das Aquisições:
+## Planejar o Gerenciamento das Aquisições:
 
 Na fase de planejamento é feita a documentação das decisões de aquisição tomadas pela gerência, levando em conta pesquisas de mercado e riscos relacionados, identificando a abordagem e os fornecedores em potencial para cada produto e/ou serviço.
 
