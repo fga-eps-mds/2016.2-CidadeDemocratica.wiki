@@ -2,12 +2,13 @@ Histórico de Revisão
 
 | Data       | Versão | Modificação | Autor         |
 |------------|--------|-------------|---------------|
-| 23/03/2016 | 0.1    | Criação     | Marco William |
-| 24/03/2016 | 0.2    | Adição das Ferramentas Utilizadas     | Marco William |
-| 24/03/2016 | 0.3    | Adição do objetivo     | Thiago Bernardes |
-| 24/03/2016 | 0.4    | Adição da introdução     | Thiago Bernardes |
-| 24/03/2016 | 0.5    | Adição do processo de gerencia de comunicação | Thiago Bernardes |
-| 24/03/2016 | 0.6    | Atualização das ferramentas utilizadas | Thiago Bernardes |
+| 23/09/2016 | 0.1    | Criação     | Marco William |
+| 24/09/2016 | 0.2    | Adição das Ferramentas Utilizadas     | Marco William |
+| 24/09/2016 | 0.3    | Adição do objetivo     | Thiago Bernardes |
+| 24/09/2016 | 0.4    | Adição da introdução     | Thiago Bernardes |
+| 24/09/2016 | 0.5    | Adição do processo de gerencia de comunicação | Thiago Bernardes |
+| 24/09/2016 | 0.6    | Atualização das ferramentas utilizadas | Thiago Bernardes |
+| 08/09/2016 | 0.7    | Navegabilidade | Pedro Sales |
 
 ***
 
