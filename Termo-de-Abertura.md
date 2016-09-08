@@ -69,7 +69,7 @@ Histórico de Revisão
 
 >[9.2 Papeis e responsabilidades](#92-papeis-e-responsabilidades)
 
-[10 Ferramentas e Estratégias de Comunicação](#10-ferramentas-e-estratégias]
+[10 Ferramentas e Estratégias de Comunicação](#10-ferramentas-e-estratégias)
 
 [11 Referências bibliográficas](#11-referências-bibliográficas)
 
