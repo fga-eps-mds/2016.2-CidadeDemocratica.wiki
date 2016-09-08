@@ -4,7 +4,7 @@ Histórico de Revisão
 |------------|--------|-------------|---------------|
 | 29/08/2016 | 0.1    | Criação     |Marco William  |
 | 01/09/2016 | 0.2    | Junção da iteração 1 e 2 no mesmo doc |Marco William   |
-
+| 08/09/2016 | 0.3    | Navegabilidade | Pedro Sales |
 
 ***
 
