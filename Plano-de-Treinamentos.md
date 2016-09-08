@@ -23,11 +23,11 @@ Histórico de Revisão
 
 >[4.2 Android](#42-android)
 
->[5 Treinamento de testes](#5-treinamento-de-testes)
+[5 Treinamento de testes](#5-treinamento-de-testes)
 
->[6 Treinamento de controle de custos](#6-treinamento-de-controle-de-custos)
+[6 Treinamento de controle de custos](#6-treinamento-de-controle-de-custos)
 
->[7 Treinamento de Gerência de escopo](#7-treinamento-de-gerência-de-escopo)
+[7 Treinamento de Gerência de escopo](#7-treinamento-de-gerência-de-escopo)
 
 ***
 #1. Treinamento Git
