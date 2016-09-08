@@ -14,7 +14,7 @@ Histórico de Revisão
 #Sumário
 [1 Introdução](#1-introdução)
 
-[2 Processo de gerencia de comunicação](#2-processo-de-gerencia-de-comunicação]
+[2 Processo de gerencia de comunicação](#2-processo-de-gerencia-de-comunicação)
 
 >[2.1 Informações oficiais](#21-informações-oficiais)
 
