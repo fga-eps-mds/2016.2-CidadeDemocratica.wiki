@@ -86,6 +86,20 @@ Histórico de revisões
 1.1 Finalidade
 1.2 Escopo
 2.Representação da Arquitetura
+2.1 Model
+2.2 View
+2.3 Controller
+2.4 Requester
+3 Metas e restrições de arquitetura
+4 Visão de Casos de Uso
+4.1 Atores
+4.1.1 Cidadão Brasileiro
+4.1.2 API Cidade democrática
+4.2 Casos de Uso
+4.2.1 Visualizar propostas
+4.2.2 Visualizar propostas
+4.2.3 Visualizar propostas
+4.2.4 Visualizar propostas
 
 ***
 
@@ -130,9 +144,13 @@ As restrições de arquitetura do produto são:
 
 #4 Visão de Casos de Uso
 ##4.1 Atores
-###4.1.1 Cidadão Brasileiro:
+###4.1.1 Cidadão Brasileiro
 
 Este ator representa o usuário base do aplicativo que poderá utilizar todas as funcionalidades disponibilizadas pela aplicação.
+
+###4.1.2 API Cidade democrática
+
+Ator secundário que corresponde a uma interface de comunicação entre a aplicação Cidade democrática web e a aplicação Cidade Democrática mobile.
 
 ##4.2 Casos de Uso
 
@@ -142,15 +160,15 @@ Segue uma breve descrição para os casos de uso priorizados.
 
 ###4.2.1 Visualizar propostas
 
-Este Caso de Uso é definido como a funcionalidade na qual o usuário do aplicativo poderá ver todas as propostas presentes no Cidade Democrática.
+Este Caso de Uso é definido como a funcionalidade na qual o usuário do aplicativo poderá ver todas as propostas presentes no Cidade Democrática, podendo também filtrar por propostas mais relevantes, propostas da localização atual do usuário e propostas por uma localização definida.
 
 ###4.2.2 Visualizar tags
 
-Este Caso de Uso é definido como a funcionalidade na qual o usuário poderá procurar e visualizar as tags presentes no Cidade Democrática
+Este Caso de Uso é definido como a funcionalidade na qual o usuário poderá procurar e visualizar as tags presentes no Cidade Democrática, podendo também filtrar por tags mais relevantes, tags da localização atual do usuário e tags por uma localização definida.
 
 ###4.2.3 Visualizar usuários
 
-Este Caso de Uso é definido como a funcionalidade na qual o usuário do aplicativo poderá ver todos os cidadãos cadastrados no Cidade Democrática.
+Este Caso de Uso é definido como a funcionalidade na qual o usuário do aplicativo poderá ver todos os cidadãos cadastrados no Cidade Democrática, podendo também filtrar por usuários mais relevantes, usuários da localização atual do usuário e usuários por uma localização definida.
 
 ###4.2.4 Acompanhar uma proposta
 
@@ -164,12 +182,15 @@ Este Caso de Uso é definido como a funcionalidade na qual o usuário do aplicat
 
 Este Caso de Uso é definido como a funcionalidade na qual o usuário do aplicativo poderá gerar um relatório a respeito de alguma das informações disponíveis para visualização (tags, usuários e propostas) em forma de gráfico.
 
+###4.2.7 Acompanhar por localidade
+Este Caso de Uso é definido como a funcionalidade na qual o usuario seleciona uma localidade para acompanhar, recebendo assim notificações quando uma proposta for criada, ou sofrer interações, naquela localidade. Ele também pode filtrar o acompanhamento por tags na localidade, e assim receberá notificações quando uma proposta daquela região com aquela tag for criada ou sofrer interações.
+
 ##4.2  Diagrama de Caso de Uso
 
-![caso de uso](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/caso_de_uso.png)
+![caso de uso](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/caso_de_uso_v02.png)
 
 #5 Visão Lógica
-
+##5.1 Diagrama de pacotes
 ![visa logica](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/visao_logica.png)
 
 O modelo MVC utilizado no projeto é evidente dentro do pacote com.mdsgpp.cidadedemocratica, onde se encontram os pacotes de model, view, controller e requester.
@@ -188,3 +209,8 @@ No pacote test encontram-se as classes cujo objetivo é realizar os testes unit�
 
 No pacote androidTest encontram-se os teste automatizados de interação de usuário da aplicação.
 
+##5.1 Diagrama de classes
+
+Versão 01 do diagrama de classes:
+
+![v01 Diagrama de Classe](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/diagrama_de_classe_v01.png)
