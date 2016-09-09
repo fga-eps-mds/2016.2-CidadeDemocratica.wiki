@@ -395,10 +395,10 @@ A seguir, tem-se um quadro para exibição da sentença de posição do produto.
 </tr>
 <tr>
 <td>
-<p>Governo Federal</p>
+<p>Governo Federal, Governos Estaduais e Municipais</p>
 </td>
 <td>
-<p>&Oacute;rgao respons&aacute;vel pela realiza&ccedil;&atilde;o das propostas dos cidad&atilde;os</p>
+<p>Órgãos responsáveis pela realiza&ccedil;&atilde;o das propostas dos cidad&atilde;os</p>
 </td>
 <td>
 <p>Tomar provid&ecirc;ncias sobre os problemas apresentados pelos cidad&atilde;os.</p>
