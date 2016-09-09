@@ -251,7 +251,7 @@ O **Cidade Democrática** possuirá, ao todo, dois entregáveis, com seus marcos
 | Coaches de MDS e GPP | Monitores das disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portifólios e Projetos de Software | Acompanhar e auxiliar os alunos das disciplinas de MDS e GPP                      | Médio                 |
 | Administradores de Concursos do Cidade Democrática | Os administradores são fundamentais, uma vez que são eles os que criam os concursos do Cidade Democrática. Eles podem, também, gerar relatórios a partir do site Cidade Democrática. | Interagir com o Cidade Democrática para produzir os dados a serem analisados.                      | Alto                 |
 | Cidadãos | Os cidadãos são os principais agentes neste projeto, são eles os responsáveis de criar todo o conteúdo e qualquer tipo de dado referente ao site Cidade Democrática. | Interagir com o Cidade Democrática para produzir os dados a serem analisados.                      | Médio                 |
-| Governo Federal | Órgao responsável pela realização das propostas dos cidadãos | Tomar providências sobre os problemas apresentados pelos cidadãos.                     | Médio                 |
+| Governo Federal, Governos Estaduais e Municipais | Órgãos responsáveis pela realização das propostas dos cidadãos | Tomar providências sobre os problemas apresentados pelos cidadãos.                     | Médio                 |
 
 ###9.2 Papeis e Responsabilidades
 
