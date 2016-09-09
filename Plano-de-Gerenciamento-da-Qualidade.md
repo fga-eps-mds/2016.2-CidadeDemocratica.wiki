@@ -45,6 +45,7 @@ Neste documento e no contexto do projeto **Cidade Democrática** , o gerenciamen
 |---------------|-------------------------------------------------------------------------------------------|--------------------------------------------------------|--------|--------------------------------------|
 | Mezuro        | Uma plataforma web livre para avaliação colaborativa de código fonte.                     | Realizar o processo de medição do código fonte         | 3.1    | http://mezuro.org                    |
 | Google Sheets | Uma plataforma Google  gratuita que permite criar, editar e colaborar na mesma planilha.  | Armazenar as métricas derivadas do processo de medição | -      | https://www.google.com/sheets/about/ |
+| Checkstyle | Checkstyle é uma ferramenta de desenvolvimento para ajudar os programadores a escrever código Java que adere a um padrão de codificação.  | Automatizar o processo de verificação de código Java. | 7.1.1 | http://checkstyle.sourceforge.net |
 
 ***
 
