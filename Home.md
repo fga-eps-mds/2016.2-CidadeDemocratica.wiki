@@ -67,6 +67,6 @@ O software gera relatórios com uma quantidade de dados que não estão sendo ut
     <td><a href="https://github.com/johnnysribeiro">@johnnysribeiro</a></td>
   </tr>
     <td>Gabriel Clímaco</td>
-    <td>gabrielsclimaco@gmail.com@gmail.com</td>
+    <td>gabrielsclimaco@gmail.com</td>
     <td><a href="https://github.com/climaco02">@climaco02</a></td>
 </table>
