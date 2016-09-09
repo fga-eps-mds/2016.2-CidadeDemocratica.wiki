@@ -11,11 +11,40 @@ Histórico de Revisão
 
 ***
 
-##Introdução
+#Sumário
+
+[1 Introdução](#1-introdução)
+
+[2 Funções e Competências](#2-funções-e-competências)
+
+[3 Papéis e Responsabilidades](#-papéis-e-responsabilidades)
+
+>[3.1 Analista](#31-analista)
+
+>[3.2 Arquiteto](#32-arquiteto)
+
+>[3.3 Desenvolvedor](#33-desenvolvedor)
+
+>[3.4 Testador](#34-testador)
+
+>[3.5 Gerentes de Projeto](#35-gerentes-de-projeto)
+
+[4 Plano de Gerenciamento de Pessoal](#4-plano-de-gerenciamento-de-pessoal)
+
+>[4.1 Mobilização do Pessoal](#41-mobilização-do-pessoal)
+
+>[4.2 Calendários dos Recursos](#42-calendários-dos-recursos)
+
+>[4.3 Plano de Liberação de Pessoal](#43-plano-de-liberação-de-pessoal)
+
+>[4.4 Necessidades de Treinamento](#44-necessidades-de-treinamento)
+
+
+#1. Introdução
 
 Este plano tem como objetivo definir e documentar as funções e papéis dos integrantes da equipe, tomando por referência os papéis definidos pelo RUP. Estes foram definidos através de um estudo de personalidade com a junção de um questionário retirado do site [16personalities](https://www.16personalities.com/br/teste-de-personalidade), evidenciado em [planilha](https://docs.google.com/spreadsheets/d/10FJ8V9xbZRyb0NkpkjBibKLyhvoW9VUbVBgAS2tG52o/edit?usp=sharing) com os dados resultantes dos testes, e do próprio conhecimento de perfil dos integrantes entre si.
 
-##Funções e Competências
+#2. Funções e Competências
 
 |Função      | Competência | Representantes  |
 |------------|-------------|-------------|
@@ -23,9 +52,9 @@ Este plano tem como objetivo definir e documentar as funções e papéis dos int
 |Desenvolvedor |Capacidade de realização de atividades dentro de prazos estipulados de maneira eficiente e organizada. Ser responsável e proativo para com as atribuições demandadas a este e com toda a equipe. |André Marques, Gabriel Ávila, Guilherme dos Santos, Weyler Almeida Gomes |
 
 
-## Papéis e Responsabilidades
+#3. Papéis e Responsabilidades
 
-###Analista
+##3.1 Analista
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
@@ -50,7 +79,7 @@ Este plano tem como objetivo definir e documentar as funções e papéis dos int
   </tr>
 </table>
 
-###Arquiteto
+##3.2 Arquiteto
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
@@ -73,7 +102,7 @@ Este plano tem como objetivo definir e documentar as funções e papéis dos int
   </tr>
 </table>
 
-###Desenvolvedor
+##3.3 Desenvolvedor
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
@@ -96,7 +125,7 @@ Este plano tem como objetivo definir e documentar as funções e papéis dos int
   </tr>
 </table>
 
-###Testador
+##3.4 Testador
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
@@ -122,7 +151,7 @@ Este plano tem como objetivo definir e documentar as funções e papéis dos int
   </tr>
 </table>
 
-###Gerentes de Projeto
+##3.5 Gerentes de Projeto
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
@@ -168,21 +197,21 @@ Este plano tem como objetivo definir e documentar as funções e papéis dos int
   </tr>
 </table>
 
-##Plano de Gerenciamento de Pessoal
+#4. Plano de Gerenciamento de Pessoal
 
-###Mobilização do Pessoal
+##4.1 Mobilização do Pessoal
 
 Os membros que compõem a equipe são graduandos do curso de Engenharia de Software, alunos das disciplinas Métodos de Desenvolvimento de Software (MDS) e Gestão de Portfólios e Projetos de Software (GPP). Estes trabalharão em locais centrados e a distância, sendo as reuniões presenciais determinadas e planejadas previamente pela equipe de gerência.
 
-###Calendários dos Recursos
+##4.2 Calendários dos Recursos
 
 Para a produção e desenvolvimento de atividades do projeto, será despendido um horário estipulado de 10 horas semanas por membro, totalizando para a equipe de gerência, que conta com 5 membros, 50 horas semanais, e para a equipe de desenvolvimento, que conta com 4 membros, um total de 40 horas semanais. A atividade de mobilização de membros tem prazo de 6 dias.
 
-###Plano de Liberação de Pessoal
+##4.3 Plano de Liberação de Pessoal
 
 O momento de liberação da equipe se dá no ato da entrega do projeto, com prazo máximo de finalização até o dia 29 de novembro de 2016, mediante apresentação e exposição do mesmo.
 
-###Necessidades de Treinamento
+##4.4 Necessidades de Treinamento
 
 A fim de otimização de desempenho da equipe, em conformidade com os processos e as tecnologias usadas no desenvolvimento do presente projeto, serão realizados os seguintes treinamentos:
 
