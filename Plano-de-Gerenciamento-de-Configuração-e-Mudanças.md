@@ -4,7 +4,7 @@ Histórico de Revisão
 |------------|--------|-------------|---------------|
 | 01/08/2016 | 0.1    | Criação     |Marco William  |
 | 01/09/2016 | 0.2    | Git |Marco William   |
-
+| 08/09/2016 | 0.3    | Navegabilidade |Pedro Sales   |
 
 ***
 
