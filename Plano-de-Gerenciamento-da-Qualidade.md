@@ -50,6 +50,10 @@ Neste documento e no contexto do projeto **Cidade Democrática** , o gerenciamen
 
 #4. Processo de medição
 
+O processo de medição da qualidade interna do projeto relacionada ao código seguirá as etapas representadas na figura abaixo.
+
+![Processo de Gerenciamento de Qualidade](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/processoGerenciamentoQualidade.png)
+
 ***
 
 #5. Conjunto de métricas
