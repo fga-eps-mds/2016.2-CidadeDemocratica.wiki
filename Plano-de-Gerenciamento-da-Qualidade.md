@@ -12,7 +12,7 @@ Histórico de Revisão
 3. Ferramentas
 4. Processo de medição
 5. Conjunto de métricas
-6. Datas das medições
+6. Data da medição
 7. Referências
 
 ***
@@ -60,10 +60,20 @@ O processo de medição da qualidade interna do projeto relacionada ao código s
 
 ***
 
-#6. Datas das medições
+#6. Data da medição
+
+| Fase       | Iteração   | Data       |
+|------------|------------|------------|
+| Elaboração | Iteração 3 | 20/09/2016 |
 
 ***
 
 #7. Referências
+
+MOREIRA, G. S. P. **EARLY-FIX: Um Framework para Predição de Manutenção Corretiva de Software utilizando Métricas de Produto**. Tese de Mestrado – Instituto Tecnológico de Aeronáutica. São José dos Campos, 2011.
+
+ABPMP, ASSOCIATION OF BUSINESS PROCESS MANAGEMENT PROFESSIONALS. **Guia de Gerenciamento de Processos de Negócio Corpo Comum de Conhecimento**. Versão 3.0. 2013.
+
+ISO, INTERNATIONAL STANDART ORGANIZATION. ISO/IEC 25010: **SYSTEMS and software engineering - Systems and software Quality Requirements and Evaluation (SQuaRE) - System and software quality models**. 2011.
 
 ***
