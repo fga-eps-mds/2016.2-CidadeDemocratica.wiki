@@ -9,7 +9,7 @@ Histórico de Revisão
 #Sumário
 1. Introdução
 2. Definições e siglas
-3. Ferramentas utilizadas
+3. Ferramentas
 4. Processo de medição
 5. Conjunto de métricas
 6. Datas das medições
@@ -21,8 +21,45 @@ Histórico de Revisão
 
 No que se refere a qualidade do projeto, é de extrema importância que se estruture e delimite as atividades e seus processos que terão como resultado melhorias nos requisitos do produto e do projeto. Segundo o PMBOK (2015, p.227), o foco do gerenciamento de qualidade está na condução do projeto, de forma que esse, satisfaça às necessidades para as quais foi idealizado. Assim, é necessário que se defina as políticas de qualidade, as responsabilidades e os objetivos.
 
-A ISO (International Organization for Standardization) criou um conjunto de normas com o objetivo de definir padrões no que se refere a qualidade do produto, essas normas foram denominadas SQuaRE (2011). A SQuaRE define atributos de qualidade de um produto de software bem como seus respectivos sub atributos, ela veio para substituir a ISO 9126. Existem três modelos de qualidade: qualidade externa, qualidade interna e qualidade no uso. A qualidade no uso envolve aspectos de usabilidade, já a qualidade interna envolve aspectos como código, estrutura e design do software que influenciam de forma direta nos outros modelos de qualidade. (MOREIRA; 2011)    
+A ISO (_International Organization for Standardization_) criou um conjunto de normas com o objetivo de definir padrões no que se refere a qualidade do produto, essas normas foram denominadas SQuaRE (2011). A SQuaRE define atributos de qualidade de um produto de software bem como seus respectivos sub atributos, ela veio para substituir a ISO 9126. Existem três modelos de qualidade: qualidade externa, qualidade interna e qualidade no uso. A qualidade no uso envolve aspectos de usabilidade, já a qualidade interna envolve aspectos como código, estrutura e design do software que influenciam de forma direta nos outros modelos de qualidade. (MOREIRA; 2011)    
 
 Neste documento e no contexto do projeto **Cidade Democrática** , o gerenciamento da qualidade terá foco principal para a qualidade interna do produto que servirá de insumo para a prevenção de problemas. Serão definidos uma série de métricas de qualidade que serão utilizadas prever a qualidade do produto de software e o seu comportamento durante a operação. Assim, pode-se identificar previamente problemas na qualidade e definir ações corretivas de desenvolvimento (MOREIRA apud ISO, 2007).
+
+***
+
+#2. Definições e Siglas
+
+**Atributo** - Uma propriedade mensurável, física ou abstrata, de uma entidade. Atributos podem ser internos ou externos (ISO 9126, 2001).
+
+**Medição** - O uso de uma métrica para atribuir um valor (o qual pode ser um número ou uma categoria), obtido a partir de uma escala, a um atributo de uma entidade (ISO 9126, 2001).
+
+**Métrica** - O método e a escala de medição definidos (ISO 9126, 2001).
+
+**Indicador** - Indicador é uma representação de forma simples ou intuitiva de uma métrica ou medida para facilitar sua interpretação quando comparada a uma referência ou alvo (BPM CBOK, 2013).
+
+***
+
+#3. Ferramentas
+
+| Ferramenta    | Descrição                                                                                 | Finalidade                                             | Versão | Fonte                                |
+|---------------|-------------------------------------------------------------------------------------------|--------------------------------------------------------|--------|--------------------------------------|
+| Mezuro        | Uma plataforma web livre para avaliação colaborativa de código fonte.                     | Realizar o processo de medição do código fonte         | 3.1    | http://mezuro.org                    |
+| Google Sheets | Uma plataforma Google  gratuita que permite criar, editar e colaborar na mesma planilha.  | Armazenar as métricas derivadas do processo de medição | -      | https://www.google.com/sheets/about/ |
+
+***
+
+#4. Processo de medição
+
+***
+
+#5. Conjunto de métricas
+
+***
+
+#6. Datas das medições
+
+***
+
+#7. Referências
 
 ***
