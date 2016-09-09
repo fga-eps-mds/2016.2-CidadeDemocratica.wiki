@@ -10,12 +10,17 @@ Histórico de Revisão
 
 #Sumário 
 
-1. Introdução
-2. Ferramentas utilizadas<br>
- 2.1. Git<br>
-  + Rotinas e padrões
-  + Política de merge request
-  + Finalização da branch
+[1 Introdução](#1-introdução)
+
+[2 Ferramentas utilizadas](#2-ferramentas-utilizadas)
+
+>[2.1 Git](#21-git)
+ 
+>>[2.1.1 Rotinas e padrões](#211-rotinas-e-padrões)
+
+>>[2.1.2 Política de merge request](#212-política-de-merge-request)
+
+>>[2.1.3 Finalização da branch](#213-finalização-da-branch)
 
 ***
 
@@ -26,7 +31,7 @@ Este documento descreve o plano de gerenciamento de configuração de mudanças 
 #2Ferramentas utilizadas
 ##2.1 Git
 
-### Rotinas e padrões
+###2.1.1 Rotinas e padrões
 
 Um fork deve ser realizado do repositório principal, sendo que apenas os integrantes de GPP terão acesso ao principal. No fork realizado, um remote tem que ser criado chamado "upstream" que apontará para o repositório principal.
 
@@ -49,13 +54,13 @@ Os commits devem englobar modificações pequenas porém significativas e devem 
 1. $ git commit -m "UCX - mensagem da alteração"
 ```
 
-## Políticas de merge request
+###2.1.2 Políticas de merge request
 
 Após realizar todas as modificações necessárias e o caso de uso estiver com no mínimo 30% de cobertura, o desenvolvedor deve ir na interface do Github e solicitar o merge request. A integração contínua será responsável por verificar se o merge request possui 30% de cobertura validando ou invalidando a solicitação.
 
 A equipe de GPP é reponsável por baixar o código do request testar localmente, refatorar e realizar o merge com o repositório principal.
 
-## Finalização da branch
+###2.1.3 Finalização da branch
 
 Após o merge request ser aceito a branch pode ser apagada do fork, para isso basta seguir os seguintes comandos:
 
