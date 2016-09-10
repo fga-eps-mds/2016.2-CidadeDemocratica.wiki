@@ -11,7 +11,7 @@ Histórico de Revisão
 
 [2 Diagrama de Casos de Uso](#2-diagrama-de-casos-de-uso)
 
-[3 Especificações de Casos de Uso](#3-especificações-de-casos-de-uso)
+[3 Especificação de Casos de Uso](#3-especificação-de-casos-de-uso)
 
 ***
 
