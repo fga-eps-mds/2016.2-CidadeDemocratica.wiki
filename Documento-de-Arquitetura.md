@@ -106,13 +106,13 @@ Histórico de revisões
 
 >>[4.1.1 Cidadão Brasileiro](#411-cidadão-brasileiro)
 
->>[4.1.2 API Cidade democrática](#412-API-cidade-democrática)
+>>[4.1.2 API Cidade democrática](#412-api-cidade-democrática)
 
 >>[4.2 Casos de Uso](#42-casos-de-uso)
 
->>[4.2.1 Visualizar propostas](#421visualizar-propostas)
+>>[4.2.1 Visualizar propostas](#421-visualizar-propostas)
 
->>[4.2.2 Visualizar propostas](#422-visualizar-propostas)
+>>[4.2.2 Visualizar tags](#422-visualizar-tags)
 
 >>[4.2.3 Visualizar propostas](#423-visualizar-propostas)
 
