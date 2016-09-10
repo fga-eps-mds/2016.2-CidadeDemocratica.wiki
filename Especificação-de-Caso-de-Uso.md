@@ -23,3 +23,4 @@ Este documento tem como objetivo apresentar uma visão mais detalhada e sequenci
 
 > UC-02: [Visualizar Tags](UC-02)
   
+> UC-03: [Visualizar usuários](UC-03)
