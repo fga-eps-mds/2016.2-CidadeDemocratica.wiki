@@ -20,5 +20,6 @@ Este documento tem como objetivo apresentar uma visão mais detalhada e sequenci
 #3 Especificação de Casos de Uso
 
 > UC-01: [Visualizar Propostas](UC-01)
+
 > UC-02: [Visualizar Tags](UC-02)
   
