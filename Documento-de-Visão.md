@@ -150,7 +150,8 @@ Histórico de Revisão
 #Sumário
 
 [1. Introdução](#1-introdução)
-  1.1 Finalidade<br>
+
+ >[1.1 Finalidade](11-finalidade)
   1.2 Escopo<br>
   1.3 Definições, Acrônimos e Abreviações<br>
   1.4	Referências<br>
