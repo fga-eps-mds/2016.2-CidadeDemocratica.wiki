@@ -124,6 +124,12 @@ Histórico de revisões
 
 >>[4.2.7 Acompanhar por localidade](#427-acompanhar-por-localidade)
 
+[5 Visão Lógica](#5-visão-lógica)
+
+>[5.1 Diagrama de pacotes](#51-diagrama-de-pacotes)
+
+>[5.2 Diagrama de classes](#51-diagrama-de-classes)
+
 ***
 
 #1 Introdução
