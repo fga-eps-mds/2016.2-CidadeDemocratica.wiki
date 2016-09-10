@@ -114,9 +114,15 @@ Histórico de revisões
 
 >>[4.2.2 Visualizar tags](#422-visualizar-tags)
 
->>[4.2.3 Visualizar propostas](#423-visualizar-propostas)
+>>[4.2.3 Visualizar usuários](#423-visualizar-usuários)
 
->>[4.2.4 Visualizar propostas](#424-visualizar-propostas)
+>>[4.2.4 Acompanhar uma proposta](#424-acompanhar-uma-proposta)
+
+>>[4.2.5 Compartilhar proposta](#425-compartilhar-proposta)
+
+>>[4.2.6 Gerar relatório](#426-gerar-relatório)
+
+>>[4.2.7 Acompanhar por localidade](#427-acompanhar-por-localidade)
 
 ***
 
