@@ -110,7 +110,7 @@ Histórico de revisões
 
 >>[4.2 Casos de Uso](#42-casos-de-uso)
 
->>[4.2.1 Visualizar propostas](#42visualizar-propostas)
+>>[4.2.1 Visualizar propostas](#421visualizar-propostas)
 
 >>[4.2.2 Visualizar propostas](#422-visualizar-propostas)
 
