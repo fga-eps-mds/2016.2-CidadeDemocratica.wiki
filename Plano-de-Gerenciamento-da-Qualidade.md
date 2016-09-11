@@ -48,7 +48,7 @@ Neste documento e no contexto do projeto **Cidade Democrática** , o gerenciamen
 | Checkstyle | Uma ferramenta de desenvolvimento, voltada a linguagem Java, para verificar um padrão de codificação.  | Automatizar o processo de verificação de código Java. | 7.1.1 | http://checkstyle.sourceforge.net |
 
 
-Calabash - Testes de aceitação
+Calabash - Testes de aceitação / 
 JaCoCo - Testes unitários (cobertura)
 ***
 
