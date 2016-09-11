@@ -22,7 +22,7 @@
  * [[Análises Estáticas do Código]]
  * [[Cobertura de Testes Unitários]]
 * [[Plano de Gerenciamento dos Custos]]
- * [Controle e monitoramento dos Custos](https://docs.google.com/spreadsheets/d/1IfRAED8Q2pKiv-sdwpJVb8LOLkaFb9qv0jmijPYi0LU/edit?usp=sharing)
+ * [Controle e monitoramento dos Custos](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Controle-e-monitoramento-dos-custos)
 
 ##Artefatos de Desenvolvimento
 
