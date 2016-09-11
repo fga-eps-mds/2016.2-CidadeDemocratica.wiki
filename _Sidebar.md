@@ -5,7 +5,6 @@
 
 ###Planos de Projeto
 * [Plano de Iteração](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-itera%C3%A7%C3%A3o)
-* [Plano de Treinamento](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Treinamentos)
 * [[Plano de Gerenciamento do Projeto]]
 * [[Plano de Gerenciamento das Aquisições]]
 * [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Gerenciamento-do-Cronograma)
@@ -17,6 +16,7 @@
 * [Plano de Gerenciamento dos Riscos](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Gerenciamento-de-Riscos)
   * [Controle e monitoramento de riscos](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Controle-e-monitoramento-de-riscos)
 * [Plano de Gerenciamento de Recursos Humanos](Plano de Gerenciamento de Recursos Humanos)
+ * [Plano de Treinamento](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Treinamentos)
 * [Plano de Gerenciamento de Configuração e Mudanças](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-e-Mudan%C3%A7as)
 * [[Plano de Gerenciamento da Qualidade]]
  * [[Análises Estáticas do Código]]
