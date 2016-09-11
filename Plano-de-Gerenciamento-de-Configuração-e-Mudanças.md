@@ -12,7 +12,7 @@ Histórico de Revisão
 
 [1 Introdução](#1-introdução)
 
-[2 Ferramentas utilizadas](#2-ferramentas-utilizadas)
+[2 Controle de versão](#2-controle-de-versão)
 
 >[2.1 Git](#21-git)
  
@@ -22,13 +22,25 @@ Histórico de Revisão
 
 >>[2.1.3 Finalização da branch](#213-finalização-da-branch)
 
+[3 Integração Contínua](#3-integração-contínua) 
+
+>[3.1 CircleCI](#41-circleci)
+
+[4 Configuração do ambiente de desenvolvimento](#3-configuração-do-ambiente-de-desenvolvimento) 
+
+>[4.1 Chef](#41-chef)
+
+[5 Estilo de código](#5-estilo-de-código) 
+
+>[5.1 Checkstyle](#51-checkstyle)
+
 ***
 
 #1 Introdução
 
 Este documento descreve o plano de gerenciamento de configuração de mudanças e tem como objetivo deixar todos os integrantes do projeto por dentro de como ocorrerão as configurações de ambiente, as rotinas e padrões de nomenclatura realizadas durante as mudanças do mesmo.
 
-#2Ferramentas utilizadas
+#2 Controle de Versão
 ##2.1 Git
 
 ###2.1.1 Rotinas e padrões
@@ -77,3 +89,52 @@ Para deletar remoto:
 ```
 
 Após realizar esses dois passos a branch será deletada tanto do repositório local quanto do remoto.
+
+#3 Integração contínua
+##3.1 CircleCI
+
+CircleCI foi a ferramenta de integração contínua decidida por ser utilizada. Sua configuração é feita através de um arquivo .yml na pasta raiz do projeto.
+As builds geradas pela ferramenta podem ser acessadas neste [link](https://circleci.com/gh/fga-gpp-mds/2016.2-CidadeDemocratica/tree/master).
+
+```yml
+#Install android build tools, platforms
+#Supported versions here https://circleci.com/docs/android
+dependencies:
+  pre:
+    - echo y | android update sdk --no-ui --all --filter tools,platform-tools,build-tools-23.0.3,android-23
+
+  override:
+    - ANDROID_HOME=/usr/local/android-sdk-linux ./gradlew dependencies
+
+test:
+  pre:
+        # start the emulator
+      - emulator -avd circleci-android22 -no-audio -no-window:
+          background: true
+          parallel: true
+        # wait for it to have booted
+      - circle-android wait-for-boot
+
+  override:
+    #run unit tests
+    - ./gradlew test
+    # run tests  against the emulator.
+    - ./gradlew cAT
+    # copy the build outputs to artifacts
+    - cp -r ./app/build/outputs $CIRCLE_ARTIFACTS
+    # copy the test results to the test results directory.
+    - cp -r ./app/build/outputs/androidTest-results/* $CIRCLE_TEST_REPORTS
+```
+
+Basicamente, o CircleCI gera a build do produto, rodando os testes unitários e comunicando a ferramenta de cobertura de teste a cobertura atual do software.
+
+#4 Configuração do ambiente de desenvolvimento
+##4.1 Chef
+
+A ferramenta Chef será utilizado para automatizar a configuração do ambiente de desenvolvimento. Seu código pode ser encontrado no [github](https://github.com/GPP-MDS-2016/chef).
+
+**Explicação de cada passo realizado pelo Chef**
+
+
+#5 Estilo de código
+##5.1 Checkstyle
