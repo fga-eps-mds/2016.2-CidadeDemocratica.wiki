@@ -5,7 +5,7 @@
 
 ###Planos de Projeto
 * [Plano de Iteração](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-itera%C3%A7%C3%A3o)
-* [[Plano de Gerenciamento do Projeto]]
+* [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Gerenciamento-de-Projeto)
 * [[Plano de Gerenciamento das Aquisições]]
 * [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Gerenciamento-do-Cronograma)
  * [Cronograma do Projeto](https://github.com/fga-gpp-mds/2016.2-Time08-CidadeDemocratica/wiki/Cronograma)
