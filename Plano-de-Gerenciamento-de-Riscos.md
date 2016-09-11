@@ -30,7 +30,7 @@ Este documento tem como objetivo principal determinar as diretrizes de ações d
 
 #2. Estrutura Analítica de Riscos - EAR
 
-![](https://lh5.googleusercontent.com/NV7uVkXYVfkQgYYe0MbNObMGy8s6Vts08dFY4YnrLOe79PsL_t3J03Btcd0EI3WK2S6c6G0nuIJJuTU=w2552-h1432)
+![EAR](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/Estrutura%20Anal%C3%ADtica%20de%20Riscos.png)
 
 # 2.1. Descrição das Categorias
 
