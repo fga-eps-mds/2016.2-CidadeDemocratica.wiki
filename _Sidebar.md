@@ -15,7 +15,7 @@
 * [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-gerenciamento-de-comunicação)
  * [Reuniões](https://github.com/fga-gpp-mds/2016.2-Time08/wiki/Reuniões)
 * [Plano de Gerenciamento dos Riscos](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Gerenciamento-de-Riscos)
-  * [Controle e monitoramento de riscos](https://docs.google.com/spreadsheets/d/13WJxWxMODci_41ymB-FhZOwUKgEkQyD3gIkPDjS4lhY/edit?usp=sharing)
+  * [Controle e monitoramento de riscos](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Controle-e-monitoramento-de-riscos)
 * [Plano de Gerenciamento de Recursos Humanos](Plano de Gerenciamento de Recursos Humanos)
 * [Plano de Gerenciamento de Configuração e Mudanças](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-e-Mudan%C3%A7as)
 * [[Plano de Gerenciamento da Qualidade]]
