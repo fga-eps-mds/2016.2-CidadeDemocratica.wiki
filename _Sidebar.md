@@ -1,12 +1,7 @@
 #Release 01
 ##Artefatos de Gerência
-* [Reuniões](https://github.com/fga-gpp-mds/2016.2-Time08/wiki/Reuniões)
 * [Termo de Abertura](https://github.com/fga-gpp-mds/2016.2-Time08-CidadeDemocratica/wiki/Termo-de-Abertura)
-* [EAP - Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2016.2-Time08-CidadeDemocratica/wiki/EAP---Estrutura-Anal%C3%ADtica-do-Projeto)
-* [Cronograma do Projeto](https://github.com/fga-gpp-mds/2016.2-Time08-CidadeDemocratica/wiki/Cronograma)
-* [Registro do Controle dos Custos](https://docs.google.com/spreadsheets/d/1IfRAED8Q2pKiv-sdwpJVb8LOLkaFb9qv0jmijPYi0LU/edit?usp=sharing)
-* [[Análises Estáticas do Código]]
-* [[Cobertura de Testes Unitários]]
+
 
 ###Planos de Projeto
 * [Plano de Iteração](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-itera%C3%A7%C3%A3o)
@@ -14,14 +9,20 @@
 * [[Plano de Gerenciamento do Projeto]]
 * [[Plano de Gerenciamento das Aquisições]]
 * [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Gerenciamento-do-Cronograma)
+ * [Cronograma do Projeto](https://github.com/fga-gpp-mds/2016.2-Time08-CidadeDemocratica/wiki/Cronograma)
 * [Plano de Gerenciamento do Escopo](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Gerenciamento-de-Escopo)
+ * [EAP - Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2016.2-Time08-CidadeDemocratica/wiki/EAP---Estrutura-Anal%C3%ADtica-do-Projeto)
 * [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-gerenciamento-de-comunicação)
+ * [Reuniões](https://github.com/fga-gpp-mds/2016.2-Time08/wiki/Reuniões)
 * [Plano de Gerenciamento dos Riscos](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Gerenciamento-de-Riscos)
   * [Controle e monitoramento de riscos](https://docs.google.com/spreadsheets/d/13WJxWxMODci_41ymB-FhZOwUKgEkQyD3gIkPDjS4lhY/edit?usp=sharing)
 * [Plano de Gerenciamento de Recursos Humanos](Plano de Gerenciamento de Recursos Humanos)
 * [Plano de Gerenciamento de Configuração e Mudanças](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-e-Mudan%C3%A7as)
 * [[Plano de Gerenciamento da Qualidade]]
+ * [[Análises Estáticas do Código]]
+ * [[Cobertura de Testes Unitários]]
 * [[Plano de Gerenciamento dos Custos]]
+ * [Controle e monitoramento dos Custos](https://docs.google.com/spreadsheets/d/1IfRAED8Q2pKiv-sdwpJVb8LOLkaFb9qv0jmijPYi0LU/edit?usp=sharing)
 
 ##Artefatos de Desenvolvimento
 
