@@ -20,4 +20,12 @@ Estimar os Custos tem como objetivo desenvolver uma estimativa dos custos dos re
 Determinar o orçamento agrega os custos estimados das atividades para estabelecer uma linha de base. Foi utilizada a técnica PERT (Program Evaluation and Review Techinique) para estabelecer a duração de todas as atividades, e com base na duração foi calculado o custo de uma atividade multiplicando o valor em horas da atividade pelo custo de trabalho de um estudante por hora.
 
 ## Controlar os custos
-Controlar os Custos tem como objetivo monitorar o status do projeto para atualizar o orçamento e gerenciar alterações na linha de base dos custos.
+Controlar os Custos tem como objetivo monitorar o status do projeto para atualizar o orçamento e gerenciar alterações na linha de base dos custos. Neste projeto será analisado o valor agregado e suas métricas:
+
+* **BCWS (Budgeted Cost of Work Scheduled)**: é o custo que foi planejado para as atividades a serem entregues até determinado momento do projeto.	
+
+* **ACWP (Actual Cost of Work Performed)**: é o custo verdadeiro das atividades que já foram realizadas até determinado momento do projeto.
+
+* **CPI  (Cost Performance Index):** é o indice que responsável pelo desempenho dos custos do projeto. É dado pela formula:  **CPI = BCWP / ACWP**.
+
+Para análise deste índice é necessário observar o comportamento do seu valor, sendo que se **CPI > 1** foi gasto um valor menor do que o planejado, se **CPI = 1** foi gasto o mesmo que o planejado e se **CPI < 1** foi gasto mais do que o planejado.
