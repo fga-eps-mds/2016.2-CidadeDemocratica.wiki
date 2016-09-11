@@ -52,7 +52,7 @@ O Plano de Iteração 1 insere-se ao contexto do projeto Cidade Democrática mob
 Este documento será utilizado pelos Gerentes de Projetos e pela equipe do projeto.
 
 #1.2 Plano
-A primeira iteração acontecerá de 11/08 até 25/08. Com o principal intuito de entender o projeto, estruturar a equipe e levantar as necessidades do cliente.
+A primeira iteração acontecerá de 11/08 até 17/08. Com o principal intuito de entender o projeto, estruturar a equipe e levantar as necessidades do cliente.
 
 ##Tarefas da iteração
 
@@ -86,7 +86,7 @@ O Plano de Iteração 2 insere-se ao contexto do projeto Cidade Democrática mob
 Este documento será utilizado pelos Gerentes de Projetos e pela equipe do projeto.
 
 #2.2 Plano
-A segunda iteração acontecerá de 26/08 até 08/09. Com o principal intuito de planejar o projeto, definir todas as funcionalidades do produto, e especificar a arquitetura.
+A segunda iteração acontecerá de 18/07 até 03/08. Com o principal intuito de planejar o projeto, definir todas as funcionalidades do produto, e especificar a arquitetura.
 
 ##Tarefas da iteração
 
@@ -122,11 +122,11 @@ O Plano de Iteração 3 insere-se ao contexto do projeto Cidade Democrática mob
 Este documento será utilizado pelos Gerentes de Projetos e pela equipe do projeto.
 
 #3.2 Plano
-A terceira iteração acontecerá de 05/09 até 22/09. Com o principal intuito de estabilizar a arquitetura implementando os casos de uso UC0x...
+A terceira iteração acontecerá de 04/09 até 22/09. Com o principal intuito de estabilizar a arquitetura implementando o caso de uso UC01 Visualizar Propostas
 
 ##Tarefas da iteração
 
-![Tarefas Iteração 1]()
+![Tarefas Iteração 3]()
 
 ##Artefatos gerados na iteração
 
@@ -134,7 +134,7 @@ A terceira iteração acontecerá de 05/09 até 22/09. Com o principal intuito d
 * [Plano de gerenciamento da qualidade]()
 
 #3.3 Casos de Uso
-Durante a terceira iteração os casos deu uso UC... serão desenvolvidos.
+Durante a terceira iteração o caso de uso UC01 Visualizar Propostas será desenvolvido.
 
 #3.4 Critérios de Avaliação
 
