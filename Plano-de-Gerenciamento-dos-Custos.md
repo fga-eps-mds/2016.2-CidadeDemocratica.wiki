@@ -3,7 +3,7 @@ Apresentar como serão abordados os elementos necessários para o gerenciamento 
 
 # Ferramentas Utilizadas
 * Gantter
-* Google Driver
+* Google Drive
 
 # Método de gerenciamento dos custos.
 Para realizar o controle será executada a metodologia sugerida no PMBOK para o melhor controle, que é baseada no processo com as seguintes atividades:
