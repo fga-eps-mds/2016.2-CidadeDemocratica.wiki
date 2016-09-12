@@ -28,7 +28,7 @@ Histórico de Revisão
 <img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/prototipo_media_5_telaproposta1.png" width="300px">
 <img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/prototipo_media_6_tag1.png" width="300px">
 <img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/prototipo_media_7_propostasusuario.png" width="300px">
-<img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/prototipo_media_LigacaoTelas.png" width="300px">
+<img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/prototipo_media_LigacaoTelas.png" width="600px">
 
 
 O protótipo foi desenvolvido usando a ferramenta Prott e está disponível neste [link](https://prottapp.com/p/6b79ea#/s/57d1645c86e4650db99c4e5d).
