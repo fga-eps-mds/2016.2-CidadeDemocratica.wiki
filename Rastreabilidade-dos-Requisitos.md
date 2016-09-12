@@ -8,11 +8,11 @@ Histórico de Revisão
 
 #Sumário
 
-1 Problema
-2 Necessidades
-3 Characteristics
-4 Casos de Uso
-5 Matriz de Rastreabilidade
+1. Problema
+2. Necessidades
+3. Characteristics
+4. Casos de Uso
+5. Matriz de Rastreabilidade
 
 ***
 
