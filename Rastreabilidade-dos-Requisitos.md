@@ -41,3 +41,7 @@ Histórico de Revisão
 | UC05 | Acompanhar Proposta   |
 | UC06 | Compartilhar Proposta |
 | UC07 | Gerar Relatório       |
+
+#5 Matriz de Rastreabilidade
+
+![Matriz de rastreabilidade](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/Rastreabilidade%20de%20Requisitos-2.png)
