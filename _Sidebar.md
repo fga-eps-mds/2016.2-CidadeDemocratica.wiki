@@ -1,6 +1,7 @@
 #Release 01
 ##Artefatos de Gerência
 * [Termo de Abertura](https://github.com/fga-gpp-mds/2016.2-Time08-CidadeDemocratica/wiki/Termo-de-Abertura)
+* [Rastreabilidade dos Requisitos](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Rastreabilidade-dos-Requisitos)
 
 
 ###Planos de Projeto
