@@ -30,10 +30,6 @@ Histórico de Revisão
 
 >[4.1 Chef](#41-chef)
 
-[5 Estilo de código](#5-estilo-de-código) 
-
->[5.1 Checkstyle](#51-checkstyle)
-
 ***
 
 #1 Introdução
@@ -134,7 +130,3 @@ Basicamente, o CircleCI gera a build do produto, rodando os testes unitários e 
 A ferramenta Chef será utilizado para automatizar a configuração do ambiente de desenvolvimento. Seu código pode ser encontrado no [github](https://github.com/GPP-MDS-2016/chef).
 
 **Explicação de cada passo realizado pelo Chef**
-
-
-#5 Estilo de código
-##5.1 Checkstyle
