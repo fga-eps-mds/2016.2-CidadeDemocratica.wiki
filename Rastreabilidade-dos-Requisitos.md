@@ -15,13 +15,20 @@ Histórico de Revisão
 
 #2 Necessidades
 
-| ID  | Necessidade                                                      | Solução atual                                                                    | Solução proposta                                                   |
-|-----|------------------------------------------------------------------|----------------------------------------------------------------------------------|--------------------------------------------------------------------|
-| N01 | Estar por dentro das propostas criadas                           | Acompanhar o site diariamente                                                    | Receber mensagens de quando atualizações de propostas              |
-| N02 | Interpretação dos dados gerados pelo sistema                     | Geração de um relatório em formato de planilha                                   | Interpretar os dados através de planilhas e gráficos               |
-| N03 | Acompanhar as propostas de um determinado tema em uma localidade | Procurar no site as propostas com o tema e a localidade e acompanhar diariamente | Se cadastrar para receber notificações sobre o tema e a localidade |
+| ID  | Necessidade                                                            | Solução atual                                                                    | Solução proposta                                                   |
+|-----|------------------------------------------------------------------------|----------------------------------------------------------------------------------|--------------------------------------------------------------------|
+| N01 | Estar por dentro das atualizações e criações de propostas, e usuários. | Acompanhar o site diariamente                                                    | Receber mensagens de quando atualizações de propostas              |
+| N02 | Interpretação dos dados gerados pelo sistema                           | Geração de um relatório em formato de planilha                                   | Interpretar os dados através de planilhas e gráficos               |
+| N03 | Acompanhar as propostas de um determinado tema em uma localidade       | Procurar no site as propostas com o tema e a localidade e acompanhar diariamente | Se cadastrar para receber notificações sobre o tema e a localidade |
 
 #3 Características
+
+ ID  | Característica                                                                                                                     |
+|-----|------------------------------------------------------------------------------------------------------------------------------------|
+| C01 | O sistema deve disponibilizar em forma de listas as principais informações do sistema, sendo filtradas por relevância e localidade |
+| C02 | O sistema deve permitir o compartilhamento de informações por redes sociais                                                        |
+| C03 | O sistema deve permitir o acompanhamento  de propostas e localidades através de notificações                                       |
+| C04 | O sistema deve gerar gráficos com as principais informações do sistema 
 
 #4 Casos de uso 
 
