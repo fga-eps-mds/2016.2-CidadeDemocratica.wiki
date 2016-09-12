@@ -1,3 +1,15 @@
+Histórico de Revisão
+
+| Data       | Versão | Modificação | Autor         |
+|------------|--------|-------------|---------------|
+| 08/09/2016 | 0.1    | Criação     |Matheus Godinho  |
+| 08/09/2016 | 0.2    | Revisão     |Marco William   |
+
+
+***
+
+#Sumário 
+
 #1 Objetivo
 Apresentar como serão abordados os elementos necessários para o gerenciamento de custos de um projeto através de uma adaptação do sugerido pelo PMBOK, que neste projeto o gerenciamento está associado  a estimativa de custos, determinar um orçamento e o controle de custos. Serão abordadas as técnicas e ferramentas utilizadas para garantir a gerência dos custos e também as metodologias que foram seguidas.
 
