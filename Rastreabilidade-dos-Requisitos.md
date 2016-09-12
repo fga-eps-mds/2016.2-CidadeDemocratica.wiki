@@ -23,12 +23,12 @@ Histórico de Revisão
 
 #3 Características
 
- ID  | Característica                                                                                                                     |
+| ID  | Característica                                                                                                                     |
 |-----|------------------------------------------------------------------------------------------------------------------------------------|
 | C01 | O sistema deve disponibilizar em forma de listas as principais informações do sistema, sendo filtradas por relevância e localidade |
 | C02 | O sistema deve permitir o compartilhamento de informações por redes sociais                                                        |
 | C03 | O sistema deve permitir o acompanhamento  de propostas e localidades através de notificações                                       |
-| C04 | O sistema deve gerar gráficos com as principais informações do sistema 
+| C04 | O sistema deve gerar gráficos com as principais informações do sistema    
 
 #4 Casos de uso 
 
