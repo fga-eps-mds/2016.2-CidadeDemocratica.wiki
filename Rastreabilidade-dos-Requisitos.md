@@ -20,6 +20,7 @@ Histórico de Revisão
 | N01 | Estar por dentro das atualizações e criações de propostas, e usuários. | Acompanhar o site diariamente                                                    | Receber mensagens de quando atualizações de propostas              |
 | N02 | Interpretação dos dados gerados pelo sistema                           | Geração de um relatório em formato de planilha                                   | Interpretar os dados através de planilhas e gráficos               |
 | N03 | Acompanhar as propostas de um determinado tema em uma localidade       | Procurar no site as propostas com o tema e a localidade e acompanhar diariamente | Se cadastrar para receber notificações sobre o tema e a localidade |
+| N04 | Aumentar o alcance dos conteúdos                                       | Divulgação através de páginas do Cidade Democrática em redes sociais   
 
 #3 Características
 
