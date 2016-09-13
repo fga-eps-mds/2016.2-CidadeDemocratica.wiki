@@ -80,7 +80,7 @@ O processo de medição da qualidade interna do projeto relacionada ao código s
   </tr>
   <tr>
     <td class="tg-baqh">ACC</td>
-    <td class="tg-yw4l">Afferent Connections per Class</td>
+    <td class="tg-yw4l"> <i>Afferent Connections per Class</i> </td>
     <td class="tg-yw4l">É uma métrica de acoplamento, representa a <br>quantidade de classes usada pela classe medida. <br>Um valor alto revela que a classe possui muitas dependências.</td>
     <td class="tg-baqh">[0, 2[<br>[2, 7[<br>[7, 15[<br>[15, ∞[</td>
     <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante</td>
@@ -88,7 +88,7 @@ O processo de medição da qualidade interna do projeto relacionada ao código s
   </tr>
   <tr>
     <td class="tg-baqh">ACCM</td>
-    <td class="tg-yw4l">Average Cyclomatic Complexity per Method</td>
+    <td class="tg-yw4l"><i>Average Cyclomatic Complexity per Method</i></td>
     <td class="tg-yw4l">É uma métrica de complexidade, representa a <br>média da complexidade ciclomática dos métodos.<br>Um valor alto revela que os métodos estão sobrecarregados </td>
     <td class="tg-baqh">[0, 3[<br>[3, 5[<br>[5, 7[<br>[7, ∞[</td>
     <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante</td>
@@ -96,7 +96,7 @@ O processo de medição da qualidade interna do projeto relacionada ao código s
   </tr>
   <tr>
     <td class="tg-baqh">AMLOC</td>
-    <td class="tg-yw4l">Average Method Lines Of Code</td>
+    <td class="tg-yw4l"><i>Average Method Lines Of Code</i></td>
     <td class="tg-yw4l">É uma métrica de tamanho, e mede o tamanho <br>dos métodos em termos de linhas de código.<br>Um valor alto revela que os métodos estão muito extensos.</td>
     <td class="tg-baqh">[0, 8[<br>[8, 19[<br>[19, 37[<br>[37, ∞[</td>
     <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante</td>
@@ -104,7 +104,7 @@ O processo de medição da qualidade interna do projeto relacionada ao código s
   </tr>
   <tr>
     <td class="tg-baqh">ANPM</td>
-    <td class="tg-yw4l">Average Number of Parameters per<br>Method</td>
+    <td class="tg-yw4l"><i>Average Number of Parameters per<br>Method</i></td>
     <td class="tg-yw4l">É uma métrica fan-in, e mede o número de parâmetros por método. <br><br>Um valor alto revela que os métodos estão recebendo muitos parâmetros.</td>
     <td class="tg-baqh">[0, 2[<br>[2, 3[<br>[3, 5[<br>[5, ∞[</td>
     <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante</td>
@@ -112,7 +112,7 @@ O processo de medição da qualidade interna do projeto relacionada ao código s
   </tr>
   <tr>
     <td class="tg-baqh">DIT</td>
-    <td class="tg-yw4l">Depth of Inheritance Tree</td>
+    <td class="tg-yw4l"><i>Depth of Inheritance Tree</i></td>
     <td class="tg-yw4l">É uma métrica de herança, representa a profundidade na<br>árvore de herança. <br>Um valor alto revela que a herança pode estar sendo usada em excesso</td>
     <td class="tg-baqh">[0, 2[<br>[2, 4[<br>[4, 6[<br>[6, ∞[</td>
     <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante</td>
@@ -120,7 +120,7 @@ O processo de medição da qualidade interna do projeto relacionada ao código s
   </tr>
   <tr>
     <td class="tg-baqh">NOM</td>
-    <td class="tg-yw4l">Number Of Methods</td>
+    <td class="tg-yw4l"><i>Number Of Methods</i></td>
     <td class="tg-yw4l">É uma métrica de tamanho, representa o número de <br>métodos de uma classe. Um valor alto revela que <br>a classe possui métodos em excesso que podem dificultar sua interpretação.</td>
     <td class="tg-baqh">[0, 10[<br>[10, 17[<br>[17, 27[<br>[27, ∞[</td>
     <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante</td>
@@ -128,7 +128,7 @@ O processo de medição da qualidade interna do projeto relacionada ao código s
   </tr>
   <tr>
     <td class="tg-baqh">NPA</td>
-    <td class="tg-yw4l">Number of Public Attributes</td>
+    <td class="tg-yw4l"><i>Number of Public Attributes</i></td>
     <td class="tg-yw4l">É uma métrica de encapsulamento, representa o <br>número de atributos públicos de uma classe/módulo.<br>Um valor alto revela que o encapsulamento pode estar sendo ferido.</td>
     <td class="tg-baqh">[0, 1[<br>[1, 2[<br>[2, 3[<br>[3, ∞[</td>
     <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante</td>
@@ -136,7 +136,7 @@ O processo de medição da qualidade interna do projeto relacionada ao código s
   </tr>
   <tr>
     <td class="tg-baqh">SC</td>
-    <td class="tg-yw4l">Structural Complexity</td>
+    <td class="tg-yw4l"><i>Structural Complexity</i></td>
     <td class="tg-yw4l">É uma métrica de coesão e acoplamento, representa <br>a complexidade estrutural.Um valor alto revela que <br>tem muitas classes dependendo dela, portanto é mais difícil modificá-<br>la</td>
     <td class="tg-baqh">[0, 12[<br>[12, 28[<br>[28, 51[<br>[51, ∞[</td>
     <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante</td>
