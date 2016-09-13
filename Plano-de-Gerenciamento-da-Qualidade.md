@@ -92,7 +92,7 @@ O processo de medição da qualidade interna do projeto relacionada ao código s
     <td class="tg-yw4l">É uma métrica de complexidade, representa a <br>média da complexidade ciclomática dos métodos.<br>Um valor alto revela que os métodos estão sobrecarregados </td>
     <td class="tg-baqh">[0, 3[<br>[3, 5[<br>[5, 7[<br>[7, ∞[</td>
     <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante</td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">Os métodos estão muito “pesados”.<br>Tente quebrá-los em métodos menores e menos<br>complexos. Evite longos “switches”, ou vários<br>laços aninhados no mesmo método.</td>
   </tr>
   <tr>
     <td class="tg-baqh">AMLOC</td>
@@ -100,7 +100,7 @@ O processo de medição da qualidade interna do projeto relacionada ao código s
     <td class="tg-yw4l">É uma métrica de tamanho, e mede o tamanho <br>dos métodos em termos de linhas de código.<br>Um valor alto revela que os métodos estão muito extensos.</td>
     <td class="tg-baqh">[0, 8[<br>[8, 19[<br>[19, 37[<br>[37, ∞[</td>
     <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante</td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">Os métodos estão muito longos. Tente quebrá-los<br>em métodos menores, cada um no seu nível de<br>abstração. Forte candidato a novo método é o<br>código em maior aninhamento.</td>
   </tr>
   <tr>
     <td class="tg-baqh">ANPM</td>
@@ -108,7 +108,7 @@ O processo de medição da qualidade interna do projeto relacionada ao código s
     <td class="tg-yw4l">É uma métrica fan-in, e mede o número de parâmetros por método. <br><br>Um valor alto revela que os métodos estão recebendo muitos parâmetros.</td>
     <td class="tg-baqh">[0, 2[<br>[2, 3[<br>[3, 5[<br>[5, ∞[</td>
     <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante</td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">Os métodos estão recebendo muitos parâmetros.<br>Conjuntos de parâmetros parecidos sugerem a<br>criação de uma classe contendo esses dados,<br>e transferência dos métodos para essa classe.</td>
   </tr>
   <tr>
     <td class="tg-baqh">DIT</td>
@@ -116,7 +116,7 @@ O processo de medição da qualidade interna do projeto relacionada ao código s
     <td class="tg-yw4l">É uma métrica de herança, representa a profundidade na<br>árvore de herança. <br>Um valor alto revela que a herança pode estar sendo usada em excesso</td>
     <td class="tg-baqh">[0, 2[<br>[2, 4[<br>[4, 6[<br>[6, ∞[</td>
     <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante</td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">Talvez o mecanismo de herança esteja sendo<br>utilizado em demasia.<br>Sempre que fizer sentido, prefira composição à<br>herança.</td>
   </tr>
   <tr>
     <td class="tg-baqh">NOM</td>
@@ -124,7 +124,7 @@ O processo de medição da qualidade interna do projeto relacionada ao código s
     <td class="tg-yw4l">É uma métrica de tamanho, representa o número de <br>métodos de uma classe. Um valor alto revela que <br>a classe possui métodos em excesso que podem dificultar sua interpretação.</td>
     <td class="tg-baqh">[0, 10[<br>[10, 17[<br>[17, 27[<br>[27, ∞[</td>
     <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante</td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">Muitos métodos em uma só classe a torna mais<br>difícil de entender. Talvez o princípio da<br>responsabilidade única esteja sendo violado.<br>Talvez alguns métodos não sejam necessários.</td>
   </tr>
   <tr>
     <td class="tg-baqh">NPA</td>
@@ -132,7 +132,7 @@ O processo de medição da qualidade interna do projeto relacionada ao código s
     <td class="tg-yw4l">É uma métrica de encapsulamento, representa o <br>número de atributos públicos de uma classe/módulo.<br>Um valor alto revela que o encapsulamento pode estar sendo ferido.</td>
     <td class="tg-baqh">[0, 1[<br>[1, 2[<br>[2, 3[<br>[3, ∞[</td>
     <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante</td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">Em linguagens orientadas a objetos, atributos<br>públicos são uma aberração e devem ser evitados<br>ao máximo. Esconda os atributos e forneça<br>métodos para controlar o acesso a eles.</td>
   </tr>
   <tr>
     <td class="tg-baqh">SC</td>
@@ -140,7 +140,7 @@ O processo de medição da qualidade interna do projeto relacionada ao código s
     <td class="tg-yw4l">É uma métrica de coesão e acoplamento, representa <br>a complexidade estrutural.Um valor alto revela que <br>tem muitas classes dependendo dela, portanto é mais difícil modificá-<br>la</td>
     <td class="tg-baqh">[0, 12[<br>[12, 28[<br>[28, 51[<br>[51, ∞[</td>
     <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante</td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">Complexidade estrutural é um fator de risco.<br>Verifique se a classe pode ser dividida em<br>classes menores e mais coesas. Classes frutos<br>dessa divisão tendem a ser menos acopladas.</td>
   </tr>
 </table>
 
