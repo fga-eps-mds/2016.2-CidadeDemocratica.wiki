@@ -2,12 +2,19 @@ Histórico de Revisão
 
 | Data       | Versão | Modificação | Autor         |
 |------------|--------|-------------|---------------|
-
+|04/09/2016 |0.1 | Iniciação das especificações de caso de teste| Guilherme Sant'Ana |
+|08/09/2016 |0.5 | Desenvolvimento das especificações de caso de teste| Guilherme Sant'Ana |
+|13/09/2016 |0.5 | Formatação e documentação| Pedro Sales |
 ***
 
 ## Sumário
 
-## 1. UC1 - Visualizar Propostas
+[1. Visualizar Propostas](#1-uc01--visualizar-propostas)
+
+>[1.1 TC01 - Visualizar propostas](#11-tc01---visualizar-propostas)
+
+
+## 1. UC01 - Visualizar Propostas
 
 ### 1.1 TC01 - Visualizar propostas
 
@@ -54,7 +61,7 @@ Histórico de Revisão
 |**Pós-condições**| Uma lista com todas as propostas da localização do cidadão é apresentada. |
 |**Dados Necessários**| As informações de cada proposta tais como: título da proposta, conteúdo da proposta, nome do usuário criador da proposta, localização, tags, fotos, comentários, outros usuários que seguem a proposta, usuários que apoiam a proposta e a data de criação da proposta. |
 
-## 2. UC2 - Visualizar Tags
+## 2. UC02 - Visualizar Tags
 
 ### 2.1 TC01 - Visualizar Tags
 
@@ -92,7 +99,7 @@ Histórico de Revisão
 |**Pós-condições**| Uma lista com todas as tags ordenadas por relevância é apresentada ao cidadão. |
 |**Dados Necessários**| As informações de cada tag tais como: nome da tag, número de vezes que a tag foi utilizada. |
 
-## 3. UC3 - Visualizar Usuários
+## 3. UC03 - Visualizar Usuários
 
 ### 3.1 TC01 - Visualizar Usuários
 
