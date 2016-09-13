@@ -56,14 +56,24 @@ Histórico de Revisão
 #5 Matriz de Rastreabilidade
 ##5.1 Matriz Necessidades x Características
 
-| C/N | N01 | N02 | N03 |
-|-----|-----|-----|-----|
+| C\N | N01 | N02 | N03 |
+|:---:|:---:|:---:|:---:|
 | C01 |  X  |     |     |
 | C02 |     |     |  X  |
 | C03 |  X  |     |     |
 | C04 |     |  X  |     |
 
 ##5.2 Matriz Características x Casos de Uso
+
+| UC\C | C01 | C02 | C03 | C04 |
+|:----:|:---:|:---:|:---:|:---:|
+| UC01 |  X  |     |     |     |
+| UC02 |  X  |     |     |     |
+| UC03 |  X  |     |     |     |
+| UC04 |     |     | X   |     |
+| UC05 |     |     | X   |     |
+| UC06 |     | X   |     |     |
+| UC07 |     |     |     | X   |
 
 ##5.3 Diagrama de rastreabilidade
 
