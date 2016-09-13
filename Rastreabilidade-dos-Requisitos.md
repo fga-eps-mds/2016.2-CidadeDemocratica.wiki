@@ -12,7 +12,10 @@ Histórico de Revisão
 2. Necessidades
 3. Characteristics
 4. Casos de Uso
-5. Matriz de Rastreabilidade
+5. Matriz de Rastreabilidade<br>
+5.1 Matriz Necessidades x Características<br>
+5.2 Matriz Características x Casos de Uso<br>
+5.3 Diagrama de rastreabilidade
 
 ***
 
@@ -51,5 +54,17 @@ Histórico de Revisão
 | UC07 | Gerar Relatório       |
 
 #5 Matriz de Rastreabilidade
+##5.1 Matriz Necessidades x Características
+
+| C/N | N01 | N02 | N03 |
+|-----|-----|-----|-----|
+| C01 |  X  |     |     |
+| C02 |     |     |  X  |
+| C03 |  X  |     |     |
+| C04 |     |  X  |     |
+
+##5.2 Matriz Características x Casos de Uso
+
+##5.3 Diagrama de rastreabilidade
 
 ![Matriz de rastreabilidade](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/Rastreabilidade%20de%20Requisitos-2.png)
