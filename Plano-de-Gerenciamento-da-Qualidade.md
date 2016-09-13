@@ -162,4 +162,6 @@ ABPMP, ASSOCIATION OF BUSINESS PROCESS MANAGEMENT PROFESSIONALS. **Guia de Geren
 
 ISO, INTERNATIONAL STANDART ORGANIZATION. ISO/IEC 25010: **SYSTEMS and software engineering - Systems and software Quality Requirements and Evaluation (SQuaRE) - System and software quality models**. 2011.
 
+FILHO, C. M. O.. **Kalibro: interpretação de métricas de código fonte**. São Paulo, 2013
+
 ***
