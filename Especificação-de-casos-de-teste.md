@@ -114,8 +114,6 @@ Histórico de Revisão
 |**Caso de Teste**|TC06 - Visualizar propostas do usuário |
 |---|---||
 |**Descrição**|O presente documento de caso de teste possui a função de assegurar que o sistema executará a função de mostrar as propostas de um usuário. |
-|**Pré-condições**|- O cidadão seleciona usuários no sistema<br>
-	             -O cidadão seleciona um dos usuários na lista<br> 
-                     -O cidadão seleciona o número de propostas no perfil do usuário |
+|**Pré-condições**|- O cidadão seleciona usuários no sistema<br>-O cidadão seleciona um dos usuários na lista<br>           -O cidadão seleciona o número de propostas no perfil do usuário |
 |**Pós-condições**| Uma lista com todas as propostas do usuário é apresentada ao cidadão. |
 |**Dados Necessários**| Os títulos das propostas do usuário. |
