@@ -9,9 +9,41 @@ Histórico de Revisão
 
 ## Sumário
 
-[1. Visualizar Propostas](#1-uc01--visualizar-propostas)
+[1. Visualizar Propostas](#1-uc01---visualizar-propostas)
 
 >[1.1 TC01 - Visualizar propostas](#11-tc01---visualizar-propostas)
+
+>[1.2 TC02 - Ordenar propostas por relevância](#12-tc02---ordenar-propostas-por-relevância)
+
+>[1.3 TC03 - Filtrar propostas de acordo com tag](#13-tc03---filtrar-propostas-de-acordo-com-tag)
+
+>[1.4 TC04 - Ordenar propostas de acordo com a localização especificada pelo cidadão](#14-tc04---ordenar-propostas-de-acordo-com-a-localização-especificada-pelo-cidadão)
+
+>[1.5 TC05 - Visualizar propostas com o localização do usuário](#15-tc05---visualizar-propostas-com-o-localização-do-usuário)
+
+[2. UC02 - Visualizar Tags](#2-uc02--vsualizar-tags)
+
+>[2.1 TC01 - Visualizar Tags](#21-tc01---visualizar-tags)
+
+>[2.2 TC02 - Visualizar Tags por localização](#22-tc02---visualizar-tags-por-localização)
+
+>[2.3 TC03 - Visualizar Tags por localização sugerida pelo cidadão(#23-tc03---visualizar-tags-por-localização-sugerida-pelo-cidadão)
+
+>[2.4 TC04 - Visualizar Tags por relevância](#24-tc04---visualizar-tags-por-relevância)
+
+[3. UC03 - Visualizar Usuários](#3-uc03---visualizar-usuários)
+
+>[3.1 TC01 - Visualizar Usuários](#31-tc01---visualizar-usuários)
+
+>[3.2 TC02 - Visualizar Usuários da região do cidadão](#32-tc02---visualizar-usuários-da-região-do-cidadão)
+
+>[3.3 TC03 - Visualizar Usuários por relevância](#33-tc03---visualizar-usuários-por-relevância)
+
+>[3.4 TC04 - Visualizar Usuários usuários por uma localização sugerida pelo cidadão](#34-tc04---visualizar-usuários- por-uma-localização-sugerida-pelo-cidadão) 
+
+>[3.5 TC05 - Visualizar perfil do Usuário](#35-tc05---visualizar-perfil-do-usuário)
+
+>[3.6 TC06 - Visualizar propostas do usuário](#36-tc06---visualizar-propostas-do-usuário)
 
 
 ## 1. UC01 - Visualizar Propostas
@@ -128,7 +160,7 @@ Histórico de Revisão
 |**Pós-condições**| Uma lista com todos os usuários ordenadas por relevância é apresentada ao cidadão. |
 |**Dados Necessários**|As informações de cada usuário tais como:  relevância da tag. |
 
-### 3.4 TC04 - Visualizar Usuários usuários por uma localização sugerida pelo cidadão 
+### 3.4 TC04 - Visualizar Usuários por uma localização sugerida pelo cidadão 
 
 |**Caso de Teste**|TC04 - Visualizar Usuários usuários por uma localização sugerida pelo cidadão |
 |---|---||
