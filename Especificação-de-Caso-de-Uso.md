@@ -2,6 +2,9 @@ Histórico de Revisão
 
 | Data       | Versão | Modificação | Autor         |
 |------------|--------|-------------|---------------|
+| 01/09/2016| 0.1|Iniciação das especificações de casos de uso | Guilherme Sant'Ana |
+| 02/09/2016| 0.2|Refinamento das especificações de casos de uso | Guilherme Sant'Ana |
+| 09/09/2016| 0.5|Padronização e documentação das especificações | Pedro Sales |
 
 ***
 
