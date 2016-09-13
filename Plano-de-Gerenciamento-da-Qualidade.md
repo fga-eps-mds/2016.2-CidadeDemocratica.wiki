@@ -62,16 +62,87 @@ O processo de medição da qualidade interna do projeto relacionada ao código s
 
 #5. Conjunto de métricas
 
-| Sigla | Métrica                                  | Descrição                                                                                                                                                                       |             Intervalos            |                Rótulo                | Melhorias Sugeridas                                                                                                                                             |
-|:-----:|------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------:|:------------------------------------:|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|  ACC  | Afferent Connections per Class           | É uma métrica de acoplamento, representa a  quantidade de classes usada pela classe medida.  Um valor alto revela que a classe possui muitas dependências.                      |   [0, 2[ [2, 7[ [7, 15[ [15, ∞[   | Excelente  Bom  Regular  Preocupante | A classe possui muitas dependências.  Tente seguir o princípio de responsabilidade única.  Talvez seja necessário reduzir quantidade de dependências da classe. |
-|  ACCM | Average Cyclomatic Complexity per Method | É uma métrica de complexidade, representa a  média da complexidade ciclomática dos métodos. Um valor alto revela que os métodos estão sobrecarregados                           |    [0, 3[ [3, 5[ [5, 7[ [7, ∞[    | Excelente  Bom  Regular  Preocupante |                                                                                                                                                                 |
-| AMLOC | Average Method Lines Of Code             | É uma métrica de tamanho, e mede o tamanho  dos métodos em termos de linhas de código. Um valor alto revela que os métodos estão muito extensos.                                |  [0, 8[ [8, 19[ [19, 37[ [37, ∞[  | Excelente  Bom  Regular  Preocupante |                                                                                                                                                                 |
-|  ANPM | Average Number of Parameters per Method  | É uma métrica fan-in, e mede o número de parâmetros por método.   Um valor alto revela que os métodos estão recebendo muitos parâmetros.                                        |    [0, 2[ [2, 3[ [3, 5[ [5, ∞[    | Excelente  Bom  Regular  Preocupante |                                                                                                                                                                 |
-|  DIT  | Depth of Inheritance Tree                | É uma métrica de herança, representa a profundidade na árvore de herança.  Um valor alto revela que a herança pode estar sendo usada em excesso                                 |    [0, 2[ [2, 4[ [4, 6[ [6, ∞[    | Excelente  Bom  Regular  Preocupante |                                                                                                                                                                 |
-|  NOM  | Number Of Methods                        | É uma métrica de tamanho, representa o número de  métodos de uma classe. Um valor alto revela que  a classe possui métodos em excesso que podem dificultar sua interpretação.   | [0, 10[ [10, 17[ [17, 27[ [27, ∞[ | Excelente  Bom  Regular  Preocupante |                                                                                                                                                                 |
-|  NPA  | Number of Public Attributes              | É uma métrica de encapsulamento, representa o  número de atributos públicos de uma classe/módulo. Um valor alto revela que o encapsulamento pode estar sendo ferido.            |    [0, 1[ [1, 2[ [2, 3[ [3, ∞[    | Excelente  Bom  Regular  Preocupante |                                                                                                                                                                 |
-|   SC  | Structural Complexity                    | É uma métrica de coesão e acoplamento, representa  a complexidade estrutural.Um valor alto revela que  tem muitas classes dependendo dela, portanto é mais difícil modificá- la | [0, 12[ [12, 28[ [28, 51[ [51, ∞[ | Excelente  Bom  Regular  Preocupante |                                                                                                                                                                 |
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg .tg-baqh{text-align:center;vertical-align:top}
+.tg .tg-yw4l{vertical-align:top}
+</style>
+<table class="tg">
+  <tr>
+    <th class="tg-baqh">Sigla</th>
+    <th class="tg-yw4l">Métrica</th>
+    <th class="tg-yw4l">Descrição</th>
+    <th class="tg-baqh">Intervalos</th>
+    <th class="tg-baqh">Rótulo</th>
+    <th class="tg-yw4l">Melhorias Sugeridas</th>
+  </tr>
+  <tr>
+    <td class="tg-baqh">ACC</td>
+    <td class="tg-yw4l">Afferent Connections per Class</td>
+    <td class="tg-yw4l">É uma métrica de acoplamento, representa a <br>quantidade de classes usada pela classe medida. <br>Um valor alto revela que a classe possui muitas dependências.</td>
+    <td class="tg-baqh">[0, 2[<br>[2, 7[<br>[7, 15[<br>[15, ∞[</td>
+    <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante</td>
+    <td class="tg-yw4l">A classe possui muitas dependências. <br>Tente seguir o princípio de responsabilidade única. <br>Talvez seja necessário reduzir quantidade de dependências da classe.</td>
+  </tr>
+  <tr>
+    <td class="tg-baqh">ACCM</td>
+    <td class="tg-yw4l">Average Cyclomatic Complexity per Method</td>
+    <td class="tg-yw4l">É uma métrica de complexidade, representa a <br>média da complexidade ciclomática dos métodos.<br>Um valor alto revela que os métodos estão sobrecarregados </td>
+    <td class="tg-baqh">[0, 3[<br>[3, 5[<br>[5, 7[<br>[7, ∞[</td>
+    <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante</td>
+    <td class="tg-yw4l"></td>
+  </tr>
+  <tr>
+    <td class="tg-baqh">AMLOC</td>
+    <td class="tg-yw4l">Average Method Lines Of Code</td>
+    <td class="tg-yw4l">É uma métrica de tamanho, e mede o tamanho <br>dos métodos em termos de linhas de código.<br>Um valor alto revela que os métodos estão muito extensos.</td>
+    <td class="tg-baqh">[0, 8[<br>[8, 19[<br>[19, 37[<br>[37, ∞[</td>
+    <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante</td>
+    <td class="tg-yw4l"></td>
+  </tr>
+  <tr>
+    <td class="tg-baqh">ANPM</td>
+    <td class="tg-yw4l">Average Number of Parameters per<br>Method</td>
+    <td class="tg-yw4l">É uma métrica fan-in, e mede o número de parâmetros por método. <br><br>Um valor alto revela que os métodos estão recebendo muitos parâmetros.</td>
+    <td class="tg-baqh">[0, 2[<br>[2, 3[<br>[3, 5[<br>[5, ∞[</td>
+    <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante</td>
+    <td class="tg-yw4l"></td>
+  </tr>
+  <tr>
+    <td class="tg-baqh">DIT</td>
+    <td class="tg-yw4l">Depth of Inheritance Tree</td>
+    <td class="tg-yw4l">É uma métrica de herança, representa a profundidade na<br>árvore de herança. <br>Um valor alto revela que a herança pode estar sendo usada em excesso</td>
+    <td class="tg-baqh">[0, 2[<br>[2, 4[<br>[4, 6[<br>[6, ∞[</td>
+    <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante</td>
+    <td class="tg-yw4l"></td>
+  </tr>
+  <tr>
+    <td class="tg-baqh">NOM</td>
+    <td class="tg-yw4l">Number Of Methods</td>
+    <td class="tg-yw4l">É uma métrica de tamanho, representa o número de <br>métodos de uma classe. Um valor alto revela que <br>a classe possui métodos em excesso que podem dificultar sua interpretação.</td>
+    <td class="tg-baqh">[0, 10[<br>[10, 17[<br>[17, 27[<br>[27, ∞[</td>
+    <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante</td>
+    <td class="tg-yw4l"></td>
+  </tr>
+  <tr>
+    <td class="tg-baqh">NPA</td>
+    <td class="tg-yw4l">Number of Public Attributes</td>
+    <td class="tg-yw4l">É uma métrica de encapsulamento, representa o <br>número de atributos públicos de uma classe/módulo.<br>Um valor alto revela que o encapsulamento pode estar sendo ferido.</td>
+    <td class="tg-baqh">[0, 1[<br>[1, 2[<br>[2, 3[<br>[3, ∞[</td>
+    <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante</td>
+    <td class="tg-yw4l"></td>
+  </tr>
+  <tr>
+    <td class="tg-baqh">SC</td>
+    <td class="tg-yw4l">Structural Complexity</td>
+    <td class="tg-yw4l">É uma métrica de coesão e acoplamento, representa <br>a complexidade estrutural.Um valor alto revela que <br>tem muitas classes dependendo dela, portanto é mais difícil modificá-<br>la</td>
+    <td class="tg-baqh">[0, 12[<br>[12, 28[<br>[28, 51[<br>[51, ∞[</td>
+    <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante</td>
+    <td class="tg-yw4l"></td>
+  </tr>
+</table>
 
 ***
 
