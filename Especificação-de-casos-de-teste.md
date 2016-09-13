@@ -27,7 +27,7 @@ Histórico de Revisão
 
 >[2.2 TC02 - Visualizar Tags por localização](#22-tc02---visualizar-tags-por-localização)
 
->[2.3 TC03 - Visualizar Tags por localização sugerida pelo cidadão(#23-tc03---visualizar-tags-por-localização-sugerida-pelo-cidadão)
+>[2.3 TC03 - Visualizar Tags por localização sugerida pelo cidadão](#23-tc03---visualizar-tags-por-localização-sugerida-pelo-cidadão)
 
 >[2.4 TC04 - Visualizar Tags por relevância](#24-tc04---visualizar-tags-por-relevância)
 
