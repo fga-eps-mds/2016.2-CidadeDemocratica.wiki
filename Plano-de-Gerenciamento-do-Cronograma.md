@@ -28,7 +28,7 @@ Este plano tem como objetivo esclarecer modelos e procedimentos adotados para o 
 
 #2. Modelo para desenvolvimento do Cronograma do Projeto
 
-Para desenvolvimento do Cronograma faz-se necessária a estimativa das durações das atividade. Para tal será utilizada a ferramenta PERT (Program Evaluation and Review Techinique), que se baseia na média ponderada de 3 possíveis durações, sendo uma otimista, uma mais provável e uma pessimista. 
+Para desenvolvimento do Cronograma faz-se necessária a estimativa das durações das atividade. Para tal será utilizada a ferramenta PERT (Program Evaluation and Review Techinique), que se baseia na média ponderada de 3 possíveis durações, sendo uma otimista, uma mais provável e uma pessimista. Sendo o cálculo do mesmo baseado na seguinte fórmula: (otimista + pessimista + 4 * provável) / 6
 O registro e controle do Cronograma serão realizados por meio da plataforma Gantter, onde é possível determinar duração, com início e fim, predecessores e realizar a atribuição das atividades
 
 #3. Nível de precisão necessário e unidades de medida que serão utilizadas
