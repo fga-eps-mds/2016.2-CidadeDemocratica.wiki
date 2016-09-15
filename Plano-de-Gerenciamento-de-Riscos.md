@@ -85,3 +85,9 @@ As prioridades serão classificadas através do seguinte modelo:
 
 ## 3.5. Ações estratégicas
 Para cada risco que foi listado inicialmente será identificada primeiramente a capacidade de existir uma ação estratégica, caso exista, será descrita qual a ação planejada pela equipe. 
+
+# 4 Monitoramento e controle de Riscos
+
+* Serão avaliados os acontecimentos de cada iteração e correlacionados com os riscos registrados.
+
+* Caso um risco aconteça, a viabilidade de aplicar a ação estratégica será estudada e analisados os impactos no ponto atual que estará o projeto.
