@@ -57,9 +57,9 @@ Todas as mudanças no escopo do projeto deverão ser submetidas a avaliação da
 
 Será realizada a cada entrega nos pontos de controles definidos, uma avaliação do escopo de acordo com a situação atual do projeto e as necessidades que foram levantadas pelos _stakeholders_, caso tenha ocorrido algum tipo de mudança mapeada, será realizado novamente o processo de definição e priorização do escopo.
 
-#6 Controle e Monitoramento do Escopo
+#6 Monitoramento do Escopo
 
-O controle e monitoramento do escopo será feito através das seguintes variáveis:
+O monitoramento do escopo que está definido será feito através das seguintes variáveis:
 
 * **SV (Schedule Variance)**: é uma medida de desempenho em termos de cronograma. Um valor maior que zero indica que a entrega de valor está sendo antecipada.
 
@@ -68,3 +68,14 @@ O controle e monitoramento do escopo será feito através das seguintes variáve
 
 Para análise deste índice é necessário observar o comportamento do seu valor, sendo que se **SPI > 1** o projeto está com o cronograma adiantado em relação ao previsto, se **SPI = 1** o projeto está com o cronograma em dia em relação ao previsto **SPI < 1** o projeto está com o cronograma atrasado em relação ao previsto.
 
+#7 Controle do Escopo
+
+Para controlar o andamento do escopo definido será observado a variação do índice de SPI.
+
+SPI > 1
+* Melhorar estimativa das atividades
+* Avaliar a possibilidade de aumento do escopo
+
+SPI < 1
+* Avaliar uma nova priorização de atividades
+* Avaliar a possibilidade de diminuição do escopo
