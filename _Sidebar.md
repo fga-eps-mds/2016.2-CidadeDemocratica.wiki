@@ -15,7 +15,7 @@
 * [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-gerenciamento-de-comunicação)
  * [Reuniões](https://github.com/fga-gpp-mds/2016.2-Time08/wiki/Reuniões)
 * [Plano de Gerenciamento dos Riscos](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Gerenciamento-de-Riscos)
-  * [Controle e monitoramento de riscos](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Controle-e-monitoramento-de-riscos)
+  * [Registro de riscos](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Controle-e-monitoramento-de-riscos)
 * [Plano de Gerenciamento de Recursos Humanos](Plano de Gerenciamento de Recursos Humanos)
  * [Plano de Treinamento](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Treinamentos)
 * [Plano de Gerenciamento de Configuração e Mudanças](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-e-Mudan%C3%A7as)
@@ -23,7 +23,7 @@
  * [[Análises Estáticas do Código]]
  * [[Cobertura de Testes Unitários]]
 * [[Plano de Gerenciamento dos Custos]]
- * [Controle e monitoramento dos Custos](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Controle-e-monitoramento-dos-custos)
+ * [Registro de Custos](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Controle-e-monitoramento-dos-custos)
 
 ##Artefatos de Desenvolvimento
 
