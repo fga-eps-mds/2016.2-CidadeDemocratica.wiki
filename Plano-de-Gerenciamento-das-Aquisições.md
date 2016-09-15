@@ -20,6 +20,9 @@ Histórico de Revisão
 
 >[2.1.4 Encerrar as Aquisições] (#214-encerrar-as-aquisições)
 
+[3 Monitoramento e controle de Aquisições](#3-Monitoramento e controle de Aquisições)
+
+
 # 1.Introdução
 
 De acordo com o guia PMBOK, o gerenciamento de aquisições inclui atividades de processos para aquisição de produtos e serviços necessários para o sucesso do projeto em questão, de forma que estes atendam adequadamente as necessidades do projeto, aumentando a eficiência em aquisições e fazendo um melhor uso dos recursos internos e externos. Tais planos visam ainda acelerar o cronograma e reduzir os riscos relacionados.
@@ -45,3 +48,11 @@ Tomando por base a documentação levantada na fase de de planejamento, referent
 ### 2.1.4 Encerrar as Aquisições:
 
 Finalmente, após o planejamento, realização e administração das aquisições, é feito o encerramento do plano de aquisições, de forma a garantir a eficácia do mesmo. 
+
+#3 Monitoramento e controle de Aquisições
+
+* Todas as aquisições serão administradas através de uma planilha para ter um monitoramento geral de recursos do projeto.
+
+* Serão avaliadas as necessidades do projeto relacionadas a uma possível nova aquisição.
+
+* Para uma nova aquisição será avaliada se o custo da mesma estoura o orçamento e como isso pode afetar o projeto.
