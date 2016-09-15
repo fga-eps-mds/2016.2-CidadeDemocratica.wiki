@@ -18,7 +18,7 @@ Histórico de Revisão
 
 [4 Procedimentos organizacionais relacionados] (#4-nível-de-precisão-necessário-e-unidades-de-medida-que-serão-utilizadas)
 
-[5 Processos para definição e manutenção do cronograma] (#5-processos-para-definição-e-manutenção-do-cronograma)
+[5 Monitoramento e controle do cronograma] (#5-monitoramento-e-controle-do-cronograma)
 
 ***
 
