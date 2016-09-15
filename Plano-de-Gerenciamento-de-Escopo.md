@@ -21,6 +21,8 @@ Histórico de Revisão
 
 [5 Avaliação do Escopo e Solicitação de Mudanças](#5-avaliação-do-escopo-e-solicitação-de-mudanças)
 
+[6 Controle e Monitoramento do Escopo](#6-controle-e-monitoramento-do-escopo)
+
 ***
 
 #1. Processo de Gerenciamento do Escopo
@@ -54,3 +56,15 @@ Caso uma entrega não seja validada, uma reunião emergencial será programada e
 Todas as mudanças no escopo do projeto deverão ser submetidas a avaliação da equipe de gerentes de projeto e também serão levantados, junto ao _coach_, sugestões para o envolvido como representante externo do projeto.
 
 Será realizada a cada entrega nos pontos de controles definidos, uma avaliação do escopo de acordo com a situação atual do projeto e as necessidades que foram levantadas pelos _stakeholders_, caso tenha ocorrido algum tipo de mudança mapeada, será realizado novamente o processo de definição e priorização do escopo.
+
+#6 Controle e Monitoramento do Escopo
+
+O controle e monitoramento do escopo será feito através das seguintes variáveis:
+
+* **SV (Schedule Variance)**: é uma medida de desempenho em termos de cronograma. Um valor maior que zero indica que a entrega de valor está sendo antecipada.
+
+* **SPI (Schedule Performance Index)**: é o índice responsável pela eficiência ao atender o cronograma do projeto. É dado pela fórmula:
+**SPI = BCWP / BCWS**.
+
+Para análise deste índice é necessário observar o comportamento do seu valor, sendo que se **SPI > 1** o projeto está com o cronograma adiantado em relação ao previsto, se **SPI = 1** o projeto está com o cronograma em dia em relação ao previsto **SPI < 1** o projeto está com o cronograma atrasado em relação ao previsto.
+
