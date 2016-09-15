@@ -111,13 +111,6 @@ Controlar os Custos tem como objetivo monitorar o status do projeto para atualiz
 
 * **CV (Cost Variance)**: é uma medida de desempenho em termos de custo. Um valor maior que zero indica que o projeto tem um bom desempenho
 
-* **SV (Schedule Variance)**: é uma medida de desempenho em termos de cronograma. Um valor maior que zero indica que a entrega de valor está sendo antecipada.
-
-* **SPI (Schedule Performance Index)**: é o índice responsável pela eficiência ao atender o cronograma do projeto. É dado pela fórmula:
-**SPI = BCWP / BCWS**.
-
-Para análise deste índice é necessário observar o comportamento do seu valor, sendo que se **SPI > 1** o projeto está com o cronograma adiantado em relação ao previsto, se **SPI = 1** o projeto está com o cronograma em dia em relação ao previsto **SPI < 1** o projeto está com o cronograma atrasado em relação ao previsto.
-
 * **CPI  (Cost Performance Index)**: é o índice responsável pelo desempenho dos custos do projeto. É dado pela formula:  **CPI = BCWP / ACWP**.
 
 Para análise deste índice é necessário observar o comportamento do seu valor, sendo que se **CPI > 1** foi gasto um valor menor do que o planejado, se **CPI = 1** foi gasto o mesmo que o planejado e se **CPI < 1** foi gasto mais do que o planejado.
