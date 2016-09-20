@@ -73,9 +73,9 @@ Todos os grupo de processos de planejamento serão planejados, monitorados e con
 Os planos de gerenciamento utilizados nesse projeto são:
 
 * [[Plano de Gerenciamento do Cronograma]]
-* [[Plano de Gerenciamento do Escopo]]
+* [[Plano de Gerenciamento de Escopo]]
 * [[Plano de Gerenciamento de Comunicação]]
-* [[Plano de Gerenciamento dos Riscos]]
+* [[Plano de Gerenciamento de Riscos]]
 * [[Plano de Gerenciamento de Recursos Humanos]]
 * [[Plano de Gerenciamento de Configuração e Mudanças]]
 * [[Plano de Gerenciamento da Qualidade]]
