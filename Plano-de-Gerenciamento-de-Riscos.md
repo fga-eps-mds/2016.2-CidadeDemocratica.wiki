@@ -4,6 +4,7 @@ Histórico de Revisão
 |------------|--------|-------------|---------------|
 | 08/09/2016 | 0.1    | Criação     | Matheus Godinho |
 | 08/09/2016 | 0.2    | Navegabilidade     | Pedro Sales |
+| 16/09/2016 | 0.3    | Controle e Monitoramento| Pedro Sales|
 
 # Sumário
 
