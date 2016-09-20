@@ -88,6 +88,8 @@ Para cada risco que foi listado inicialmente será identificada primeiramente a 
 
 # 4 Monitoramento e controle de Riscos
 
-* Serão avaliados os acontecimentos de cada iteração e correlacionados com os riscos registrados.
+* Serão observados e levantados durante todas as iterações os principais fatores de risco bem como os acontecimentos que podem levar a estes, de forma a prever o mais rapidamente possível seu acontecimento.
 
 * Caso um risco aconteça, a viabilidade de aplicar a ação estratégica será estudada e analisados os impactos no ponto atual que estará o projeto.
+
+* Feito isto, será registrado o risco identificado e a medida tomada para a reversão deste, de forma a manter um registro de medidas e atuações para futuras consultas. 
