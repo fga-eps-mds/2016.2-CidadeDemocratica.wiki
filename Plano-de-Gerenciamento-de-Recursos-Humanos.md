@@ -8,6 +8,7 @@ Histórico de Revisão
 | 31/08/2016 | 0.4    | Incorporação e adaptação ao Plano de Gerenciamento de Recursos Humanos | Pedro Sales |
 | 31/08/2016 | 0.5    | Elaboração de Funções e Competências e Plano de Gerenciamento de Pessoal | Pedro Sales |
 | 08/09/2016 | 0.6    | Navegabilidade | Pedro Sales |
+| 16/09/2016 | 0.7    | Monitoramento e Controle | Pedro Sales
 
 
 ***
