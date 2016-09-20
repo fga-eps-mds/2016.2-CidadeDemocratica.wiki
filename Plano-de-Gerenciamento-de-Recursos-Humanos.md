@@ -40,6 +40,7 @@ Histórico de Revisão
 
 >[4.4 Necessidades de Treinamento](#44-necessidades-de-treinamento)
 
+[5 Monitoramento e Controle](#5-monitoramento-e-controle)
 
 #1. Introdução
 
@@ -225,4 +226,9 @@ A fim de otimização de desempenho da equipe, em conformidade com os processos 
 * Treinamento de controle de custos
 * Treinamento de gerência de escopo
 
-É possível encontrar o detalhamento dos treinamentos citado no [Plano de Treinamentos](Plano de Treinamentos).
+É possível encontrar o detalhamento dos treinamentos citados no [Plano de Treinamentos](Plano de Treinamentos).
+
+# 5. Monitoramento e Controle
+
+Tendo em vista o bom rendimento da equipe e, tendo a necessidade de rodízio de funções durante o processo de desenvolvimento do projeto, durante cada iteração será analisado o desempenho e coletado o relato de experiência de cada integrante, visando refinar o processo de decisão e alocação de recursos humanos nas atividades propostas. 
+Será levado em conta para a realocação de funções as dificuldades e facilidades identificadas previamente no exercício da atividade em questão, bem como os desafios previstos para as seguintes etapas, de forma a instigar a motivação e consequentemente a produtividade da equipe. 
