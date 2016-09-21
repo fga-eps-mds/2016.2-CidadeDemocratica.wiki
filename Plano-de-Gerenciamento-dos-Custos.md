@@ -30,7 +30,7 @@ Histórico de Revisão
 
 >>[3.1.2 Equipamentos e Serviços](#312-equipamentos-e-serviços)
 
->[3.2 Determinar o orçamento](#3-2-determinar-o-orçamento)
+>[3.2 Determinar o orçamento](#32-determinar-o-orçamento)
 
 >[3.3 Monitorar os custos](#33-monitorar-os-custos)
 
