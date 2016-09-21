@@ -36,7 +36,7 @@ Este documento tem como intuito mostrar como foi o andamento do projeto em rela�
 
 | Falha                       | Melhoria |
 |-----------------------------|----------|
-| Horários livres             |          |
-| Comunicação                 |          |
-| Gráfico de commits instável |          |
-| Desistência de integrante   |          |
+| Horários livres             | Melhorar os horários de reuniões para que possa abranger a maior quantidade de integrantes, e todos os integrantes estarem alinhados com o que foi discutido e realizado na semana         |
+| Comunicação                 | Acordar que as respostas precisam ser mais rápidas, ainda mais na passagem da primeira release para a segunda, a comunicação ficará mais ágil através da utilização do slack.         |
+| Gráfico de commits instável | Produzir com maior freqüência, será de muita importância para podermos apresentar um produto de valor gerado a cada sprint daqui em diante.         |
+| Desistência de integrante   | Replanejar o escopo para podermos entregar tudo que prometido para o cliente, a partir de agora.        |
