@@ -110,12 +110,45 @@ test:
   override:
     #run unit tests
     - ./gradlew test
-    # run tests  against the emulator.
-    - ./gradlew cAT
+    #run code coverage
+    - ./gradlew jacocoTestReport
+    # run instrumentation tests against the emulator.
+    - ./gradlew connectedCheck
     # copy the build outputs to artifacts
-    - cp -r ./app/build/outputs $CIRCLE_ARTIFACTS
+    - cp -r ./app/build/outputs $CIRCLE_ARTIFACTS/
     # copy the test results to the test results directory.
-    - cp -r ./app/build/outputs/androidTest-results/* $CIRCLE_TEST_REPORTS
+    - cp -r ./app/build/reports/* $CIRCLE_TEST_REPORTS/
+
+    # install dc++ to run specific bash scripts.
+    - sudo apt-get install dc
+
+    # grant permission to this file.
+    - chmod +x ./CheckCoverageGoal.sh
+
+    # run code coverage goal and break build if not attended.
+    - ./CheckCoverageGoal.sh
+
+  post:
+    # send coverage report to codecov.
+    - bash <(curl -s https://codecov.io/bash)
+
+
+deployment:
+    # if have a updated branch called production deploy the app to google play store.
+  production:
+    branch: production
+    commands:
+      - ./gradlew assembleRelease
+      - ./gradlew publishFreeRelease
+        -Dorg.gradle.project.track=production
+
+    # if have a updated branch called beta deploy the app to google play alpha testers.
+  beta:
+    branch: beta
+    commands:
+      - ./gradlew assembleRelease
+      - ./gradlew publishFreeRelease
+        -Dorg.gradle.project.track=alpha
 ```
 
-Basicamente, o CircleCI gera a build do produto, rodando os testes unitários e comunicando a ferramenta de cobertura de teste a cobertura atual do software.
+Basicamente, o CircleCI gera a build do produto, rodando os testes unitários e comunicando a ferramenta de cobertura de teste a cobertura atual do software. No caso das branchs production e beta ele também envia para deploy.
