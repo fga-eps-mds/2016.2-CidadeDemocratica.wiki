@@ -44,6 +44,3 @@ Casa do Thiago
 - A reunião foi conduzidas por slides.
 - GPP apresentou pra MDS todo o básico e um pouco de intermediário sobre Android.
 - GPP melhorou o controle das horas 
-
-#Registro do dia da reunião
-![](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/RegistroReuniao3.jpg)
