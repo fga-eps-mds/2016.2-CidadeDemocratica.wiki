@@ -7,6 +7,7 @@
 ### [Reunião 5 - 08/09/2016](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Reunião-5)
 ### [Reunião 6 - 15/09/2016](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Reunião-6)
 ### [Reunião 7 - 20/09/2016](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Reunião-7)
+### [Reunião 8 - 21/09/2016](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Reunião-8)
 
 
 
