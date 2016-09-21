@@ -3,7 +3,7 @@ Histórico de Revisão
 | Data       | Versão | Modificação | Autor         |
 |------------|--------|-------------|---------------|
 | 11/09/2016 | 0.1    | Protótipos de baixa e média fidelidade     | Marco William   |
-| 15/09/2016 | 0.1    | Adicionando protótipo de alta fidelidade    | Marco William   |
+| 15/09/2016 | 0.2    | Adicionando protótipo de alta fidelidade    | Marco William   |
 
 ***
 
