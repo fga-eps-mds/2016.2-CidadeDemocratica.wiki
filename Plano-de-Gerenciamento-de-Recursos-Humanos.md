@@ -45,7 +45,7 @@ Histórico de Revisão
 
 #1. Introdução
 
-Este plano tem como objetivo definir e documentar as funções e papéis dos integrantes da equipe, tomando por referência os papéis definidos pelo RUP. Estes foram definidos através de um estudo de personalidade com a junção de um questionário retirado do site [16personalities](https://www.16personalities.com/br/teste-de-personalidade), evidenciado em [planilha](https://docs.google.com/spreadsheets/d/10FJ8V9xbZRyb0NkpkjBibKLyhvoW9VUbVBgAS2tG52o/edit?usp=sharing) com os dados resultantes dos testes, e do próprio conhecimento de perfil dos integrantes entre si.
+Este plano tem como objetivo definir e documentar as funções e papéis dos integrantes da equipe, tomando por referência os papéis definidos pelo RUP. Estes foram definidos através de um estudo de personalidade com a junção de um questionário retirado do site [16personalities](https://www.16personalities.com/br/teste-de-personalidade), evidenciado em [planilha](https://docs.google.com/spreadsheets/d/10FJ8V9xbZRyb0NkpkjBibKLyhvoW9VUbVBgAS2tG52o/edit?usp=sharing) com os dados resultantes dos testes, e do próprio conhecimento de perfil dos integrantes entre si. Enfatizando que os integrantes são responsáveis pelos artefatos gerados por cada papel, porém irão atuar em diversos papéis.
 
 #2. Funções e Competências
 
