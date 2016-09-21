@@ -98,6 +98,8 @@ Histórico de revisões
 
 >[2.4 Requester](#24-requester)
 
+>[2.5 Requester](#25-requester)
+
 [3 Metas e restrições de arquitetura](#3-metas-e-restrições-de-arquitetura)
 
 [4 Visão de Casos de Uso](#4-visão-de-casos-de-uso)
@@ -163,7 +165,13 @@ A _controller_ é a ponte entre a _view_ e a _model_. Essa camada é responsáve
 
 A _requester_ é a camada responsável por obter os dados da fonte, não importando a sua origem (Bando de Dados, API, etc.).
 
-![arquitetura](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/arquitetura.png)
+##2.5
+
+A persistence é a camada responsável por receber e manter os dados fornecidos pela requester.
+
+
+![arquitetura](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/arquiteturav2.png)
+
 
 #3 Metas e restrições de arquitetura
 
@@ -224,7 +232,7 @@ Este Caso de Uso é definido como a funcionalidade na qual o usuario seleciona u
 ##5.1 Diagrama de pacotes
 ![visa logica](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/visao_logica.png)
 
-O modelo MVC utilizado no projeto é evidente dentro do pacote com.mdsgpp.cidadedemocratica, onde se encontram os pacotes de model, view, controller e requester.
+O modelo MVC utilizado no projeto é evidente dentro do pacote com.mdsgpp.cidadedemocratica, onde se encontram os pacotes de model, view, controller, requester e persistence.
 
 O pacote model conterá as classes que possuem os modelos das entidades que serão representadas na aplicação. 
 
@@ -233,6 +241,8 @@ O pacote view conterá as classes fragment, que são a representação em códig
 No pacote controller, encontram-se as classes Activity, que definem as regras de negócio do aplicativo, fazem a ligação dos dados com a tela e tratam os inputs do usuário. 
 
 No pacote requester estão as classes responsáveis pela sincronização dos dados que serão utilizados na aplicação, seja a sua origem uma API, um banco de dados, ou qualquer outro tipo de fonte de dados.
+
+No pacote persistence estão as classes que persistem os dados que serão usados, podendo ser tanto na memória quanto em arquivo, conforme for necessário. As classes requester serão responsáveis pelo fornecimento dos dados ao persistence.
 
 No pacote res encontram-se os elementos de visualização, textos de interface e outros recursos utilizados pela aplicação.
 
@@ -244,7 +254,7 @@ No pacote androidTest encontram-se os teste automatizados de interação de usu�
 
 Versão 01 do diagrama de classes:
 
-![v01 Diagrama de Classe](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/diagrama_de_classe_v01.png)
+![v01 Diagrama de Classe](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/diagrama_de_classe_v02.png)
 
 #6 Visão de Sistema
 
