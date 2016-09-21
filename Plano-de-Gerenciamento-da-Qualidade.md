@@ -152,11 +152,13 @@ O monitoramento das métricas será realizado utilizando-se das ferramentas cita
 |---------------|---------------|-------------|
 | Assignment Branch Condition    | Todas as classes a partir do rótulo REGULAR |  Nativamente o android já traz algumas estruturas complexas dificultando aceitação restrita apensa a classes com o rótulo acima do Regular em contra partida não é recomendável o crescimento de muitas estruturas complexas em cima de uma arquitetura já complexa. | 
 | Cyclomatic Complexity  |  Todas as classes a partir do rótulo BOM           |   O software é um software livre e está sendo desenvolvido a partir de um software livre, a garantia de uma baixa complexidade ciclomática ajuda na manutenção e evolução do software com funções fáceis de entender e com poucas condições.    | 
-| Arity  |  Todas as classes a partir do rótulo BOM           |   O software é um software livre e está sendo desenvolvido a partir de um software livre, a garantia de uma baixa complexidade ciclomática ajuda na manutenção e evolução do software com funções fáceis de entender e com poucas condições.    |  
-
+| Arity  |  Todas as classes a partir do rótulo BOM           |   Ainda visando a manutenabilidade do software um função que possui muitos atributos em seu construtor dificulta a leitura do código, dificultando assim a manutenção e evolução do mesmo.   |  
+| Maximum block nesting  |  Todas as classes a partir do rótulo BOM  |  A criação de métodos com muitos blocos aninhados dificultam a criação de testes a também a manutenção.  |  
+| Code duplication  |  Todas as classes a partir do rótulo EXCELENTE  |  A duplicação de código significa que há possibilidade de criação de módulos generalizados para serem reutilizados, aumentando a produtividade do time e facilitando os testes. |  
+| Total Complexity  |  Todas as classes a partir do rótulo REGULAR  | Esse indicador é baseado no Assignment Branch Condition mas no projeto como um todo, assim se todas as classes estiverem com o rótulo regular é um risco para facilmente abaixar aumentar a complexidade do projeto, sendo necessário abaixar a complexidade de algumas classes |   
+| Number of functions  |  Todas as classes a partir do rótulo BOM  | Classes devem contar um nível moderado de métodos, um alto nível de métodos pode significar que a classe está pouco coesa sendo necessária uma refatoração estrutural. |   
+ 
 ***
-
-
 
 #6. Data da medição
 
