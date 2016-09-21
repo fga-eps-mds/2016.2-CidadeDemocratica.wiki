@@ -36,3 +36,7 @@
 * [Especificação de Casos de Teste](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Especificação-de-casos-de-teste)
 * [Relatório de Teste](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Relatório-de-teste)
 * [[API Cidade Democrática]]
+
+##Encerramento
+
+* [[Postmortem]]
