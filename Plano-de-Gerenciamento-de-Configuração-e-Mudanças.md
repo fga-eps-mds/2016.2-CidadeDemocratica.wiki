@@ -5,6 +5,7 @@ Histórico de Revisão
 | 01/08/2016 | 0.1    | Criação     |Marco William  |
 | 01/09/2016 | 0.2    | Git |Marco William   |
 | 08/09/2016 | 0.3    | Navegabilidade |Pedro Sales   |
+| 21/09/2016 | 0.4    | Integração contínua | Thiago Bernardes   |
 
 ***
 
@@ -181,4 +182,6 @@ play {
 }
 ```
 
-Basicamente, o CircleCI gera a build do produto, rodando os testes unitários e comunicando a ferramenta de cobertura de teste a cobertura atual do software. No caso das branchs production e beta ele também envia para deploy.
+Basicamente, o CircleCI gera a build do produto, rodando os testes unitários e de aceitação, checa se atingiu o limite aceitável de cobertura de testes, comunica a ferramenta de cobertura de teste enviando a cobertura atual do software. 
+
+No caso das branchs production e beta ao criar uma branch com o nome production ou com nome beta ele também envia para deploy no respectivo contexto.
