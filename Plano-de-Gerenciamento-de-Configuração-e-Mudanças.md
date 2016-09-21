@@ -26,10 +26,6 @@ Histórico de Revisão
 
 >[3.1 CircleCI](#41-circleci)
 
-[4 Configuração do ambiente de desenvolvimento](#3-configuração-do-ambiente-de-desenvolvimento) 
-
->[4.1 Chef](#41-chef)
-
 ***
 
 #1 Introdução
@@ -123,10 +119,3 @@ test:
 ```
 
 Basicamente, o CircleCI gera a build do produto, rodando os testes unitários e comunicando a ferramenta de cobertura de teste a cobertura atual do software.
-
-#4 Configuração do ambiente de desenvolvimento
-##4.1 Chef
-
-A ferramenta Chef será utilizado para automatizar a configuração do ambiente de desenvolvimento. Seu código pode ser encontrado no [github](https://github.com/GPP-MDS-2016/chef).
-
-**Explicação de cada passo realizado pelo Chef**
