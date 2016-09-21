@@ -26,6 +26,8 @@ Histórico de Revisão
 
 >[3.5 Ações estratégicas] (#35-ações-estratégicas)
 
+[4 Monitoramento e controle de Riscos](#4-monitoramento-e-controle-de-riscos)
+
 # 1. Introdução
 Este documento tem como objetivo principal determinar as diretrizes de ações do plano de gerenciamento dos riscos do projeto, buscando rastrear e entender os impactos que os riscos, tanto positivos quanto negativos, podem influenciar no projeto.
 
