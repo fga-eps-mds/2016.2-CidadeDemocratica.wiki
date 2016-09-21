@@ -9,17 +9,17 @@ Histórico de Revisão
 
 #Sumário
 
-1. Baixa Fidelidade[# 
-2. Média Fidelidade
-3. Alta Fidelidade
+[1 Baixa Fidelidade](#1-Baixa-Fidelidade)
+[2 Média Fidelidade](#2-Média-Fidelidade)
+[3 Alta Fidelidade](#3-Alta-Fidelidade)
 
 ***
 
-# Baixa Fidelidade
+#1. Baixa Fidelidade
 
 ![](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/prototipo_baixa_fidelidade.png)
 
-# Média Fidelidade
+#2. Média Fidelidade
 
 <img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/prototipo_media_0_telainicial.png" width="300px">
 <img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/prototipo_media_1_propostas.png" width="300px">
@@ -34,7 +34,7 @@ Histórico de Revisão
 
 O protótipo foi desenvolvido usando a ferramenta Prott e está disponível neste [link](https://prottapp.com/p/6b79ea#/s/57d1645c86e4650db99c4e5d).
 
-# Alta Fidelidade
+#3. Alta Fidelidade
 
 <img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/alta_fidelidade_1.png" width="300px">
 <img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/alta_fidelidade_2.png" width="300px">
@@ -45,4 +45,3 @@ O protótipo foi desenvolvido usando a ferramenta Prott e está disponível nest
 <img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/alta_fidelidade_7.png" width="300px">
 <img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/alta_fidelidade_8.png" width="300px">
 <img src="https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/alta_fidelidade_9.png" width="300px">
-
