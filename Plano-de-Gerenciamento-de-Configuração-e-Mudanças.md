@@ -150,5 +150,35 @@ deployment:
       - ./gradlew publishFreeRelease
         -Dorg.gradle.project.track=alpha
 ```
+###3.1.1 Script para checar se atingiu cobertura 
+
+```shell
+#!/bin/bash
+
+coverageExpected="30.0"
+
+coverageResult=$(grep -oE '[0-9.]+%' ./app/build/reports/jacoco/jacocoTestFreeDebugUnitTestReport/html/index.html | head -n1)
+coverageResult="${coverageResult//%}"
+
+echo "Coverage expected $coverageExpected. Coverage Result $coverageResult "
+
+# If the coverage requirements was satisfied
+if ! echo "$coverageResult $coverageExpected -p" | dc | grep > /dev/null ^-; then
+    echo "Coverage goal was satisfied"
+		exit 0
+	else
+    echo "Error: Coverage goal was not satisfied"
+		exit 1
+fi
+
+```
+###3.1.2 Task gradle para subir para google play beta ou production
+```groovy
+play {
+    track = "${track}"
+    serviceAccountEmail = 'cidadedemocraticaandroid@api-5152221638731831188-576059.iam.gserviceaccount.com'
+    pk12File = file('cidadedeploy.p12')
+}
+```
 
 Basicamente, o CircleCI gera a build do produto, rodando os testes unitários e comunicando a ferramenta de cobertura de teste a cobertura atual do software. No caso das branchs production e beta ele também envia para deploy.
