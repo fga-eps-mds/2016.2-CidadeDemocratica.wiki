@@ -20,7 +20,7 @@ Histórico de Revisão
 
 >[1.4. Critérios de Avaliação](#14-critérios-de-avaliação)
 
->[2 Iteração 2](#2-iteração-2)
+[2 Iteração 2](#2-iteração-2)
 
 >[2.1 Introdução](#21-introdução)
 
@@ -30,7 +30,7 @@ Histórico de Revisão
 
 >[2.4 Critérios de Avaliação](#24-critérios-de-avaliação)
 
->[3 Iteração 3](#3-iteração-3)
+[3 Iteração 3](#3-iteração-3)
 
 >[3.1 Introdução](#31-introdução)
 
