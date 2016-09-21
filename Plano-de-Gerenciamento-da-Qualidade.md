@@ -18,9 +18,7 @@ Histórico de Revisão
 
 [5. Conjunto de métricas](#5-conjunto-de-métricas)
 
-[6. Data da medição](#6-data-da-medição)
-
-[7. Referências](#7-referências)
+[6. Referências](#6-referências)
 
 ***
 
@@ -160,15 +158,8 @@ O monitoramento das métricas será realizado utilizando-se das ferramentas cita
  
 ***
 
-#6. Data da medição
 
-| Fase       | Iteração   | Data       |
-|------------|------------|------------|
-| Elaboração | Iteração 3 | 20/09/2016 |
-
-***
-
-#7. Referências
+#6. Referências
 
 MOREIRA, G. S. P. **EARLY-FIX: Um Framework para Predição de Manutenção Corretiva de Software utilizando Métricas de Produto**. Tese de Mestrado – Instituto Tecnológico de Aeronáutica. São José dos Campos, 2011.
 
