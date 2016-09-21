@@ -122,6 +122,7 @@
 | *Evidences* |![](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/Teste_14_15.png)|
 | *Results* |*O teste não passou:* o número de propostas não se encontrava no perfil do usuário. No entanto, as propostas deste estavam presentes no seu perfil. |
 
+#Quadro Geral
 
 | UC    | TC     | Passou       |
 |:-----:|:------:|:------------:|
