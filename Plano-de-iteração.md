@@ -134,7 +134,7 @@ A terceira iteração acontecerá de 04/09 até 22/09. Com o principal intuito d
 * [Plano de gerenciamento da qualidade]()
 
 #3.3 Casos de Uso
-Durante a terceira iteração o caso de uso UC01 Visualizar Propostas será desenvolvido.
+Durante a terceira iteração os casos de uso *UC01-Visualizar Propostas*, *UC02-Visualizar Tags*, e *UC03-Visualizar usuários* serão desenvolvidos.
 
 #3.4 Critérios de Avaliação
 
