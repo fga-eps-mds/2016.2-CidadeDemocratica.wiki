@@ -1,8 +1,4 @@
-#Custo de mão de obra
-#Custo de aquisições
-#Registro de horas trabalhadas
-#Valor agregado
-#Gráfico 
+
 
 ***
 
