@@ -3,6 +3,7 @@ Histórico de Revisão
 | Data       | Versão | Modificação | Autor         |
 |------------|--------|-------------|---------------|
 | 28/08/2016 | 0.1    | Criação     | Luís Resende  |
+| 21/09/2016 | 0.2    | Atualização     | Thiago Bernardes  |
 
 ***
 
