@@ -101,14 +101,6 @@ O processo de medição da qualidade interna do projeto relacionada ao código s
     <td class="tg-yw4l">Os métodos estão muito “pesados”.Tente quebrá-los em métodos menores e menoscomplexos. Evite longos “switches”, ou vários laços aninhados no mesmo método.</td>
   </tr>
   <tr>
-    <td class="tg-baqh">LC</td>
-    <td class="tg-yw4l">Lines of code</td>
-    <td class="tg-yw4l">É uma métrica de tamanho, e mede o tamanho dos métodos em termos de linhas de código.Um valor alto revela que os métodos estão muito extensos.</td>
-    <td class="tg-baqh">[0, 10[<br>[10, 20[<br>[20, 40[<br>[40, 80[<br>[80, ∞[</td>
-    <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante<br>Crítico</td>
-    <td class="tg-yw4l">Os métodos estão muito longos. Tente quebrá-los em métodos menores, cada um no seu nível deabstração. Forte candidato a novo método é ocódigo em maior aninhamento.</td>
-  </tr>
-  <tr>
     <td class="tg-baqh">ATY</td>
     <td class="tg-yw4l">Arity</td>
     <td class="tg-yw4l">É uma métrica de parâmetros de entrada, e mede o número de parâmetros por método. Um valor alto revela que os métodos estão recebendo muitos parâmetros.</td>
@@ -151,6 +143,20 @@ O processo de medição da qualidade interna do projeto relacionada ao código s
 </table>
 
 ***
+
+#5. Monitoramento e Controle
+
+O monitoramento das métricas será realizado utilizando-se das ferramentas citadas na sessão 1, que facilitam o processo de medição calculando os indicadores e gerando relatórios da evolução da qualidade do código. Foram definidos os seguintes padrões de qualidades com faixas de intervalo que ditarão se o código está ou não com qualidade. Esse padrão será utilizada no controle da qualidade, tornando uma regra a aceitação apenas de pull requests que estão de acordo com o padrão abaixo:
+
+| Métrica       | Padrão aceito |  Justificativa |
+|---------------|---------------|-------------|
+| Assignment Branch Condition    | Todas as classes a partir do rótulo REGULAR |  Nativamente o android já traz algumas estruturas complexas dificultando aceitação restrita apensa a classes com o rótulo acima do Regular em contra partida não é recomendável o crescimento de muitas estruturas complexas em cima de uma arquitetura já complexa. | 
+| Cyclomatic Complexity  |  Todas as classes a partir do rótulo BOM           |   O software é um software livre e está sendo desenvolvido a partir de um software livre, a garantia de uma baixa complexidade ciclomática ajuda na manutenção e evolução do software com funções fáceis de entender e com poucas condições.    | 
+| Arity  |  Todas as classes a partir do rótulo BOM           |   O software é um software livre e está sendo desenvolvido a partir de um software livre, a garantia de uma baixa complexidade ciclomática ajuda na manutenção e evolução do software com funções fáceis de entender e com poucas condições.    |  
+
+***
+
+
 
 #6. Data da medição
 
