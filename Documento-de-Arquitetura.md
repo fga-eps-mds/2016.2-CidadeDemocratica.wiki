@@ -165,7 +165,7 @@ A _controller_ é a ponte entre a _view_ e a _model_. Essa camada é responsáve
 
 A _requester_ é a camada responsável por obter os dados da fonte, não importando a sua origem (Bando de Dados, API, etc.).
 
-##2.5
+##2.5 Persistence
 
 A persistence é a camada responsável por receber e manter os dados fornecidos pela requester.
 
