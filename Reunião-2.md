@@ -26,6 +26,7 @@ Matheus
 * Weyler
 * Matheus
 * Marco
+* Pedro
 * Thiago 
 
 ##Local
