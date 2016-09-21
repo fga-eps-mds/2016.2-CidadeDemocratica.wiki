@@ -49,13 +49,11 @@ Neste documento e no contexto do projeto **Cidade Democrática** , o gerenciamen
 
 | Ferramenta    | Descrição                                                                                 | Finalidade                                             | Versão | Fonte                                |
 |---------------|-------------------------------------------------------------------------------------------|--------------------------------------------------------|--------|--------------------------------------|
-| Mezuro        | Uma plataforma web livre para avaliação colaborativa de código fonte.                     | Realizar o processo de medição do código fonte         | 3.1    | http://mezuro.org                    |
-| Google Sheets | Uma plataforma Google  gratuita que permite criar, editar e colaborar na mesma planilha.  | Armazenar as métricas derivadas do processo de medição | -      | https://www.google.com/sheets/about/ |
-| Checkstyle | Uma ferramenta de desenvolvimento, voltada a linguagem Java, para verificar um padrão de codificação.  | Automatizar o processo de verificação de código Java. | 7.1.1 | http://checkstyle.sourceforge.net |
+| CODEBEAT ![Codebeat](https://pbs.twimg.com/profile_images/692315368602337280/_suDHMfV.png) | Uma plataforma web para avaliação,revisão e monitoramento de código fonte de aplicações mobile.                     | Realizar o processo de medição de métricas do código fonte         |  -       | https://codebeat.co/projects/github-com-fga-gpp-mds-2016-2-cidadedemocratica                   |
+| Codacy ![Codacy](https://pbs.twimg.com/profile_images/531743109319651328/SyZuYA39_400x400.png) |  Ferramenta web para analise e monitoramento do estilo de código com suporte aos padrões JavaDocs | Automatizar o processo de analise de estilo de código. | -     | https://www.codacy.com/app/tmb0710/2016-2-Time08-CidadeDemocratica/dashboard?bid=3727420 |
+| Jacoco ![Jacoco](http://cdn.liviutudor.com/wp-content/uploads/2016/02/Jacoco.png) |  Ferramente local para cobertura de código java | Automatizar a geração da cobertura de código que possa ser usado por outras ferramentas.  |  v0.7.7  | http://www.eclemma.org/jacoco/ |
+| Codecov ![Codecov](https://pbs.twimg.com/profile_images/593478631629914112/XP93zhQI.png) |  Ferramenta web para monitorar cobertura de código | Automatizar o processo de monitoramento da cobertura de código. | -     | https://codecov.io/gh/fga-gpp-mds/2016.2-CidadeDemocratica |
 
-
-Calabash - Testes de aceitação / 
-JaCoCo - Testes unitários (cobertura)
 ***
 
 #4. Processo de medição
