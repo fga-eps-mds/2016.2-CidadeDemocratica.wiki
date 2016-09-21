@@ -16,12 +16,12 @@ Este documento tem como intuito mostrar como foi o andamento do projeto em rela�
 
 #2 Pontos de sucesso
 
-| Elemento | Descrição | Efeito |
-|----------|-----------|--------|
-|          |           |        |
-|          |           |        |
-|          |           |        |
-|          |           |        |
+| Elemento                       | Descrição                                                                                                                                                                                                                              | Efeito                                                                                                     |
+|--------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|
+| Integração da equipe           | A integração da equipe foi se desenvolvendo de acordo com a evolução das atividades                                                                                                                                                    | Melhor qualidade ao realizar atividades, melhor preparo para  a segunda parte da disciplina                |
+| Lanche nas reuniões            | Os lanches sempre motivavam as reuniões quando elas estavam morrendo.                                                                                                                                                                  | A produtividade voltava a aumentar depois do momento do lanche e "break"                                   |
+| Relação ótima com o cliente    | Cliente sempre satisfeito com os produtos gerados pela equipe e comunicação eficiente entre a equipe e o mesmo                                                                                                                         | Maior vontade em realizar as atividades com o intuito de manter o cliente feliz com os resultados          |
+| Decisões sempre bem discutidas | Todas as decisões que foram precisas ser tomadas, foram bem discutidas entre o grupo de GPP e trazidas para o grupo de MDS que sempre possuíam um olha crítico sobre a nossa escolha, o que os faz crescer muito dentro da disciplina. | Equipe de MDS mais preparada para a continuidade da matéria e mais preparada para a continuidade do curso. |
 
 #3 Pontos de falha
 
