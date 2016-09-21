@@ -26,4 +26,4 @@ Disponível em:  https://www.codacy.com/app/tmb0710/2016-2-Time08-CidadeDemocrat
 
 Disponível em:  https://codecov.io/gh/fga-gpp-mds/2016.2-CidadeDemocratica
 
-![metrics1](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/metrics1.png)
+![metrics1](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/codecov.jpg)
