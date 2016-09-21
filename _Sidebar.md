@@ -22,8 +22,7 @@
  * [Plano de Treinamento](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Treinamentos)
 * [Plano de Gerenciamento de Configuração e Mudanças](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-e-Mudan%C3%A7as)
 * [[Plano de Gerenciamento da Qualidade]]
- * [[Análises Estáticas do Código]]
- * [[Cobertura de Testes Unitários]]
+ * [[Relatório de Métricas]]
 * [[Plano de Gerenciamento dos Custos]]
  * [Registro de Custos](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Controle-e-monitoramento-dos-custos)
 
