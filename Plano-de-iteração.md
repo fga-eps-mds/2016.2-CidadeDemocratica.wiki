@@ -140,9 +140,3 @@ Durante a terceira iteração os casos de uso *UC01-Visualizar Propostas*, *UC02
 
 O principal objetivo da terceira iteração é estabilizar a arquitetura do software em desenvolvimento. Ao concluir a iteração, surgirá uma revisão dos artefatos gerados, e do código gerado através de casos de testes.
 
-##3.5 Replanejamento
-
-Em detrimento da saída de um dos membros da equipe de desenvolvimento, foi realizado um replanejamento. 
-Foi mantido o desenvolvimento dos três casos de usos, porém alterando o filtro do tipo "Definir Localização" descrito na [RN01](UC-01#regras-de-negócio), que foi retirado do escopo da primeira release.
-
-
