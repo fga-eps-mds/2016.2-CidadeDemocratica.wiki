@@ -7,7 +7,6 @@ Pedro
 * André
 * Luis
 * Guilherme
-* Gabriel
 * Matheus
 * Marco
 * Thiago 
