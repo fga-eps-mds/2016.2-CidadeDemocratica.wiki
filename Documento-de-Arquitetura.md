@@ -130,6 +130,8 @@ Histórico de revisões
 
 >[5.2 Diagrama de classes](#51-diagrama-de-classes)
 
+[6 Visão do Sistema](#6-visão-lógica)
+
 ***
 
 #1 Introdução
@@ -243,3 +245,8 @@ No pacote androidTest encontram-se os teste automatizados de interação de usu�
 Versão 01 do diagrama de classes:
 
 ![v01 Diagrama de Classe](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/diagrama_de_classe_v01.png)
+
+#6 Visão de Sistema
+
+A visão geral do sistema representada na imagem abaixo ilustra a estratégia utilizada para propor uma evolução adaptada as tecnologias atuais. A partir da já existente aplicação do [Cidade Democrática](https://www.cidadedemocratica.org.br) que fora desenvolvida utilizando rails v3.2.19 com armazenamento de informações em um banco de dados mysql, foi desenvolvida uma _Application Programming Interface_(API) para possibilitar uma evolução que não dependa da versão do rails citada que conta com alguns módulos atualmente inutilizados dificultando a evolução do mesmo. Essa API foi desenvolvida utilizando o framework NodeJS v5.10.1 permitindo a rápida criação de endpoints que possam ser consumidos por aplicações clientes como Android, iOS , Web ou até mesmo Windows Phone. O aplicativo android cuja a arquitetura foi citada nas sessões anteriores está sendo desenvolvido consumindo os dados através dessa api criada. 
+![SystemOveriew](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/SystemOveriew.png)
