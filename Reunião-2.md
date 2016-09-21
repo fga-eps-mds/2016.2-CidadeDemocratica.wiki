@@ -51,6 +51,3 @@ FGA
 - A reunião foi conduzidas por slides.
 - GPP trouxe MDS para dentro do contexto do projeto, contando como foi a reunião com o cliente.
 - GPP familiarizou MDS com o documento de Visão
-
-#Registro do dia da reunião
-![](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/RegistroReuniao2.jpg)
