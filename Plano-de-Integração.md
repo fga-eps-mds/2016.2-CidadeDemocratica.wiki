@@ -1,7 +1,26 @@
-# Objetivo
+Histórico de Revisão
+
+| Data       | Versão | Modificação | Autor         |
+|------------|--------|-------------|---------------|
+| 19/09/2016 | 1.0    | Versão inicial    | Matheus Godinho |
+
+
+***
+
+#Sumário
+[1 Objetivo](#1-objetivo)
+
+[2 Variáveis do projeto](#2-variáveis-do-projeto)
+
+[3 Controle e Monitoramento das variáveis](#3-controle-e-monitoramento-das-variáveis)
+
+[4 Planos de Gerenciamento](#9-planos-de-gerenciamento)
+
+
+#1. Objetivo
 Este plano tem como o objetivo deixar explícito as relações existentes entre todas as variáveis que serão observadas no projetos, que foram definidas detalhadamente em cada um dos seus respectivos planos, trazendo uma visão prática de como deverá ser abordada a tomada de decisões em todas as iterações do projeto, de acordo com a leitura e entendimento do controle e monitoramento do comportamento de cada uma destas e como será refletido no projeto.
 
-# Variáveis do projeto
+#2. Variáveis do projeto
 A lista a seguir evidência as variáveis que serão levantados e observadas ao longo de todas as fases do projeto de acordo com cada uma das áreas de conhecimento abordadas no projeto e sua gerência.
 
 1. **SPI -** índice que determina o status dos prazos do projeto.
@@ -14,7 +33,7 @@ A lista a seguir evidência as variáveis que serão levantados e observadas ao 
 1. **Aquisições -** possui a definição dos materiais a serem adquiridos no projeto.
 1. **Métricas de Qualidade -** possui a definição da qualidade do código e produto gerado no projeto.
 
-# Controle e Monitoramento das variáveis
+#3. Controle e Monitoramento das variáveis
 Este tópico evidência como deverão ser tratados as ações de acordo com a correlação das variáveis do projeto, mostrando como visualizar um status do projeto como um todo e como refletir mudanças ao longo de todo o planejamento.
 
 **SPI vs CPI ou SV vs CV -** estes dois índices ou seus valores absolutos mostrarão de uma forma abrangente o comportamento de custos e prazos do projeto, sendo a forma mais simples de mensurar o atraso ou adiantamento do projeto, como também o cumprimento do orçamento.
