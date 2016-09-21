@@ -3,6 +3,7 @@
 | Data       | Versão | Modificação | Autor         |
 |------------|--------|-------------|---------------|
 | 15/09/2016 | 0.1    | Versão inicial    | Pedro Sales |
+| 19/09/2016 | 1.1    | Versão revisada    | Matheus Godinho |
 
 
 ***
@@ -26,6 +27,7 @@ Este documento tem como objetivo apresentar como se dará o processo de gerencia
 
 Tendo em vista que o presente projeto se encontra no contexto das disciplinas de GPP (Gestão de Portifólios e Projetos de Software) e MDS (Métodos de Desenvolvimento de Software) da Universidade de Brasília, o mesmo apresenta algumas particularidades quanto ao ciclo de vida planejado.
 Tendo por objetivo a prática e conhecimento de metodologias de desenvolvimento, o mesmo se encontrará em contexto de Metodologia Tradicional primeiramente e posteriormente em contexto de Metodologia Ágil. 
+Durante o contexto tradicional do projeto, este será separado em iterações que abordarão as etapas da metodologia, que deverão ser definidas em seu respectivo plano de acordo com como foram adaptadas a natureza da disciplina e o prazo do projeto.
 
 ##2.1 Metodologia Tradicional
 
@@ -66,13 +68,14 @@ O mapeamento dos grupos e das etapas dos processos citados se dá da seguinte fo
 
 #3. Diretrizes para a execução do Projeto
 
-Todos os grupo de processos de planejamento serão planejados, monitorados e controlados dentro de cada iteração estabelecida. O planejamento será documentado em forma de planos (referenciados a seguir) de maneira a padronizar as medidas e processos relacionados, bem como a forma que se dará o monitoramento e controle destes. A documentação do monitoramento será realizada por meio de planilhas administradas, de forma a nortear o controle de medidas previstas. 
+Todos os grupo de processos de planejamento serão planejados, monitorados e controlados dentro de cada iteração estabelecida posteriormente. O planejamento será documentado em forma de planos (referenciados a seguir) de maneira a padronizar as medidas e processos relacionados, bem como a forma que se dará o monitoramento e controle destes, e também como o andamento do projeto será afetado de acordo com cada uma das medidas levantadas e suas relações. A documentação do monitoramento será realizada por meio de planilhas administradas, de forma a nortear o controle de medidas previstas. 
 
 #4. Planos de Gerenciamento
 
 Os planos de gerenciamento utilizados nesse projeto são:
 
 * [[Plano de Gerenciamento do Cronograma]]
+* [[Plano de Integração]]
 * [[Plano de Gerenciamento de Escopo]]
 * [[Plano de Gerenciamento de Comunicação]]
 * [[Plano de Gerenciamento de Riscos]]
@@ -80,3 +83,5 @@ Os planos de gerenciamento utilizados nesse projeto são:
 * [[Plano de Gerenciamento de Configuração e Mudanças]]
 * [[Plano de Gerenciamento da Qualidade]]
 * [[Plano de Gerenciamento dos Custos]]
+
+Dentro de cada uma das iterações os planos poderão ser adaptados de acordo com as necessidades e o status corrente do projeto, sendo que cada plano deverá evidenciar o que como está acontecendo e como está sendo utilizada cada medida apresentada.
