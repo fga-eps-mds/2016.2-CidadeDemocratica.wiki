@@ -138,6 +138,22 @@ O processo de medição da qualidade interna do projeto relacionada ao código s
     <td class="tg-baqh">Excelente <br>Bom <br>Regular <br>Preocupante<br>Crítico</td>
     <td class="tg-yw4l">Muitos métodos em uma só classe a torna mais difícil de entender. Talvez o princípio da responsabilidade única esteja sendo violado.Talvez alguns métodos não sejam necessários.</td>
   </tr>
+  <tr>
+    <td class="tg-baqh">CC</td>
+    <td class="tg-yw4l">Code Coverage</td>
+    <td class="tg-yw4l">Métrica que representa o intervalo de classes de negócios que estão cobertas com testes.</td>
+    <td class="tg-baqh">0-100</td>
+    <td class="tg-baqh">Aceitável > 30 <br> Não Aceitável < 30 </td>
+    <td class="tg-yw4l">A cobertura de código exigida na disciplina para a primeira release é > 30 e essa métrica será utilizada para monitorara e controlar a satisfação desse requisito</td>
+  </tr>
+  <tr>
+    <td class="tg-baqh">JCS</td>
+    <td class="tg-yw4l">Java Code Style</td>
+    <td class="tg-yw4l">Métrica representa o número de instruções que estão fora do padrão java docs</td>
+    <td class="tg-baqh">0-Infinito</td>
+    <td class="tg-baqh">Aceitável < 30 <br> Não Aceitável > 30 </td>
+    <td class="tg-yw4l">Métrica representa se o código escrito está conforme os padrões estabelecidos em http://javascript.crockford.com/javacodeconventions.pdf</td>
+  </tr>
 </table>
 
 ***
@@ -155,7 +171,9 @@ O monitoramento das métricas será realizado utilizando-se das ferramentas cita
 | Code duplication  |  Todas as classes a partir do rótulo EXCELENTE  |  A duplicação de código significa que há possibilidade de criação de módulos generalizados para serem reutilizados, aumentando a produtividade do time e facilitando os testes. |  
 | Total Complexity  |  Todas as classes a partir do rótulo REGULAR  | Esse indicador é baseado no Assignment Branch Condition mas no projeto como um todo, assim se todas as classes estiverem com o rótulo regular é um risco para facilmente abaixar aumentar a complexidade do projeto, sendo necessário abaixar a complexidade de algumas classes |   
 | Number of functions  |  Todas as classes a partir do rótulo BOM  | Classes devem contar um nível moderado de métodos, um alto nível de métodos pode significar que a classe está pouco coesa sendo necessária uma refatoração estrutural. |   
- 
+| Code Coverage  |  Projeto com o rótulo Aceitável  | A cobertura de código exigida na disciplina para a primeira release é > 30 assim só serão aceitos pull requests se tiver mais de 30% de código. |  
+| Java Code Style  |  Projeto com o rótulo Aceitável  | Só serão aceitos pull requests se tiver menos de 30 issues de estilo. Não permitindo o crescimento descontrolado de código fora dos padrões definidos |  
+
 ***
 
 
