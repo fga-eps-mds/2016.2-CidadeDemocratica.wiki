@@ -7,7 +7,7 @@ Pedro
 * André
 * Luis
 * Guilherme
-* Weyler
+* Gabriel
 * Matheus
 * Marco
 * Thiago 
