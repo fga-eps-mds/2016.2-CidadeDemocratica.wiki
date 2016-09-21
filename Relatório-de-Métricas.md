@@ -14,13 +14,13 @@
 
 Disponível em:  https://codebeat.co/projects/github-com-fga-gpp-mds-2016-2-cidadedemocratica
 
-![metrics1](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/metrics1.png)
+![metrics1](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/codebeat.jpg)
 
 ## 2. Análise de estilo de código
 
 Disponível em:  https://www.codacy.com/app/tmb0710/2016-2-Time08-CidadeDemocratica/dashboard
 
-![metrics1](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/metrics1.png)
+![metrics1](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/codacy.jpg)
 
 ## 3. Cobertura de código
 
