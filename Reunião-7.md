@@ -10,6 +10,7 @@ Pedro
 * Matheus
 * Marco
 * Thiago 
+* Gabriel
 * Pedro
 
 ##Local
