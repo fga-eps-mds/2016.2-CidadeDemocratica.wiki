@@ -1,9 +1,12 @@
-Sumário
+# Sumário
 
-#1 Introdução
-#2 Pontos de sucesso
-#3 Pontos de falha
-#4 Melhorias
+[1. Introdução](#1-introdução)
+
+[2. Pontos de sucesso](#2-pontos-de-sucesso)
+
+[3. Pontos de falha](#3-pontos-de-falha)
+
+[4. Melhorias](#4-melhorias)
 
 ***
 
@@ -12,6 +15,13 @@ Sumário
 Este documento tem como intuito mostrar como foi o andamento do projeto em relação a sucessos e falhas, e o que pode ser feito para melhorar as falhas encontradas.
 
 #2 Pontos de sucesso
+
+| Elemento | Descrição | Efeito |
+|----------|-----------|--------|
+|          |           |        |
+|          |           |        |
+|          |           |        |
+|          |           |        |
 
 #3 Pontos de falha
 
@@ -23,3 +33,10 @@ Este documento tem como intuito mostrar como foi o andamento do projeto em rela�
 | Desistência de integrante   | Um integrante da equipe de desenvolvimento não conseguiu acompanhar o ritmo da equipe e desistiu da matéria.           | Mudança no escopo da release                                                      |
 
 #4 Melhorias
+
+| Falha                       | Melhoria |
+|-----------------------------|----------|
+| Horários livres             |          |
+| Comunicação                 |          |
+| Gráfico de commits instável |          |
+| Desistência de integrante   |          |
