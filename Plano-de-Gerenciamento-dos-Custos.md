@@ -10,14 +10,42 @@ Histórico de Revisão
 
 #Sumário 
 
-#1 Objetivo
+[1. Objetivo](#1-objetivo)
+
+[2. Ferramentas Utilizadas](#2-ferramentas-utilizadas)
+
+[3. Método de gerenciamento dos custos](#3-método-de-gerenciamento-dos-custos)
+
+>[3.1 Estimar os custos](#31-estimar-os-custos)
+
+>>[3.1.1 Recursos Humanos](#311-recursos-humanos)
+
+>>>[3.1.1.1 Integrantes](#3111-integrantes)
+
+>>>[3.1.1.2 Custo médio por aluno/hora](#3112-custo-médio-por-aluno/hora)
+
+>>>[3.1.1.3 Custo total do projeto (CTP)](#3113-custo-total-do-projeto-(ctp))
+
+>>>[3.1.1.4 Custo total de Recursos Humanos](#3114-custo-total-de-recursos-humanos)
+
+>>[3.1.2 Equipamentos e Serviços](#312-equipamentos-e-serviços)
+
+>[3.2 Determinar o orçamento](#3-2-determinar-o-orçamento)
+
+>[3.3 Monitorar os custos](#33-monitorar-os-custos)
+
+>[3.4 Controlar os custos](#34-controlar-os-custos)
+
+
+
+#1. Objetivo
 Apresentar como serão abordados os elementos necessários para o gerenciamento de custos de um projeto através de uma adaptação do sugerido pelo PMBOK, que neste projeto o gerenciamento está associado  a estimativa de custos, determinar um orçamento e o controle de custos. Serão abordadas as técnicas e ferramentas utilizadas para garantir a gerência dos custos e também as metodologias que foram seguidas.
 
-#2 Ferramentas Utilizadas
+#2. Ferramentas Utilizadas
 * Gantter
 * Google Drive
 
-#3 Método de gerenciamento dos custos.
+#3 Método de gerenciamento dos custos
 Para realizar o controle será executada a metodologia sugerida no PMBOK para o melhor controle, que é baseada no processo com as seguintes atividades:
 * **Estimar os custos:** evidenciar os custos dos recursos necessários para executar as atividades do projeto.
 * **Determinar o orçamento:** determinar os custos estimados das atividades para estabelecer uma linha inicial do custo do projeto.
