@@ -9,9 +9,9 @@ Histórico de Revisão
 
 #Sumário
 
-[1 Baixa Fidelidade](#1-Baixa-Fidelidade)
-[2 Média Fidelidade](#2-Média-Fidelidade)
-[3 Alta Fidelidade](#3-Alta-Fidelidade)
+[1 Baixa Fidelidade](#1-Baixa-Fidelidade)<br>
+[2 Média Fidelidade](#2-Média-Fidelidade)<br>
+[3 Alta Fidelidade](#3-Alta-Fidelidade)<br>
 
 ***
 
