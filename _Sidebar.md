@@ -9,6 +9,7 @@
 * [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Gerenciamento-de-Projeto)
 * [Plano de Integração](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Integração)
 * [[Plano de Gerenciamento das Aquisições]]
+ * [[Registro das Aquisições]]
 * [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Gerenciamento-do-Cronograma)
  * [Cronograma do Projeto](https://github.com/fga-gpp-mds/2016.2-Time08-CidadeDemocratica/wiki/Cronograma)
 * [Plano de Gerenciamento do Escopo](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Plano-de-Gerenciamento-de-Escopo)
