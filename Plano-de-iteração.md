@@ -142,6 +142,7 @@ O principal objetivo da terceira iteração é estabilizar a arquitetura do soft
 
 ##3.5 Replanejamento
 
-Em detrimento a saída de um dos membros da equipe de desenvolvimento, foi realizado um replanejamento, alterando um ponto em uma regra de negócio relacionada a localidade.
+Em detrimento da saída de um dos membros da equipe de desenvolvimento, foi realizado um replanejamento. 
+Foi mantido o desenvolvimento dos três casos de usos, porém alterando o filtro do tipo "Definir Localização" descrito na [RN01](UC01#regras-de-negócio), que foi retirado do escopo da primeira release.
 
 
