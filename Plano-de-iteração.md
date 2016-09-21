@@ -56,7 +56,7 @@ A primeira iteração acontecerá de 11/08 até 17/08. Com o principal intuito d
 
 ##Tarefas da iteração
 
-![Tarefas Iteração 1](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/Atividades_iteracao_01.png)
+![Tarefas Iteração 1](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/img/iteracao1.jpg)
 
 ##Artefatos gerados na iteração
 
@@ -90,7 +90,7 @@ A segunda iteração acontecerá de 18/07 até 03/08. Com o principal intuito de
 
 ##Tarefas da iteração
 
-![Tarefas Iteração 1](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/Atividades_iteracao_02.png)
+![Tarefas Iteração 2](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/img/iteracao2.jpg)
 
 ##Artefatos gerados na iteração
 
@@ -126,7 +126,7 @@ A terceira iteração acontecerá de 04/09 até 22/09. Com o principal intuito d
 
 ##Tarefas da iteração
 
-![Tarefas Iteração 3]()
+![Tarefas Iteração 3](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/img/iteracao3.jpg)
 
 ##Artefatos gerados na iteração
 
