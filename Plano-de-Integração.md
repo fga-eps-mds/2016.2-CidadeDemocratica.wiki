@@ -14,9 +14,6 @@ Histórico de Revisão
 
 [3 Controle e Monitoramento das variáveis](#3-controle-e-monitoramento-das-variáveis)
 
-[4 Planos de Gerenciamento](#9-planos-de-gerenciamento)
-
-
 #1. Objetivo
 Este plano tem como o objetivo deixar explícito as relações existentes entre todas as variáveis que serão observadas no projetos, que foram definidas detalhadamente em cada um dos seus respectivos planos, trazendo uma visão prática de como deverá ser abordada a tomada de decisões em todas as iterações do projeto, de acordo com a leitura e entendimento do controle e monitoramento do comportamento de cada uma destas e como será refletido no projeto.
 
