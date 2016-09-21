@@ -11,7 +11,7 @@
 
 
 #Quadro de Presença
-![](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/img/controle de faltas.jpg)
+![](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/img/controle-de-faltas.jpg)
 
 #Disponibilidade do Time
 ![](https://raw.githubusercontent.com/GPP-MDS-2016/ImagensDaWiki/master/DisponibilidadeDoTime2.png)
