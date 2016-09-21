@@ -1,3 +1,4 @@
+#UC 01 - Visualizar Propostas
 
  *UC* | 01 - Visualizar Propostas 
 |------------|--------|
@@ -38,6 +39,7 @@
 | *Evidences* |![](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/Teste_1_5.png)|
 | *Results* | *O teste não passou:* A funcionalidade de visualizar propostas pela localidade do usuário não foi implementada.|
 
+#UC 02 - Visualizar Tags
 
  *UC* | 02 - Visualizar Tags 
 |------------|--------|
@@ -70,6 +72,7 @@
 | *Evidences* |![](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/Teste_6_9.png)|
 | *Results* |*O teste não passou:* A funcionalidade não foi implementada |
 
+#UC 03 - Visualizar Usuário
 
 *UC* | 03 - Visualizar Usuário 
 |------------|--------|
