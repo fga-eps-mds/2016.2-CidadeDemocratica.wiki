@@ -39,4 +39,4 @@
 ##Encerramento
 
 * [[Postmortem]]
-* [[Apresentação]]
+* [Apresentação](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/Apresentação%20R1.pdf)
