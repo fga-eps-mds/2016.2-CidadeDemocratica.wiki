@@ -177,6 +177,8 @@ fi
 Antes de configurar a task, voce deve adiquirir o serviceAccountEmail e o jsonFile como descrito no 
 [Tutorial de Deploy Automatico na Google Play PDF](https://github.com/GPP-MDS-2016/ImagensDaWiki/raw/master/tutorial_deploy_automático_google_play.pdf)
 
+o ${track} foi configurado como uma variavel de ambiente do gradle no script do circle ci, para especificar se é uma build de produção que vai para a play store ou uma build de testes que vai para emails selecionados. 
+
 ```groovy
 play {
     track = "${track}"
