@@ -40,3 +40,21 @@
 
 * [[Postmortem]]
 * [Apresentação](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/Apresentação%20R1.pdf)
+
+#Release 02
+
+##Planejamento
+
+* [[Planejamento da Release]]
+* [[Acompanhamento do projeto]]
+* [[Gerenciamento de Valor Agregado - EVM]]
+
+## Sprints
+
+* [[Sprint 1]]
+* [[Sprint 2]]
+* [[Sprint 3]]
+* [[Sprint 4]]
+* [[Sprint 5]]
+* [[Sprint 6]]
+* [[Sprint 7]]
