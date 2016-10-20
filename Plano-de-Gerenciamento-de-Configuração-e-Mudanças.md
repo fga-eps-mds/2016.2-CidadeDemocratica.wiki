@@ -174,11 +174,14 @@ fi
 
 ```
 ###3.1.2 Task gradle para subir para google play beta ou production
+Antes de configurar a task, voce deve adiquirir o serviceAccountEmail e o jsonFile como descrito no 
+[Tutorial de Deploy Automatico na Google Play PDF](https://github.com/GPP-MDS-2016/ImagensDaWiki/raw/master/tutorial_deploy_automático_google_play.pdf)
+
 ```groovy
 play {
     track = "${track}"
-    serviceAccountEmail = 'cidadedemocraticaandroid@api-5152221638731831188-576059.iam.gserviceaccount.com'
-    pk12File = file('cidadedeploy.p12')
+    serviceAccountEmail = 'example@mail'
+    jsonFile = file('/path/to/uknonwnfile.json') //renomeie o file com a extensao .json
 }
 ```
 
