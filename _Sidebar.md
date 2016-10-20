@@ -46,6 +46,7 @@
 ##Planejamento
 
 * [[Planejamento da Release]]
+* [[Backlog do produto]]
 * [[Acompanhamento do projeto]]
 * [[Gerenciamento de Valor Agregado - EVM]]
 
