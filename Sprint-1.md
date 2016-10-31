@@ -5,7 +5,7 @@
 
 ##1.2 Backlog da sprint
 
-![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/backlog_sprint_1.png)
+![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/sprint1_backlog.png)
 
 #2. Resultados
 ##2.1 EVM
