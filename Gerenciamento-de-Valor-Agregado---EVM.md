@@ -1,0 +1,1 @@
+Planilha disponível em [Google Sheets](https://docs.google.com/spreadsheets/d/1FR3xlkPHdu0TEl6reyWS6hknXWxfXzhNbgm-2Ho0z3U/edit?usp=sharing)
