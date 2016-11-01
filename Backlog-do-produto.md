@@ -3,12 +3,11 @@
 | US | Descrição                                                                                                                                                                                                                           | Pontos |
 |----|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|
 | 01 | [Eu como cidadão brasileiro desejo compartilhar uma proposta em redes sociais para disseminar a ideia da proposta e ajudá-la a ser concretizada.](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/23)                | 5      |
-| 02 | [Eu como cidadão brasileiro desejo manter-me atualizado com as propostas favoritas, para acompanhar suas mudanças.](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/21)                                              |        |
-| 03 | [Eu como cidadão brasileiro desejo ter um overview dos usuários do cidade democrática para fins estatísticos.](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/24)                                                   |        |
-| 04 | [Eu como cidadão brasileiro desejo ter um overview das tags do cidade democrática para fins estatísticos.](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/25)                                                       |        |
-| 05 | [Eu como cidadão brasileiro desejo ter um overview das propostas do cidade democrática para fins estatísticos.](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/26)                                                  |        |
-| 06 | [Eu como cidadão brasileiro desejo manter-me atualizado com as localizações escolhidas, para acompanhar as mudanças das propostas que ocorrem nessa localidade.](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/27) |        |
-
+| 02 | [Eu como cidadão brasileiro desejo manter-me atualizado com as propostas favoritas, para acompanhar suas mudanças.](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/21)                                              | 5      |
+| 03 | [Eu como cidadão brasileiro desejo ter um overview dos usuários do cidade democrática para fins estatísticos.](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/24)                                                   | 5      |
+| 04 | [Eu como cidadão brasileiro desejo ter um overview das tags do cidade democrática para fins estatísticos.](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/25)                                                       | 5      |
+| 05 | [Eu como cidadão brasileiro desejo ter um overview das propostas do cidade democrática para fins estatísticos.](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/26)                                                  | 8      |
+| 06 | [Eu como cidadão brasileiro desejo manter-me atualizado com as localizações escolhidas, para acompanhar as mudanças das propostas que ocorrem nessa localidade.](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/27) | 13     |
 
 ## Technical Stories
 
