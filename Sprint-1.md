@@ -38,5 +38,5 @@
 ![retrospectiva](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/retrospectiva_sprint1.png)
 
 #4. Qualidade
-
+![qualidade](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/sprint1jacoco.png)
 
