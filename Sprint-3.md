@@ -1,7 +1,10 @@
-#1. Planejamento da Sprint 
 ##1.1 Papéis
 
+![Papéis](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/sprint_3_papeis.png)
+
 ##1.2 Backlog da sprint
+
+![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/backlog_sprint_3.png)
 
 #2. Resultados
 ##2.1 EVM
@@ -25,9 +28,14 @@
 #3. Quadros
 
 ## 3.1 Conhecimento
+![Conhecimento](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/quadro_conhecimento_sprint3.png)
 
 ## 3.2 Pareamento
+![pareamento](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/quadro_pareamento_sprint3.png)
 
 ## 3.3 Retrospectiva
+![retrospectiva](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/retrospectiva_sprint3.png)
 
 #4. Qualidade
+
+
