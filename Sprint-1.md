@@ -26,6 +26,17 @@
 
 ###2.3.1 Interpretação do Velocity
 
+#2.4 Histórias finalizadas
+* [US01 - Compartilhar uma proposta em redes sociais (5)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/23)
+* [TS02 - Responses Paginados (8)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/28)
+* Atuar como scrum master (5)
+* Atuar como Product Owner (3)
+
+
+#2.5 Dívidas técnicas
+* [TS05 - Deploy Automático](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/22)
+* [TS01 - Requisições dinâmicas](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/19)
+
 #3. Quadros
 
 ## 3.1 Conhecimento
@@ -39,4 +50,7 @@
 
 #4. Qualidade
 ![qualidade](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/sprint1jacoco.png)
+
+
+
 
