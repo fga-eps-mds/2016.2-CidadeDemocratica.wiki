@@ -10,7 +10,6 @@
 | 06 | [Eu como cidadão brasileiro desejo manter-me atualizado com as localizações escolhidas, para acompanhar as mudanças das propostas que ocorrem nessa localidade.](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/27) | 13     |
 
 ## Technical Stories
-
 | TS | Descrição                                                                                                                                                                                                                        | Pontos |
 |----|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|
 | 01 | [Eu como desenvolvedor desejo implementar as requisições de forma dinâmica, para que o aplicativo tenha mais fluidez de navegação.](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/19)                           | 5      |
@@ -21,3 +20,4 @@
 | 06 | [Eu como desenvolvedor desejo implementar o serviço de push notifications no servidor, para que o usuário receba atualizações em tempo real.](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/20)                 | 13     |
 | 07 | [Eu como desenvolvedor desejo aplicar um controle de acesso na API para evitar acessos indesejados](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/32)                                                           | 8      |
 | 08 | [Eu como desenvolvedor desejo atualizar a interface de usuário de acordo com o protótipo mais atualizado para gerar valor à entrega do produto.](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/34)              | 13     |
+| 09 | [Eu como desenvolvedor desejo reescrever o código de requisição para aumentar a qualidade do código](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/37)                                                          | 13     |
