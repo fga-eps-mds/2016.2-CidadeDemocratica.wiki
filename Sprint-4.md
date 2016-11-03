@@ -25,6 +25,15 @@
 
 ###2.3.1 Interpretação do Velocity
 
+##2.4 Histórias finalizadas
+* [TS09 - Reescrever o código de requisição (13)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/37)
+* [TS05 - Implementar o deploy automático (8)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/22)
+* Atuar como scrum master (5)
+* Atuar como Product Owner (3)
+
+
+##2.5 Dívidas técnicas
+
 #3. Quadros
 
 ## 3.1 Conhecimento
