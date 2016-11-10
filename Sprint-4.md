@@ -1,3 +1,6 @@
+#1. Planejamento da Sprint 
+## (27/10/16 - 02/11/16)
+
 ##1.1 Papéis
 
 ![Papéis](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/sprint_4_papeis.png)
