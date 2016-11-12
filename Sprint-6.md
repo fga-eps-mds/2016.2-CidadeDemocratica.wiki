@@ -1,0 +1,55 @@
+#1. Planejamento da Sprint 
+## (10/11/16 - 16/11/16)
+
+##1.1 Papéis
+
+![Papéis](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/sprint_6_papeis.png)
+
+##1.2 Backlog da sprint
+
+![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/sprint6_backlog.png)
+
+#2. Resultados
+##2.1 EVM
+
+###2.1.1 Interpretação do EVM
+
+###2.1.2 Gráfico de valor agregado
+
+###2.1.3 Gráfico de performance 
+
+###2.1.4 Gráfico de variação de custo e cronograma
+
+##2.2 Burndown
+
+###2.2.1 Interpretação do Burndown
+
+##2.3 Velocity
+
+###2.3.1 Interpretação do Velocity
+
+##2.4 Histórias finalizadas
+* [TS06 - Implementar serviço de push notification no servidor (13)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/20)
+* [US02 - Favoritar proposta (5)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/21)
+* [TS08 - Atualizar interface de usuário (13)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/34)
+* Atuar como scrum master (5)
+* Atuar como Product Owner (3)
+
+**TOTAL:** (39)
+
+
+##2.5 Dívidas técnicas
+-
+
+#3. Quadros
+
+## 3.1 Conhecimento
+![Conhecimento](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/quadro_conhecimento_sprint6.png)
+
+## 3.2 Pareamento
+![pareamento](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/quadro_pareamento_sprint6.png)
+
+## 3.3 Retrospectiva
+![retrospectiva](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/retrospectiva_sprint6.png)
+
+#4. Qualidade
