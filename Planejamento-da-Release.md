@@ -22,6 +22,21 @@ Sendo elas:
 
 #4. Papéis
 
+* Scrum Master
+* Product Owner
+* Desenvolvedor
+
+Duas "histórias de usuário" foram criadas para pontuar as atividades realizadas como Scrum Master e Product Owner sendo elas:
+
+* Atuar como Scrum Master - 5 pontos
+* Atuar como Product Owner - 3 pontos
+
+##4.1. Atuar como Scrum Master
+
+##4.2. Atuar como Product Owner
+
+##4.3. Atuar como Desenvolvedor
+
 #5. Comunicação 
 ##5.1 Slack
 
