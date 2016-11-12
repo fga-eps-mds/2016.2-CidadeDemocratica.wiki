@@ -21,3 +21,4 @@
 | 07 | [Eu como desenvolvedor desejo aplicar um controle de acesso na API para evitar acessos indesejados](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/32)                                                           | 8      |
 | 08 | [Eu como desenvolvedor desejo atualizar a interface de usuário de acordo com o protótipo mais atualizado para gerar valor à entrega do produto.](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/34)              | 13     |
 | 09 | [Eu como desenvolvedor desejo reescrever o código de requisição para aumentar a qualidade do código](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/37)                                                          | 13     |
+| 10 | [Eu como desenvolvedor desejo relacionar proposta favoritadas pelo usuário no servidor para mandar notificações](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/38)                                              | 13     |
