@@ -34,9 +34,13 @@
 * Atuar como scrum master (5)
 * Atuar como Product Owner (3)
 
+**TOTAL:** (26)
+
 
 ##2.5 Dívidas técnicas
 * [TS05 - Implementar o deploy automático (8)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/22)
+
+**TOTAL:** (8)
 
 
 #3. Quadros
@@ -51,5 +55,4 @@
 ![retrospectiva](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/retrospectiva_sprint3.png)
 
 #4. Qualidade
-
 
