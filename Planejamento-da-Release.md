@@ -32,3 +32,11 @@ O slack foi utilizado como principal fonte de comunicação, sendo que foi divid
 * **gpp**: Canal privado para comunicação interna de GPP.
 * **mds**: Canal privado para comunicação interna de MDS.
 * **random**: Canal para conversas aleatórias não relacionadas ao projeto.
+
+##5.2 Daily meeting
+
+As reuniões diárias irão ocorrer todas as terças e quintas no intervalo entre a aula de MDS e GPP e todos os outros dias da semana entre 22:00 hrs e 22:15 hrs pelo hangouts.
+
+##5.3 Reunião de produção
+
+Todas as terças e quintas os integrantes que puderem, irão se reunir para produzir depois da aula de GPP na própria FGA.
