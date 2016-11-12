@@ -28,6 +28,19 @@
 
 ###2.3.1 Interpretação do Velocity
 
+##2.4 Histórias finalizadas
+* [TS06 - Implementar serviço de push notification no servidor (13)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/20)
+* [US02 - Favoritar proposta (5)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/21)
+* [TS08 - Atualizar interface de usuário (13)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/34)
+* Atuar como scrum master (5)
+* Atuar como Product Owner (3)
+
+**TOTAL:** (39)
+
+
+##2.5 Dívidas técnicas
+-
+
 #3. Quadros
 
 ## 3.1 Conhecimento
@@ -40,4 +53,3 @@
 ![retrospectiva](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/retrospectiva_sprint5.png)
 
 #4. Qualidade
-
