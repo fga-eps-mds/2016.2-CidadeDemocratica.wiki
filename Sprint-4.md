@@ -31,12 +31,15 @@
 ##2.4 Histórias finalizadas
 * [TS09 - Reescrever o código de requisição (13)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/37)
 * [TS05 - Implementar o deploy automático (8)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/22)
-* [TS07 - ](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/32)
+* [TS07 - Aplicar controle de segurança na API (8)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/32)
 * Atuar como scrum master (5)
 * Atuar como Product Owner (3)
 
+**TOTAL:** (37)
+
 
 ##2.5 Dívidas técnicas
+-
 
 #3. Quadros
 
