@@ -7,7 +7,7 @@
 
 ##1.2 Backlog da sprint
 
-![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/backlog_sprint_5.png)
+![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/sprint5_backlog.png)
 
 #2. Resultados
 ##2.1 EVM
@@ -40,5 +40,4 @@
 ![retrospectiva](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/retrospectiva_sprint5.png)
 
 #4. Qualidade
-
 
