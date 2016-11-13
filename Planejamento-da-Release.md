@@ -49,3 +49,7 @@ As reuniões diárias irão ocorrer todas as terças e quintas no intervalo entr
 ##5.3 Reunião de produção
 
 Todas as terças e quintas os integrantes que puderem, irão se reunir para produzir depois da aula de GPP na própria FGA.
+
+#6. Planning
+
+Para estimativa dos pontos de cada história foi utilizado o [Planning Poker](https://www.planningpoker.com) para auxiliar.
