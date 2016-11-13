@@ -22,9 +22,9 @@ Sendo elas:
 
 #4. Papéis
 
-* **Scrum Master**: 
-* **Product Owner**:
-* **Desenvolvedor**:
+* **Scrum Master**: Garantir o funcionamento do scrum, coordenando os eventos scrums, como daily, planning poker, planejamento e revisão de sprint, e revisão da documentação na wiki.
+* **Product Owner**: Testa as funcionalidades, garantindo os critérios de aceitação cumpridos e levantar necessidades de comunicação com o cliente real.
+* **Desenvolvedor**: Desenvolve as funcionalidades planejadas que devem estar de acordo com os critérios de aceitação.
 
 Duas "histórias de usuário" foram criadas para pontuar as atividades realizadas como Scrum Master e Product Owner sendo elas:
 
