@@ -3,7 +3,7 @@
 
 ##1.1 Papéis
 
-![Papéis](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/sprint_6_papeis.png)
+![Papéis](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/papeis_sprint6.png)
 
 ##1.2 Backlog da sprint
 
