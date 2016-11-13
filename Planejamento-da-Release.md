@@ -52,4 +52,4 @@ Todas as terças e quintas os integrantes que puderem, irão se reunir para prod
 
 #6. Planning
 
-Para estimativa dos pontos de cada história foi utilizado o [Planning Poker](https://www.planningpoker.com) para auxiliar.
+Para estimativa dos pontos de cada história será utilizado o [Planning Poker](https://www.planningpoker.com) para auxiliar.
