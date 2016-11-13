@@ -21,6 +21,7 @@
 ###2.1.4 Gráfico de variação de custo e cronograma
 
 ##2.2 Burndown
+![burndown](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/burndown_sprint3.png)
 
 ###2.2.1 Interpretação do Burndown
 
@@ -55,4 +56,3 @@
 ![retrospectiva](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/retrospectiva_sprint3.png)
 
 #4. Qualidade
-
