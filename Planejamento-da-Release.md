@@ -1,7 +1,7 @@
 #1. Planejamento da release
 ##1.1. Duração
 
-* A release terá uma duração de dias
+* A release terá uma duração de 49 dias
 * Cada sprint terá 1 semana de duração, começando na quinta-feira e acabando na quarta-feira
 
 ##1.2. Definição de pronto
