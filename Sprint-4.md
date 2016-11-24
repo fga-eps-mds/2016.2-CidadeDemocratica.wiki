@@ -33,7 +33,7 @@
 * A quarta sprint herdou a dívida tecnica TS05 da sprint 3. Todas as dívidas foram cumpridas ao final da sprint. O time de desenvolvimento se mostrou mais ativo na sprint 4, realizando mais pontos do que o planejado.
 
 ##2.3 Velocity
-
+![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S4V.png)![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S4VV.png)
 ###2.3.1 Interpretação do Velocity
 
 ##2.4 Histórias finalizadas
