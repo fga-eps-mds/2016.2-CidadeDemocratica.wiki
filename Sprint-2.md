@@ -37,7 +37,7 @@ TS05 - Deploy Automático e TS01 - Requisições dinâmicas. Nenhuma das dividas
 tecnicas foram finalizadas nesta sprint, contudo o desenvolvimento da dívida TS01 foi iniciado ao final desta sprint.
 
 ##2.3 Velocity
-
+![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S2V.png) ![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S2VV.png)
 ###2.3.1 Interpretação do Velocity
 
 ##2.4 Histórias finalizadas
