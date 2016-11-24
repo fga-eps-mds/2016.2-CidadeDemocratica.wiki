@@ -24,13 +24,13 @@
 ![burndown](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/burndown_sprint2.png)
 
 ###2.2.1 Interpretação do Burndown
+* A segunda sprint herdou  duas dívidas tecnicas da sprint 1 sendo elas 
+TS05 - Deploy Automático e TS01 - Requisições dinâmicas. Nenhuma das dividas
+tecnicas foram finalizadas nesta sprint, dessa forma se tornaram dívidas técnicas da terceira sprint.
 
 ##2.3 Velocity
 
 ###2.3.1 Interpretação do Velocity
-* A segunda sprint herdou  duas dívidas tecnicas da sprint 1 sendo elas 
-TS05 - Deploy Automático e TS01 - Requisições dinâmicas. Nenhuma das dividas
-tecnicas foram finalizadas nesta sprint, dessa forma se tornaram dívidas técnicas da terceira sprint.
 
 ##2.4 Histórias finalizadas
 * [TS03 - Paginação dos dados (13)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/30)
