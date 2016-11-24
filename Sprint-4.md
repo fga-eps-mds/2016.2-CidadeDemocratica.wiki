@@ -24,6 +24,7 @@
 ![burndown](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/burndown_sprint4.png)
 
 ###2.2.1 Interpretação do Burndown
+* A quarta sprint herdou a dívida tecnica TS05 da sprint 3. Todas as dívidas foram cumpridas ao final da sprint. O time de desenvolvimento se mostrou mais ativo na sprint 4, realizando mais pontos do que o planejado.
 
 ##2.3 Velocity
 
