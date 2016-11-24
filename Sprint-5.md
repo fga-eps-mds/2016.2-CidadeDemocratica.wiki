@@ -24,6 +24,7 @@
 ![burndown](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/burndown_sprint5.png)
 
 ###2.2.1 Interpretação do Burndown
+* Na quinta sprint a produtividade do time de desenvolvimento foi a esperada. A produtividade foi elevada se comparada com a sprint anterior e não houve dívidas tecnicas, mostrando que o time adquiriu mais maturidade aprendendo suas limitações .
 
 ##2.3 Velocity
 
