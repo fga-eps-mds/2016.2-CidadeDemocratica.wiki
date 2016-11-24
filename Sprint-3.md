@@ -33,7 +33,7 @@
 * A terceira sprint herdou duas dívidas tecnicas da sprint 2 sendo elas TS05 - Deploy Automático e TS01 - Requisições dinâmicas, a dívida TS01 foi finalizada na sprint 3. O desenvolvimento da história TS05 foi iniciado ao final desta sprint porém não foi concluída deixando uma dívida tecnica para quarta sprint.
 
 ##2.3 Velocity
-
+![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S3V.png)![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S3VV.png)
 ###2.3.1 Interpretação do Velocity
 
 ##2.4 Histórias finalizadas
