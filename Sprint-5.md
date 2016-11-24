@@ -33,7 +33,7 @@
 * Na quinta sprint a produtividade do time de desenvolvimento foi a esperada. A produtividade foi elevada se comparada com a sprint anterior e não houve dívidas tecnicas, mostrando que o time adquiriu mais maturidade aprendendo suas limitações .
 
 ##2.3 Velocity
-
+![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S5V.png)![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S5VV.png)
 ###2.3.1 Interpretação do Velocity
 
 ##2.4 Histórias finalizadas
