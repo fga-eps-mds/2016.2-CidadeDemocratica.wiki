@@ -11,6 +11,12 @@
 
 #2. Resultados
 ##2.1 EVM
+![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/evm_sprint5_1.png)
+![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/evm_sprint5_2.png)
+![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/evm_sprint5_3.png)
+![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/evm_sprint5_4.png)
+![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/evm_sprint5_5.png)
+![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/evm_sprint5_6.png)
 
 ###2.1.1 Interpretação do EVM
 
