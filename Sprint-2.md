@@ -26,7 +26,7 @@
 ###2.2.1 Interpretação do Burndown
 * A segunda sprint herdou  duas dívidas tecnicas da sprint 1 sendo elas 
 TS05 - Deploy Automático e TS01 - Requisições dinâmicas. Nenhuma das dividas
-tecnicas foram finalizadas nesta sprint, dessa forma se tornaram dívidas técnicas da terceira sprint.
+tecnicas foram finalizadas nesta sprint, contudo o desenvolvimento da dívida TS01 foi iniciado ao final da sprint 3.
 
 ##2.3 Velocity
 
