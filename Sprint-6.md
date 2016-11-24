@@ -23,6 +23,7 @@
 ##2.2 Burndown
 
 ###2.2.1 Interpretação do Burndown
+* Na sexta sprint a produtividade do time de desenvolvimento foi a planeja. O numero de pontos para sprint foi inferior a sprit anterior pois o time adquiriu maturidade e começou a estabilizar sua produtividade.
 
 ##2.3 Velocity
 
