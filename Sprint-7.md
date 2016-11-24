@@ -11,12 +11,12 @@
 
 #2. Resultados
 ##2.1 EVM
-![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/evm_sprint6_1.png)
-![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/evm_sprint6_2.png)
-![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/evm_sprint6_3.png)
-![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/evm_sprint6_4.png)
-![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/evm_sprint6_5.png)
-![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/evm_sprint6_6.png)
+![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/evm_sprint7_1.png)
+![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/evm_sprint7_2.png)
+![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/evm_sprint7_3.png)
+![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/evm_sprint7_4.png)
+![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/evm_sprint7_5.png)
+![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/evm_sprint7_6.png)
 ###2.1.1 Interpretação do EVM
 
 ###2.1.2 Gráfico de valor agregado
