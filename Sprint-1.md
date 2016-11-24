@@ -33,6 +33,7 @@
 ###2.2.1 Interpretação do Burndown
 
 ##2.3 Velocity
+![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/BDS1.png)
 
 ###2.3.1 Interpretação do Velocity
 
