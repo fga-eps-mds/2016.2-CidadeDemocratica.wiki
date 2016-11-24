@@ -24,7 +24,7 @@
 ![burndown](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/burndown_sprint3.png)
 
 ###2.2.1 Interpretação do Burndown
-* A terceira sprint herdou duas dívidas tecnicas da sprint 2 sendo elas TS05 - Deploy Automático e TS01 - Requisições dinâmicas, estas duas atividades foram iniciadas na sprint 1. O número de pontos finalizados nesta sprint aumentou. Das duas dívidas técnicas somente a TS01 foi finalizada nessa sprint.
+* A terceira sprint herdou duas dívidas tecnicas da sprint 2 sendo elas TS05 - Deploy Automático e TS01 - Requisições dinâmicas, a dívida TS01 foi finalizada na sprint 3. O desenvolvimento da história TS05 foi iniciado ao final desta sprint porém não foi concluída deixando uma dívida tecnica para quarta sprint.
 
 ##2.3 Velocity
 
