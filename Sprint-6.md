@@ -31,7 +31,7 @@
 * Na sexta sprint a produtividade do time de desenvolvimento foi a planeja. O numero de pontos para sprint foi inferior a sprit anterior pois o time adquiriu maturidade e começou a estabilizar sua produtividade.
 
 ##2.3 Velocity
-
+![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S6V.png)![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S6VV.png)
 ###2.3.1 Interpretação do Velocity
 
 ##2.4 Histórias finalizadas
