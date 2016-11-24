@@ -39,7 +39,7 @@ tecnicas foram finalizadas nesta sprint, contudo o desenvolvimento da dívida TS
 ##2.3 Velocity
 ![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S2V.png) ![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S2VV.png)
 ###2.3.1 Interpretação do Velocity
-* Na segunda sprint a capacidade produtiva do time aumentou em relação a primeira sprint. Este fato ocorreu pois foram adicionados pontos pela execução de scrum master e product owner
+* Na segunda sprint a capacidade produtiva do time aumentou em relação a primeira sprint. Este fato ocorreu pois foram adicionados pontos pela execução de scrum master e product owner.
 ##2.4 Histórias finalizadas
 * [TS03 - Paginação dos dados (13)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/30)
 * Atuar como scrum master (5)
