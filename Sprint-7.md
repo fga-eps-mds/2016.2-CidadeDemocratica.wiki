@@ -45,7 +45,7 @@ Na sétima sprint o time de desenvolvimento ja havia adquirido maturidade o que 
 #3. Quadros
 
 ## 3.1 Conhecimento
-![Conhecimento](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/quadro_conhecimento_sprint6.png)
+![Conhecimento](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/QCS7.png)
 
 ## 3.2 Pareamento
 ![pareamento](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/quadro_pareamento_sprint6.png)
