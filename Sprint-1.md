@@ -21,7 +21,7 @@
 
 ###2.1.1 Interpretação do EVM
 
-Ao observar os índices de custo e cronograma (CPI e SPI) dá pra observar o problema na conclusão de algumas tarefas planejadas que demonstram um atraso no cronograma e que acarreta em um custo abaixo do planejado, como esta dívida de entrega representou uma grande quantidade dos pontos planejados (13) os índices foram alterados em aproximadamente 20% negativamente, deixando visível o débito da equipe.
+Ao observar os índices de custo e cronograma (CPI e SPI) dá pra observar o problema na conclusão de algumas tarefas planejadas que demonstram um atraso no cronograma e que acarreta em um custo abaixo do planejado, como esta dívida de entrega representou uma grande quantidade dos pontos planejados (13) os índices foram alterados em aproximadamente quase 30% negativamente, deixando visível o débito da equipe.
 
 ###2.1.2 Gráfico de valor agregado
 ![valor_agregado](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S1VA.png)
