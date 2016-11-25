@@ -32,6 +32,7 @@
 
 ###2.2.1 Interpretação do Burndown
 * Na sétima sprint o numero de pontos planejados foi menor para acompanhar o equilibrio da produtividade do time, como resultado o time conseguiu atingir suas metas de pontução para sprint.
+
 ##2.3 Velocity
 ![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S7V.png)![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S7VV.png)
 ###2.3.1 Interpretação do Velocity
