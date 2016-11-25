@@ -18,7 +18,7 @@
 ![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/evm_sprint7_5.png)
 ![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/evm_sprint7_6.png)
 ###2.1.1 Interpretação do EVM
-
+O projeto foi encerrado mantendo o mesmo padrão das ultimas sprints, com todos os pontos planejados entregues e os índices de CPI e SPI estabilizados.
 ###2.1.2 Gráfico de valor agregado
 ![valoragregado](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S7VA.png)
 
