@@ -25,6 +25,10 @@ Foram utilizadas duas abordagens neste projeto:
 
 _Apesar de disponibilidade ter sido um problema, deixar a escolha livre acabou acarretando a não realização dos pareamentos e o time acabou se dispersando, sendo assim a primeira escolha foi mantida após a falha desta abordagem._
 
+# Cobertura de Código
+
+Representa a quantidade de código testado dentro do projeto, que evidencia uma segurança maior quanto ao atendimento da proposta de uma tarefa. O valor de cobertura foi utilizado avaliar a conclusão de entregas realizadas e assegurar que estão cumprindo o que foi proposto por critérios pré-definidos.
+
 # Métricas
 
 Foram utilizadas duas abordagens de coleta de métricas durante o projeto:
