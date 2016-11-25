@@ -69,5 +69,6 @@ Na primeira sprint o time de desenvolvimento não realizou todas as atividades p
 #4. Qualidade
 ![qualidade](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/sprint1jacoco.png)
 ![qualidade](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/Sprint1.png)
-
+![qualidade](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/CodebeatSprint1.png)
+![qualidade](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/CodebeatSprint1.1.png)
 
