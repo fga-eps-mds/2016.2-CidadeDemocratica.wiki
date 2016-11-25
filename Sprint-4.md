@@ -56,7 +56,7 @@ Na sprint quadro houve um aumento do velocity pois o time realizou todas as hist
 #3. Quadros
 
 ## 3.1 Conhecimento
-![Conhecimento](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/quadro_conhecimento_sprint4.png)
+![Conhecimento](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/QCS4.png)
 
 ## 3.2 Pareamento
 ![pareamento](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/quadro_pareamento_sprint4.png)
