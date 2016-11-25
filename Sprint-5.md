@@ -65,3 +65,4 @@ A quinta sprint possue um velocity maior do que a sprint anterior pois a quantid
 ![retrospectiva](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/retrospectiva_sprint5.png)
 
 #4. Qualidade
+![qualidade](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/Sprint5.png)
