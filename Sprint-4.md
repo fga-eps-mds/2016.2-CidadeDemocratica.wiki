@@ -65,3 +65,4 @@ Na sprint quadro houve um aumento do velocity pois o time realizou todas as hist
 ![retrospectiva](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/retrospectiva_sprint4.png)
 
 #4. Qualidade
+![qualidade](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/Sprint4.png)
