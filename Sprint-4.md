@@ -19,7 +19,7 @@
 ![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/evm_sprint4_6.png)
 
 ###2.1.1 Interpretação do EVM
-
+Seguindo o mesmo desenvolvimento observado na sprint passada, nesta foram entregues todos os pontos planejados e também foram entregues pontos adicionais que estavam em débito, porém, nesta sprint todos os débitos foram quitados no projeto o que trouxe os índices de volta a estabilidade, mostrando que o projeto agora está novamente andando de acordo com o planejado inicialmente, e também demonstra que o velocity da equipe foi estabilizado.
 ###2.1.2 Gráfico de valor agregado
 ![valoragregado](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S4VA.png)
 
