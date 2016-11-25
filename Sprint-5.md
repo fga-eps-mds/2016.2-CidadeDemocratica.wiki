@@ -35,6 +35,7 @@
 ##2.3 Velocity
 ![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S5V.png)![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S5VV.png)
 ###2.3.1 Interpretação do Velocity
+A quinta sprint possue um velocity maior do que a sprint anterior pois a quantidade de pontos planejados nessa sprint foi maior do que a sprint anterior. A variação do velocity é resultado da falta de maturidade da equipe.
 
 ##2.4 Histórias finalizadas
 * [TS06 - Implementar serviço de push notification no servidor (13)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/20)
