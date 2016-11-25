@@ -29,7 +29,7 @@
 ![vc](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S6VC.png)
 
 ##2.2 Burndown
-
+![burndown](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/sprint66.png)
 ###2.2.1 Interpretação do Burndown
 * Na sexta sprint a produtividade do time de desenvolvimento foi a planeja. O numero de pontos para sprint foi inferior a sprit anterior pois o time adquiriu maturidade e começou a estabilizar sua produtividade.
 
@@ -54,5 +54,4 @@
 ![retrospectiva](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/retrospectiva_sprint6.png)
 
 #4. Qualidade
-![qualidade](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/sprint66.png)
 ![qualidade](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/Sprint6.png)
