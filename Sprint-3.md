@@ -19,7 +19,7 @@
 ![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/evm_sprint3_6.png)
 
 ###2.1.1 Interpretação do EVM
-
+Com todos os pontos planejados entregues para essa sprint e com o pagamento de 5 dos 13 pontos que estavam em débitos no projeto, essa sprint trouxe uma alteração no CPI e SPI do projeto onde ambos se aproximaram do realmente planejado devido aos pontos totais estarem mais próximos agora, o custo da sprint foi maior do que o planejado justamente por essa entrega.
 ###2.1.2 Gráfico de valor agregado
 ![valoragregado](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S3VA.png)
 
