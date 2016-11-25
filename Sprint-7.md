@@ -29,7 +29,7 @@
 ![vc](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S7VC.png)
 
 ##2.2 Burndown
-
+![burndown](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/sprint777.png)
 ###2.2.1 Interpretação do Burndown
 * Na sétima sprint o numero de pontos planejados foi menor para acompanhar o equilibrio da produtividade do time, como resultado o time conseguiu atingir suas metas de pontução para sprint.
 
@@ -54,4 +54,3 @@ Na sétima sprint o time de desenvolvimento ja havia adquirido maturidade o que 
 ![retrospectiva](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/retrospectiva_sprint6.png)
 
 #4. Qualidade
-![qualidade](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/sprint777.png)
