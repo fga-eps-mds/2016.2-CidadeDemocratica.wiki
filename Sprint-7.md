@@ -33,6 +33,7 @@
 ##2.3 Velocity
 ![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S7V.png)![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S7VV.png)
 ###2.3.1 Interpretação do Velocity
+Na sétima sprint o time de desenvolvimento ja havia adquirido maturidade o que resultou em um velocity estavel se comparado com a sprint anterior.
 
 ##2.4 Histórias finalizadas
 
