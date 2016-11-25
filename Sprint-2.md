@@ -71,3 +71,5 @@ tecnicas foram finalizadas nesta sprint, contudo o desenvolvimento da dívida TS
 
 #4. Qualidade
 ![qualidade](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/Sprint2.png)
+![qualidade](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/CodebeatSprint2.png)
+![qualidade](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/CodebeatSprint2.2.png)
