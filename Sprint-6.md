@@ -33,6 +33,7 @@
 ##2.3 Velocity
 ![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S6V.png)![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S6VV.png)
 ###2.3.1 Interpretação do Velocity
+* O velocity começou a se estabilizar a partir da sexta sprint. Esse fato ocorreu pois o time adquiriu mais maturidade e está a par de sua produtividade a cada sprint.
 
 ##2.4 Histórias finalizadas
 
