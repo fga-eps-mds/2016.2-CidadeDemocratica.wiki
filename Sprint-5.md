@@ -27,6 +27,7 @@
 ![performance](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S5P.png)
 
 ###2.1.4 Gráfico de variação de custo e cronograma
+![vc](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S5VC.png)
 
 ##2.2 Burndown
 ![burndown](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/burndown_sprint5.png)
