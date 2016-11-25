@@ -24,6 +24,7 @@
 ###2.1.2 Gráfico de valor agregado
 ![valor_agregado](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S1VA.png)
 ###2.1.3 Gráfico de performance 
+![performance](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S1P.png)
 
 ###2.1.4 Gráfico de variação de custo e cronograma
 
