@@ -7,7 +7,7 @@
 
 ##1.2 Backlog da sprint
 
-![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/BLS7.png)
+![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/sprint6_backlog.png)
 
 #2. Resultados
 ##2.1 EVM
@@ -39,6 +39,11 @@
 Na sétima sprint o time de desenvolvimento ja havia adquirido maturidade o que resultou em um velocity estavel se comparado com a sprint anterior.
 
 ##2.4 Histórias finalizadas
+
+* [US04 - Overview de Usuários (8)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/24)
+* [US06 - Overview de Tags (13)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/27)
+* Atuar como scrum master (5)
+* Atuar como Product Owner (3)
 
 ##2.5 Dívidas técnicas
 
