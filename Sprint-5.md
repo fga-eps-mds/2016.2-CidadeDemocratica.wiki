@@ -66,5 +66,5 @@ A quinta sprint possue um velocity maior do que a sprint anterior pois a quantid
 
 #4. Qualidade
 ![qualidade](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/Sprint5.png)
-![qualidade2](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/CodebeatSprint4.png)
-![qualidade3](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/CodebeatSprint4.1.png)
+![qualidade2]https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/CodebeatSprint5.png)
+![qualidade3](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/CodebeatSprint5.1.png)
