@@ -61,7 +61,7 @@ tecnicas foram finalizadas nesta sprint, contudo o desenvolvimento da dívida TS
 #3. Quadros
 
 ## 3.1 Conhecimento
-![Conhecimento](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/quadro_conhecimento_sprint2.png)
+![Conhecimento](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/QCS1.png)
 
 ## 3.2 Pareamento
 ![pareamento](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/quadro_pareamento_sprint2.png)
