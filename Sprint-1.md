@@ -37,6 +37,7 @@ Na primeira sprint a capacidade produtiva do time foi superestimada o que result
 ![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S1V.png) ![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S1VV.png)
 
 ###2.3.1 Interpretação do Velocity
+Na primeira sprint o time de desenvolvimento não realizou todas as atividades propostas para aquela sprint e devido a isso apresentou um velocity abaixo do esperado.
 
 ##2.4 Histórias finalizadas
 * [US01 - Compartilhar uma proposta em redes sociais (5)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/23)
