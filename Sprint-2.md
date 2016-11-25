@@ -21,7 +21,7 @@
 ![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/evm_sprint2_6.png)
 
 ###2.1.1 Interpretação do EVM
-
+Nesta Sprint foram entregues todos os pontos que foram planejados, porém os pontos acumulados de sprints anteriores não foram entregues, o que não trouxe nenhuma alteração para os índices de CPI e SPI que permaneceram com os mesmos débitos, aproximadamente 30% de prazo atrasado e abaixo dos custos, a serem entregues porém com o projeto avançando em entregas.
 ###2.1.2 Gráfico de valor agregado
 ![valoragregado](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S2VA.png)
 
