@@ -35,6 +35,7 @@
 ##2.3 Velocity
 ![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S4V.png)![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S4VV.png)
 ###2.3.1 Interpretação do Velocity
+Na sprint quadro houve um aumento do velocity pois o time realizou todas as histórias planejadas e todas as dívidas tecnicas.
 
 ##2.4 Histórias finalizadas
 * [TS09 - Reescrever o código de requisição (13)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/37)
