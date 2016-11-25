@@ -68,3 +68,5 @@
 
 #4. Qualidade
 ![qualidade](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/Sprint3.png)
+![qualidade](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/CodebeatSprint3.png)
+![qualidade](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/CodebeatSprint3.1.png)
