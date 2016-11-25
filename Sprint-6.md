@@ -40,6 +40,12 @@
 
 ##2.4 Histórias finalizadas
 
+* [TS10 - Proposta favorita no servidor (13)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/38)
+* [US04 - Overview de Proposta (8)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/26)
+* [US05 - Overview de Tags (5)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/34)
+* Atuar como scrum master (5)
+* Atuar como Product Owner (3)
+
 ##2.5 Dívidas técnicas
 
 #3. Quadros
