@@ -35,6 +35,7 @@
 ##2.3 Velocity
 ![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S3V.png)![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S3VV.png)
 ###2.3.1 Interpretação do Velocity
+* Na terceira sprint a capacidade produtiva do time aumentou se comparada a sprint anterior, esse fato é reflexo da finalização das histórias planejadas para sprint e a finalização da história TS01 iniciada na primeira sprint . Isso ocorreu devido a falta de maturidade do time de desenvolvimento. 
 
 ##2.4 Histórias finalizadas
 * [TS01 - Implementar as requisições de forma dinâmica (5)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/19)
