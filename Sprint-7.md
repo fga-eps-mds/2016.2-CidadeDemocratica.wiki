@@ -40,8 +40,8 @@ Na sétima sprint o time de desenvolvimento ja havia adquirido maturidade o que 
 
 ##2.4 Histórias finalizadas
 
-* [US04 - Overview de Usuários (8)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/24)
-* [US06 - Overview de Tags (13)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/27)
+* [US03 - Overview de Usuários (8)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/24)
+* [US06 - Notificação por localização (13)](https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/issues/27)
 * Atuar como scrum master (5)
 * Atuar como Product Owner (3)
 
