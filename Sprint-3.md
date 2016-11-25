@@ -24,6 +24,7 @@
 ![valoragregado](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S3VA.png)
 
 ###2.1.3 Gráfico de performance 
+![performance](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S3P.png)
 
 ###2.1.4 Gráfico de variação de custo e cronograma
 
