@@ -51,7 +51,7 @@
 ![pareamento](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/quadro_pareamento_sprint6.png)
 
 ## 3.3 Retrospectiva
-![retrospectiva](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/retrospectiva_sprint6.png)
+![retrospectiva](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/QRS6.png)
 
 #4. Qualidade
 ![qualidade](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/Sprint6.png)
