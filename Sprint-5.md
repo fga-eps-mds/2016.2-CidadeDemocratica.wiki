@@ -19,7 +19,7 @@
 ![backlog](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/evm_sprint5_6.png)
 
 ###2.1.1 Interpretação do EVM
-
+Com o velocity da equipe estabilizado, os índices também seguem a mesma estabilização, onde com todos os pontos planejados são entregados, mantendo o mesmo CPI que foi gerado no projeto e o SPI com o calendário entregue de acordo com o planejado mantendo estável.
 ###2.1.2 Gráfico de valor agregado
 ![valoragragado](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S5VA.png)
 
