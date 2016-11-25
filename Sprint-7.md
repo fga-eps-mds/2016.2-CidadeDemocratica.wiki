@@ -51,6 +51,6 @@ Na sétima sprint o time de desenvolvimento ja havia adquirido maturidade o que 
 ![pareamento](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/QPS7.png)
 
 ## 3.3 Retrospectiva
-![retrospectiva](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/retrospectiva_sprint6.png)
+![retrospectiva](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/QRS7.png)
 
 #4. Qualidade
