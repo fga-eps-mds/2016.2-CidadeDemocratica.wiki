@@ -31,6 +31,7 @@
 ![burndown](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/burndown_sprint1.png)
 
 ###2.2.1 Interpretação do Burndown
+Na primeira sprint a capacidade produtiva do time foi superestimada o que resultou em dividas técnicas para a proxima sprint.
 
 ##2.3 Velocity
 ![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S1V.png) ![velocity](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S1VV.png)
