@@ -70,3 +70,4 @@ tecnicas foram finalizadas nesta sprint, contudo o desenvolvimento da dívida TS
 ![retrospectiva](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/retrospectiva_sprint2.png)
 
 #4. Qualidade
+![qualidade](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/Sprint2.png)
