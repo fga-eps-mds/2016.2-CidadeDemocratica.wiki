@@ -21,6 +21,7 @@
 ###2.1.1 Interpretação do EVM
 
 ###2.1.2 Gráfico de valor agregado
+![valoragregado](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/S4VA.png)
 
 ###2.1.3 Gráfico de performance 
 
